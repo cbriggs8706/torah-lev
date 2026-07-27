@@ -1,18 +1,55 @@
 import { cookies } from 'next/headers'
 import { getServerSession } from 'next-auth'
+import { eq, or } from 'drizzle-orm'
 import { options } from '@/app/api/auth/[...nextauth]/options'
+import db from '@/db/drizzle'
+import { users } from '@/db/schema'
+import { hasRole } from '@/lib/roles'
+
+export const IMPERSONATION_COOKIE = 'adminImpersonateUserId'
 
 const isSessionDecodeError = (error: unknown) =>
 	error instanceof Error &&
 	(error.name === 'JWEDecryptionFailed' ||
 		error.message.includes('decryption operation failed'))
 
+async function canImpersonateUser(userId: string, email?: string | null) {
+	const userRecords = await db.query.users.findMany({
+		where: email
+			? or(eq(users.id, userId), eq(users.email, email))
+			: eq(users.id, userId),
+		columns: {
+			roles: true,
+		},
+	})
+
+	return userRecords.some((userRecord) => hasRole(userRecord.roles, 'admin'))
+}
+
 /**
- * Get the full NextAuth session (server-side)
+ * Get the full NextAuth session (server-side).
+ * Admin impersonation swaps only session.user.id so app progress behaves as the
+ * target user while the admin's email/role lookup remains intact.
  */
 export const getSession = async () => {
 	try {
-		return await getServerSession(options)
+		const session = await getServerSession(options)
+		if (!session?.user?.id) return session
+
+		const cookieStore = await cookies()
+		const impersonatedUserId = cookieStore.get(IMPERSONATION_COOKIE)?.value
+		if (!impersonatedUserId || impersonatedUserId === session.user.id) {
+			return session
+		}
+
+		const isAllowed = await canImpersonateUser(
+			session.user.id,
+			session.user.email
+		)
+		if (!isAllowed) return session
+
+		session.user.id = impersonatedUserId
+		return session
 	} catch (error) {
 		if (isSessionDecodeError(error)) return null
 		throw error

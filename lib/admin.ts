@@ -1,26 +1,26 @@
-import { eq } from 'drizzle-orm'
+import { eq, or } from 'drizzle-orm'
 import db from '@/db/drizzle'
 import { users } from '@/db/schema'
-import { getUserId } from '@/lib/auth'
+import { getSession } from '@/lib/auth'
 import { hasRole } from '@/lib/roles'
 
 export const isAdmin = async () => {
-	const userId = await getUserId()
+	const session = await getSession()
+	const userId = session?.user?.id
 
-	if (!userId || userId.startsWith('guest')) {
+	if (!userId) {
 		return false
 	}
 
-	const userRecord = await db.query.users.findFirst({
-		where: eq(users.id, userId),
+	const email = session?.user?.email
+	const userRecords = await db.query.users.findMany({
+		where: email
+			? or(eq(users.id, userId), eq(users.email, email))
+			: eq(users.id, userId),
 		columns: {
 			roles: true,
 		},
 	})
 
-	if (hasRole(userRecord?.roles, 'admin')) {
-		return true
-	}
-
-	return false
+	return userRecords.some((userRecord) => hasRole(userRecord.roles, 'admin'))
 }

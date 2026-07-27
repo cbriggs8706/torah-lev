@@ -7,6 +7,23 @@ import db from '@/db/drizzle'
 import { users } from '@/db/schema'
 import { eq } from 'drizzle-orm'
 import { syncUserRecords } from '@/actions/sync-user-records'
+import { hasRole } from '@/lib/roles'
+
+async function findCanonicalUserByEmail(email: string) {
+	const matchingUsers = await db.query.users.findMany({
+		where: eq(users.email, email),
+		columns: {
+			id: true,
+			roles: true,
+		},
+	})
+
+	return (
+		matchingUsers.find((dbUser) => hasRole(dbUser.roles, 'admin')) ??
+		matchingUsers[0] ??
+		null
+	)
+}
 
 export const options: NextAuthOptions = {
 	providers: [
@@ -65,24 +82,21 @@ export const options: NextAuthOptions = {
 	callbacks: {
 		async jwt({ token, user, account }) {
 			if (account?.provider === 'google' && user?.email) {
-				let dbUser = await db.query.users.findFirst({
-					where: eq(users.email, user.email),
-				})
+				let dbUser = await findCanonicalUserByEmail(user.email)
 
 				if (!dbUser) {
 					await syncUserRecords({
-						newUserId: crypto.randomUUID(),
+						newUserId: user.id ?? crypto.randomUUID(),
 						email: user.email,
 						userName: user.name || undefined,
 						image: user.image || undefined,
 					})
 
-					dbUser = await db.query.users.findFirst({
-						where: eq(users.email, user.email),
-					})
+					dbUser = await findCanonicalUserByEmail(user.email)
 				}
 
-				token.id = dbUser?.id
+				token.id = dbUser?.id ?? user.id
+				return token
 			}
 
 			if (user?.id) token.id = user.id
@@ -99,8 +113,10 @@ export const options: NextAuthOptions = {
 		async signIn({ user }) {
 			if (!user?.email) return true
 			try {
+				const dbUser = await findCanonicalUserByEmail(user.email)
+
 				await syncUserRecords({
-					newUserId: user.id ?? crypto.randomUUID(),
+					newUserId: dbUser?.id ?? user.id ?? crypto.randomUUID(),
 					email: user.email,
 					userName: user.name || undefined,
 					image: user.image || undefined,

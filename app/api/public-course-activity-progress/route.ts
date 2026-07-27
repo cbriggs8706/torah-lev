@@ -17,6 +17,7 @@ import { buildPublicCourseActivitySignature } from '@/lib/server/public-course-a
 const completeActivitySchema = z.object({
 	enrollmentId: z.number().int().positive(),
 	publicCourseLessonId: z.number().int().positive(),
+	publicCourseLessonActivityId: z.number().int().positive().optional(),
 	activityKey: z.enum([
 		'lesson_script',
 		'lesson_script_part_b',
@@ -60,6 +61,7 @@ export async function POST(request: Request) {
 		const {
 			enrollmentId,
 			publicCourseLessonId,
+			publicCourseLessonActivityId,
 			activityKey,
 			scorePercent,
 			points,
@@ -104,10 +106,16 @@ export async function POST(request: Request) {
 		}
 
 		const activity = await db.query.publicCourseLessonActivity.findFirst({
-			where: and(
-				eq(publicCourseLessonActivity.publicCourseLessonId, publicCourseLessonId),
-				eq(publicCourseLessonActivity.activityKey, activityKey)
-			),
+			where: publicCourseLessonActivityId
+				? and(
+						eq(publicCourseLessonActivity.id, publicCourseLessonActivityId),
+						eq(publicCourseLessonActivity.publicCourseLessonId, publicCourseLessonId),
+						eq(publicCourseLessonActivity.activityKey, activityKey)
+					)
+				: and(
+						eq(publicCourseLessonActivity.publicCourseLessonId, publicCourseLessonId),
+						eq(publicCourseLessonActivity.activityKey, activityKey)
+					),
 			columns: {
 				id: true,
 				filterConfig: true,

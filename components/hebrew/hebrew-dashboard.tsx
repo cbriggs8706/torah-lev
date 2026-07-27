@@ -52,6 +52,12 @@ interface CourseProgress {
 	tribeImage?: string | null
 }
 
+interface AdminUserOption {
+	id: string
+	username: string
+	email: string | null
+}
+
 interface HebrewUserDashboardProps {
 	userName: string
 	hebrewName?: string
@@ -77,6 +83,8 @@ interface HebrewUserDashboardProps {
 	studyGroups?: any[]
 	isLeader?: boolean
 	isAdmin?: boolean
+	adminUsers?: AdminUserOption[]
+	impersonatedUserId?: string | null
 	allCourseProgress?: CourseProgress[]
 }
 
@@ -93,6 +101,8 @@ export default function HebrewUserDashboard({
 	studyGroups,
 	isLeader = false,
 	isAdmin = false,
+	adminUsers = [],
+	impersonatedUserId = null,
 	allCourseProgress = [],
 }: HebrewUserDashboardProps) {
 	const [newName, setNewName] = useState(userName)
@@ -117,6 +127,9 @@ export default function HebrewUserDashboard({
 		zoomLink: '',
 		current: true,
 	})
+	const [selectedImpersonationUserId, setSelectedImpersonationUserId] =
+		useState(impersonatedUserId ?? '')
+	const [isImpersonatingPending, setIsImpersonatingPending] = useState(false)
 
 	const router = useRouter()
 	const { data: session } = useSession()
@@ -303,6 +316,63 @@ export default function HebrewUserDashboard({
 		})
 	}
 
+	const handleStartImpersonation = async () => {
+		if (!selectedImpersonationUserId || isImpersonatingPending) return
+
+		setIsImpersonatingPending(true)
+		try {
+			const response = await fetch('/api/admin/impersonation', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({ userId: selectedImpersonationUserId }),
+			})
+			const payload = await response.json().catch(() => ({}))
+
+			if (!response.ok) {
+				throw new Error(payload?.error ?? 'Unable to impersonate user.')
+			}
+
+			toast.success('Now viewing as selected user.')
+			router.refresh()
+		} catch (error) {
+			toast.error(
+				error instanceof Error ? error.message : 'Unable to impersonate user.',
+			)
+		} finally {
+			setIsImpersonatingPending(false)
+		}
+	}
+
+	const handleStopImpersonation = async () => {
+		if (isImpersonatingPending) return
+
+		setIsImpersonatingPending(true)
+		try {
+			const response = await fetch('/api/admin/impersonation', {
+				method: 'DELETE',
+			})
+			const payload = await response.json().catch(() => ({}))
+
+			if (!response.ok) {
+				throw new Error(payload?.error ?? 'Unable to stop impersonation.')
+			}
+
+			setSelectedImpersonationUserId('')
+			toast.success('Returned to your admin account.')
+			router.refresh()
+		} catch (error) {
+			toast.error(
+				error instanceof Error ? error.message : 'Unable to stop impersonation.',
+			)
+		} finally {
+			setIsImpersonatingPending(false)
+		}
+	}
+
+	const impersonatedUser = adminUsers.find(
+		(user) => user.id === impersonatedUserId,
+	)
+
 	return (
 		<div className="max-w-3xl mx-auto bg-white rounded-2xl shadow-md p-6 space-y-8">
 			{/* Avatar + Username */}
@@ -486,26 +556,101 @@ export default function HebrewUserDashboard({
 				</div>
 			)}
 			{isAdmin ? (
-				<div className="rounded-2xl border border-emerald-200 bg-gradient-to-r from-emerald-50 via-white to-teal-50 p-5 shadow-sm">
-					<div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-						<div className="space-y-1">
-							<p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700">
-								Admin shortcut
-							</p>
-							<h2 className="text-xl font-bold text-slate-900">
-								Manage vocab antonym pairs
-							</h2>
-							<p className="max-w-2xl text-sm text-slate-600">
-								Open the dedicated pairing tool to search two vocab entries and
-								link them symmetrically as antonyms.
-							</p>
+				<div className="space-y-4">
+					<div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 shadow-sm">
+						<div className="space-y-4">
+							<div className="space-y-1">
+								<p className="text-xs font-semibold uppercase tracking-[0.22em] text-amber-700">
+									Admin testing
+								</p>
+								<h2 className="text-xl font-bold text-slate-900">
+									View dashboard as another user
+								</h2>
+								{impersonatedUser ? (
+									<p className="text-sm font-medium text-amber-800">
+										Currently viewing as {impersonatedUser.username}
+										{impersonatedUser.email ? ` (${impersonatedUser.email})` : ''}.
+									</p>
+								) : (
+									<p className="text-sm text-slate-600">
+										Choose a user to inspect their course progress and reproduce
+										activity completion issues.
+									</p>
+								)}
+							</div>
+
+							<div className="grid gap-3 md:grid-cols-[1fr_auto_auto] md:items-end">
+								<div className="space-y-2">
+									<label
+										htmlFor="admin-impersonation-user"
+										className="text-sm font-semibold text-slate-700"
+									>
+										User
+									</label>
+									<select
+										id="admin-impersonation-user"
+										value={selectedImpersonationUserId}
+										onChange={(event) =>
+											setSelectedImpersonationUserId(event.target.value)
+										}
+										className="h-11 w-full rounded-xl border border-amber-200 bg-white px-3 text-sm text-slate-800 shadow-sm outline-none transition focus:border-amber-500 focus:ring-2 focus:ring-amber-200"
+										disabled={isImpersonatingPending}
+									>
+										<option value="">Select a user...</option>
+										{adminUsers.map((user) => (
+											<option key={user.id} value={user.id}>
+												{user.username}
+												{user.email ? ` - ${user.email}` : ''}
+											</option>
+										))}
+									</select>
+								</div>
+
+								<Button
+									type="button"
+									onClick={handleStartImpersonation}
+									disabled={
+										isImpersonatingPending || !selectedImpersonationUserId
+									}
+									className="h-11 bg-amber-600 hover:bg-amber-700"
+								>
+									{isImpersonatingPending ? 'Switching...' : 'Impersonate'}
+								</Button>
+
+								<Button
+									type="button"
+									variant="secondaryOutline"
+									onClick={handleStopImpersonation}
+									disabled={isImpersonatingPending || !impersonatedUserId}
+									className="h-11"
+								>
+									Stop
+								</Button>
+							</div>
 						</div>
-						<Link
-							href="/admin/vocab-relations"
-							className="inline-flex items-center justify-center rounded-xl bg-emerald-700 px-5 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-emerald-800"
-						>
-							Open Vocab Relations
-						</Link>
+					</div>
+
+					<div className="rounded-2xl border border-emerald-200 bg-gradient-to-r from-emerald-50 via-white to-teal-50 p-5 shadow-sm">
+						<div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+							<div className="space-y-1">
+								<p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700">
+									Admin shortcut
+								</p>
+								<h2 className="text-xl font-bold text-slate-900">
+									Manage vocab antonym pairs
+								</h2>
+								<p className="max-w-2xl text-sm text-slate-600">
+									Open the dedicated pairing tool to search two vocab entries and
+									link them symmetrically as antonyms.
+								</p>
+							</div>
+							<Link
+								href="/admin/vocab-relations"
+								className="inline-flex items-center justify-center rounded-xl bg-emerald-700 px-5 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-emerald-800"
+							>
+								Open Vocab Relations
+							</Link>
+						</div>
 					</div>
 				</div>
 			) : null}

@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { cookies } from 'next/headers'
 import { FeedWrapper } from '@/components/feed-wrapper'
 import {
 	getUserProgressWithTribe,
@@ -12,6 +13,7 @@ import db from '@/db/drizzle'
 import { eq } from 'drizzle-orm'
 import { challengeProgress, units, users } from '@/db/schema'
 import { isAdmin } from '@/lib/admin'
+import { IMPERSONATION_COOKIE } from '@/lib/auth'
 import { hasRole } from '@/lib/roles'
 
 const Dashboard = async () => {
@@ -67,6 +69,20 @@ const Dashboard = async () => {
 		tribeMembers = await getTribeMembers(userProgress.tribeId)
 	}
 
+	const cookieStore = await cookies()
+	const impersonatedUserId =
+		cookieStore.get(IMPERSONATION_COOKIE)?.value ?? null
+	const adminUsers = adminAccess
+		? await db.query.users.findMany({
+				columns: {
+					id: true,
+					username: true,
+					email: true,
+				},
+				orderBy: (users, { asc }) => [asc(users.username)],
+			})
+		: []
+
 	console.log('User image:', userProgress.userImageSrc)
 
 	return (
@@ -118,6 +134,8 @@ const Dashboard = async () => {
 						studyGroups={userStudyGroups}
 						isLeader={hasRole(currentUser?.roles, 'leader')}
 						isAdmin={adminAccess}
+						adminUsers={adminUsers}
+						impersonatedUserId={impersonatedUserId}
 						allCourseProgress={allCourseProgress} // ✅ Pass the new array here
 					/>
 				</div>

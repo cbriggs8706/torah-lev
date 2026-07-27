@@ -56,6 +56,7 @@ export type ScheduledPublicCourseQuery = {
 	lesson: string | null
 	publicCourseId: number | null
 	publicCourseLessonId: number | null
+	publicCourseLessonActivityId: number | null
 	enrollmentId: number | null
 	activityKey: PublicCourseActivityKey | null
 	filters: PublicCourseActivityFilters
@@ -405,6 +406,7 @@ export function parseScheduledPublicCourseQuery(
 	const rawLesson = searchParams.lesson
 	const rawPublicCourseId = searchParams.publicCourseId
 	const rawPublicCourseLessonId = searchParams.publicCourseLessonId
+	const rawPublicCourseLessonActivityId = searchParams.publicCourseLessonActivityId
 	const rawEnrollmentId = searchParams.enrollmentId
 	const rawActivityKey = searchParams.publicCourseActivityKey
 	const rawFilters = searchParams.publicCourseFilters
@@ -423,6 +425,11 @@ export function parseScheduledPublicCourseQuery(
 		typeof rawPublicCourseLessonId === 'string' &&
 		Number.isFinite(Number(rawPublicCourseLessonId))
 			? Number(rawPublicCourseLessonId)
+			: null
+	const publicCourseLessonActivityId =
+		typeof rawPublicCourseLessonActivityId === 'string' &&
+		Number.isFinite(Number(rawPublicCourseLessonActivityId))
+			? Number(rawPublicCourseLessonActivityId)
 			: null
 	const enrollmentId =
 		typeof rawEnrollmentId === 'string' && Number.isFinite(Number(rawEnrollmentId))
@@ -444,6 +451,7 @@ export function parseScheduledPublicCourseQuery(
 		lesson,
 		publicCourseId,
 		publicCourseLessonId,
+		publicCourseLessonActivityId,
 		enrollmentId,
 		activityKey,
 		filters,
@@ -456,6 +464,7 @@ export function buildPublicCourseActivityHref({
 	lessonNumber,
 	publicCourseId,
 	publicCourseLessonId,
+	publicCourseLessonActivityId,
 	enrollmentId,
 	lessonScriptId,
 	lessonScriptPartBId,
@@ -467,6 +476,7 @@ export function buildPublicCourseActivityHref({
 	lessonNumber: string
 	publicCourseId: number
 	publicCourseLessonId: number
+	publicCourseLessonActivityId: number
 	enrollmentId: number | null
 	lessonScriptId?: number | null
 	lessonScriptPartBId?: number | null
@@ -500,6 +510,7 @@ export function buildPublicCourseActivityHref({
 		lesson: lessonNumber,
 		publicCourseId: String(publicCourseId),
 		publicCourseLessonId: String(publicCourseLessonId),
+		publicCourseLessonActivityId: String(publicCourseLessonActivityId),
 		publicCourseActivityKey: activityKey,
 	})
 

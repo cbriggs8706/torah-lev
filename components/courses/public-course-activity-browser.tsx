@@ -363,6 +363,7 @@ export default function PublicCourseActivityBrowser({
 										lessonNumber: lesson.lessonNumber ?? String(index + 1),
 										publicCourseId: courseId,
 										publicCourseLessonId: lesson.publicCourseLessonId,
+										publicCourseLessonActivityId: activity.id,
 										enrollmentId: enrollment?.id ?? null,
 										lessonScriptId: lesson.lessonScriptId,
 										lessonScriptPartBId: lesson.lessonScriptPartBId,
@@ -459,7 +460,7 @@ export default function PublicCourseActivityBrowser({
 									if (isLocked || !href) {
 										return (
 											<div
-												key={`${lesson.publicCourseLessonId}-${activity.activityKey}`}
+												key={`${lesson.publicCourseLessonId}-${activity.id}`}
 												className="group"
 											>
 												{cardContent}
@@ -469,7 +470,7 @@ export default function PublicCourseActivityBrowser({
 
 									return (
 										<Link
-											key={`${lesson.publicCourseLessonId}-${activity.activityKey}`}
+											key={`${lesson.publicCourseLessonId}-${activity.id}`}
 											href={href}
 											className="group"
 											prefetch={false}
