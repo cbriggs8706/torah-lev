@@ -1,0 +1,2614 @@
+[
+	{
+		"strongs": 3947,
+		"stem": "paal",
+		"base": "לָקַח",
+		"root": "לקח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h3947/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "לָקַח",
+			"reference": "1Chr.4.18",
+			"wordId": "132iJ",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3947",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 46
+		}
+	},
+	{
+		"strongs": 7760,
+		"stem": "paal",
+		"base": "שָׂם",
+		"root": "שׂים",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h7760/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׂם",
+			"reference": "1Kgs.20.34",
+			"wordId": "11RAm",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7760 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 34
+		}
+	},
+	{
+		"strongs": 935,
+		"stem": "paal",
+		"base": "בָּא",
+		"root": "בוא",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h935/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בָּא",
+			"reference": "1Chr.2.21",
+			"wordId": "13jQv",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "935",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 149
+		}
+	},
+	{
+		"strongs": 1980,
+		"stem": "paal",
+		"base": "הָלַךְ",
+		"root": "הלך",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h1980/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הָלַךְ",
+			"reference": "1Chr.5.41",
+			"wordId": "13cUx",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1980",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 51
+		}
+	},
+	{
+		"strongs": 6213,
+		"stem": "paal",
+		"base": "עָשָׂה",
+		"root": "עשׂה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h6213/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "עָשָׂה",
+			"reference": "1Chr.11.24",
+			"wordId": "1376X",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6213 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 365
+		}
+	},
+	{
+		"strongs": 559,
+		"stem": "paal",
+		"base": "אָמַר",
+		"root": "אמר",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h559/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "אָמַר",
+			"reference": "1Chr.15.2",
+			"wordId": "13GdL",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "559",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 700
+		}
+	},
+	{
+		"strongs": 8085,
+		"stem": "paal",
+		"base": "שָׁמַע",
+		"root": "שׁמע",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h8085/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁמַע",
+			"reference": "1Kgs.5.15",
+			"wordId": "11Ucu",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "8085",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 61
+		}
+	},
+	{
+		"strongs": 1961,
+		"stem": "paal",
+		"base": "הָיָה",
+		"root": "היה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h1961/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הָיָה",
+			"reference": "1Chr.2.34",
+			"wordId": "13pMW",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1961",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 386
+		}
+	},
+	{
+		"strongs": 5414,
+		"stem": "paal",
+		"base": "נָתַן",
+		"root": "נתן",
+		"family": "I-nun",
+		"reference": "https://www.blueletterbible.org/lexicon/h5414/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "נָתַן",
+			"reference": "1Chr.14.17",
+			"wordId": "13pZF",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5414",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 192
+		}
+	},
+	{
+		"strongs": 1288,
+		"stem": "piel",
+		"base": "בֵּרַךְ",
+		"root": "ברך",
+		"family": "piel-II-resh",
+		"reference": "https://www.blueletterbible.org/lexicon/h1288/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בֵּרַךְ",
+			"reference": "1Kgs.21.13",
+			"wordId": "11sxE",
+			"morphology": "HVpp3ms",
+			"sourceLemma": "1288",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 11
+		}
+	},
+	{
+		"strongs": 1696,
+		"stem": "piel",
+		"base": "דִּבֵּר",
+		"root": "דבר",
+		"family": "piel",
+		"reference": "https://www.blueletterbible.org/lexicon/h1696/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "דִּבֵּר",
+			"reference": "1Kgs.14.11",
+			"wordId": "11uzy",
+			"morphology": "HVpp3ms",
+			"sourceLemma": "1696",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 26
+		}
+	},
+	{
+		"strongs": 3427,
+		"stem": "paal",
+		"base": "יָשַׁב",
+		"root": "ישׁב",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3427/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָשַׁב",
+			"reference": "1Chr.5.9",
+			"wordId": "1326m",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3427",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 17
+		}
+	},
+	{
+		"strongs": 6965,
+		"stem": "paal",
+		"base": "קָם",
+		"root": "קום",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h6965/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קָם",
+			"reference": "1Kgs.8.54",
+			"wordId": "11nnm",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6965 b",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 12
+		}
+	},
+	{
+		"strongs": 7200,
+		"stem": "paal",
+		"base": "רָאָה",
+		"root": "ראה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h7200/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "רָאָה",
+			"reference": "1Chr.21.15",
+			"wordId": "13Njc",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7200",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 34
+		}
+	},
+	{
+		"strongs": 7121,
+		"stem": "paal",
+		"base": "קָרָא",
+		"root": "קרא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h7121/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קָרָא",
+			"reference": "1Kgs.1.10",
+			"wordId": "11j1i",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7121",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 46
+		}
+	},
+	{
+		"strongs": 4886,
+		"stem": "paal",
+		"base": "מָשַׁח",
+		"root": "משׁח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h4886/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "מָשַׁח",
+			"reference": "Isa.61.1",
+			"wordId": "23e2w",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "4886",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Isa.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 7489,
+		"stem": "paal",
+		"base": "רַע",
+		"root": "רעע",
+		"family": "geminate",
+		"reference": "https://www.blueletterbible.org/lexicon/h7489/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "רַע",
+			"reference": "Jer.40.4",
+			"wordId": "248rd",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7489 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Jer.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 1129,
+		"stem": "paal",
+		"base": "בָּנָה",
+		"root": "בנה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h1129/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בָּנָה",
+			"reference": "1Chr.5.36",
+			"wordId": "13Upn",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1129",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 39
+		}
+	},
+	{
+		"strongs": 1254,
+		"stem": "paal",
+		"base": "בָּרָא",
+		"root": "ברא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h1254/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בָּרָא",
+			"reference": "Deut.4.32",
+			"wordId": "05eWY",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1254 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Deut.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 7673,
+		"stem": "paal",
+		"base": "שָׁבַת",
+		"root": "שׁבת",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h7673/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁבַת",
+			"reference": "Exod.31.17",
+			"wordId": "02WCw",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7673 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Exod.xml",
+			"occurrences": 7
+		}
+	},
+	{
+		"strongs": 3318,
+		"stem": "paal",
+		"base": "יָצָא",
+		"root": "יצא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h3318/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָצָא",
+			"reference": "1Chr.14.15",
+			"wordId": "139T8",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3318",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 62
+		}
+	},
+	{
+		"strongs": 5375,
+		"stem": "paal",
+		"base": "נָשָׂא",
+		"root": "נשׂא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h5375/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "נָשָׂא",
+			"reference": "1Chr.18.11",
+			"wordId": "13T7P",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5375",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 27
+		}
+	},
+	{
+		"strongs": 7971,
+		"stem": "paal",
+		"base": "שָׁלַח",
+		"root": "שׁלח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7971/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁלַח",
+			"reference": "1Chr.13.10",
+			"wordId": "13Eb5",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7971",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 68
+		}
+	},
+	{
+		"strongs": 398,
+		"stem": "paal",
+		"base": "אָכַל",
+		"root": "אכל",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h398/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "אָכַל",
+			"reference": "1Kgs.13.28",
+			"wordId": "11Cxf",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "398",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 18
+		}
+	},
+	{
+		"strongs": 8354,
+		"stem": "paal",
+		"base": "שָׁתָה",
+		"root": "שׁתה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h8354/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁתָה",
+			"reference": "1Sam.30.12",
+			"wordId": "09vVQ",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "8354",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 7725,
+		"stem": "paal",
+		"base": "שָׁב",
+		"root": "שׁוב",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h7725/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁב",
+			"reference": "1Kgs.12.20",
+			"wordId": "11qEt",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7725",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 40
+		}
+	},
+	{
+		"strongs": 3372,
+		"stem": "paal",
+		"base": "יָרֵא",
+		"root": "ירא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h3372/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָרֵא",
+			"reference": "1Chr.10.4",
+			"wordId": "13wdY",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3372",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 13
+		}
+	},
+	{
+		"strongs": 5927,
+		"stem": "paal",
+		"base": "עָלָה",
+		"root": "עלה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h5927/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "עָלָה",
+			"reference": "1Chr.27.24",
+			"wordId": "13Pjg",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5927",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 73
+		}
+	},
+	{
+		"strongs": 3381,
+		"stem": "paal",
+		"base": "יָרַד",
+		"root": "ירד",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3381/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָרַד",
+			"reference": "1Chr.11.22",
+			"wordId": "13UgC",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3381",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 22
+		}
+	},
+	{
+		"strongs": 7901,
+		"stem": "paal",
+		"base": "שָׁכַב",
+		"root": "שׁכב",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h7901/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁכַב",
+			"reference": "1Kgs.11.21",
+			"wordId": "11SiP",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7901",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 11
+		}
+	},
+	{
+		"strongs": 2029,
+		"stem": "paal",
+		"base": "הָרָה",
+		"root": "הרה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h2029/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "Lexical masculine baseline; display entry is feminine.",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 5674,
+		"stem": "paal",
+		"base": "עָבַר",
+		"root": "עבר",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h5674/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "עָבַר",
+			"reference": "1Kgs.22.24",
+			"wordId": "11UCY",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5674 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 35
+		}
+	},
+	{
+		"strongs": 5221,
+		"stem": "hifil",
+		"base": "הִכָּה",
+		"root": "נכה",
+		"family": "hifil-III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h5221/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הִכָּה",
+			"reference": "1Chr.11.22",
+			"wordId": "135ZG",
+			"morphology": "HVhp3ms",
+			"sourceLemma": "5221",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 51
+		}
+	},
+	{
+		"strongs": 5307,
+		"stem": "paal",
+		"base": "נָפַל",
+		"root": "נפל",
+		"family": "I-nun",
+		"reference": "https://www.blueletterbible.org/lexicon/h5307/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "נָפַל",
+			"reference": "1Kgs.8.56",
+			"wordId": "11xun",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5307",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 21
+		}
+	},
+	{
+		"strongs": 7323,
+		"stem": "paal",
+		"base": "רָץ",
+		"root": "רוץ",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h7323/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "רָץ",
+			"reference": "1Sam.20.36",
+			"wordId": "09TSC",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7323",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 7812,
+		"stem": "hitpael",
+		"base": "הִשְׁתַּחֲוָה",
+		"root": "שׁחה",
+		"family": "irregular-hishtaphel",
+		"reference": "https://www.blueletterbible.org/lexicon/h7812/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 5401,
+		"stem": "paal",
+		"base": "נָשַׁק",
+		"root": "נשׁק",
+		"family": "I-nun",
+		"reference": "https://www.blueletterbible.org/lexicon/h5401/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "נָשַׁק",
+			"reference": "1Kgs.19.18",
+			"wordId": "11NxU",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5401 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 5127,
+		"stem": "paal",
+		"base": "נָס",
+		"root": "נוס",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h5127/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "נָס",
+			"reference": "1Chr.19.15",
+			"wordId": "132F5",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5127",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 13
+		}
+	},
+	{
+		"strongs": 7291,
+		"stem": "paal",
+		"base": "רָדַף",
+		"root": "רדף",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h7291/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "רָדַף",
+			"reference": "2Sam.20.10",
+			"wordId": "10TX5",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7291",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Sam.xml",
+			"occurrences": 3
+		}
+	},
+	{
+		"strongs": 7049,
+		"stem": "paal",
+		"base": "קָלַע",
+		"root": "קלע",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7049/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קָלַע",
+			"reference": "1Kgs.6.29",
+			"wordId": "11z6v",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7049 b",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 3
+		}
+	},
+	{
+		"strongs": 3772,
+		"stem": "paal",
+		"base": "כָּרַת",
+		"root": "כרת",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h3772/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "כָּרַת",
+			"reference": "1Chr.16.16",
+			"wordId": "13EZv",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3772",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 17
+		}
+	},
+	{
+		"strongs": 2142,
+		"stem": "paal",
+		"base": "זָכַר",
+		"root": "זכר",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h2142/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "זָכַר",
+			"reference": "2Chr.24.22",
+			"wordId": "14xHm",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2142",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Chr.xml",
+			"occurrences": 11
+		}
+	},
+	{
+		"strongs": 4191,
+		"stem": "paal",
+		"base": "מֵת",
+		"root": "מות",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h4191/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "מֵת",
+			"reference": "1Chr.10.5",
+			"wordId": "13Kmu",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "4191",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 55
+		}
+	},
+	{
+		"strongs": 2026,
+		"stem": "paal",
+		"base": "הָרַג",
+		"root": "הרג",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h2026/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הָרַג",
+			"reference": "1Kgs.19.1",
+			"wordId": "11eWx",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2026",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 6817,
+		"stem": "paal",
+		"base": "צָעַק",
+		"root": "צעק",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h6817/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "צָעַק",
+			"reference": "1Kgs.20.39",
+			"wordId": "11u75",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6817",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 1058,
+		"stem": "paal",
+		"base": "בָּכָה",
+		"root": "בכה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h1058/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בָּכָה",
+			"reference": "Gen.45.14",
+			"wordId": "01aJd",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1058",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 2421,
+		"stem": "paal",
+		"base": "חָיָה",
+		"root": "חיה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h2421/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "חָיָה",
+			"reference": "Eccl.6.6",
+			"wordId": "217ev",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2421",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Eccl.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 5975,
+		"stem": "paal",
+		"base": "עָמַד",
+		"root": "עמד",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h5975/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "עָמַד",
+			"reference": "2Chr.20.20",
+			"wordId": "14FoJ",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5975",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Chr.xml",
+			"occurrences": 20
+		}
+	},
+	{
+		"strongs": 3205,
+		"stem": "paal",
+		"base": "יָלַד",
+		"root": "ילד",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3205/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָלַד",
+			"reference": "1Chr.1.10",
+			"wordId": "13NFp",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3205",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 19
+		}
+	},
+	{
+		"strongs": 3045,
+		"stem": "paal",
+		"base": "יָדַע",
+		"root": "ידע",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3045/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָדַע",
+			"reference": "1Kgs.2.44",
+			"wordId": "11DdX",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3045",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 53
+		}
+	},
+	{
+		"strongs": 8104,
+		"stem": "paal",
+		"base": "שָׁמַר",
+		"root": "שׁמר",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h8104/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁמַר",
+			"reference": "1Kgs.11.10",
+			"wordId": "11nHz",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "8104",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 8
+		}
+	},
+	{
+		"strongs": 5046,
+		"stem": "hifil",
+		"base": "הִגִּיד",
+		"root": "נגד",
+		"family": "hifil",
+		"reference": "https://www.blueletterbible.org/lexicon/h5046/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הִגִּיד",
+			"reference": "1Kgs.10.3",
+			"wordId": "11Bjn",
+			"morphology": "HVhp3ms",
+			"sourceLemma": "5046",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 23
+		}
+	},
+	{
+		"strongs": 1431,
+		"stem": "paal",
+		"base": "גָּדַל",
+		"root": "גדל",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h1431/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "גָדַל",
+			"reference": "Gen.26.13",
+			"wordId": "01cLf",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1431",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+			"occurrences": 3
+		}
+	},
+	{
+		"strongs": 4427,
+		"stem": "paal",
+		"base": "מָלַךְ",
+		"root": "מלך",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h4427/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "מָלַךְ",
+			"reference": "1Chr.3.4",
+			"wordId": "13ozy",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "4427 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 99
+		}
+	},
+	{
+		"strongs": 2076,
+		"stem": "paal",
+		"base": "זָבַח",
+		"root": "זבח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h2076/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "זָבַח",
+			"reference": "1Kgs.8.63",
+			"wordId": "11sYy",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2076",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 5647,
+		"stem": "paal",
+		"base": "עָבַד",
+		"root": "עבד",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h5647/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "עָבַד",
+			"reference": "2Kgs.10.18",
+			"wordId": "12sHh",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "5647",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Kgs.xml",
+			"occurrences": 4
+		}
+	},
+	{
+		"strongs": 7592,
+		"stem": "paal",
+		"base": "שָׁאַל",
+		"root": "שׁאל",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7592/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁאַל",
+			"reference": "1Kgs.3.10",
+			"wordId": "11WEX",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7592",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 8
+		}
+	},
+	{
+		"strongs": 6030,
+		"stem": "paal",
+		"base": "עָנָה",
+		"root": "ענה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h6030/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "עָנָה",
+			"reference": "2Sam.1.16",
+			"wordId": "10Ddq",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6030 b",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Sam.xml",
+			"occurrences": 8
+		}
+	},
+	{
+		"strongs": 3190,
+		"stem": "paal",
+		"base": "יָטַב",
+		"root": "יטב",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3190/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "Lexical comparison form only; a regular Biblical Qal perfect is not supplied in this chart.",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 7650,
+		"stem": "nifal",
+		"base": "נִשְׁבַּע",
+		"root": "שׁבע",
+		"family": "nifal-III-guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7650/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "נִשְׁבַּע",
+			"reference": "2Sam.3.9",
+			"wordId": "10PZP",
+			"morphology": "HVNp3ms",
+			"sourceLemma": "7650",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Sam.xml",
+			"occurrences": 45
+		}
+	},
+	{
+		"strongs": 8628,
+		"stem": "paal",
+		"base": "תָּקַע",
+		"root": "תקע",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h8628/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "תָּקַע",
+			"reference": "1Sam.13.3",
+			"wordId": "09EVf",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "8628",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 3
+		}
+	},
+	{
+		"strongs": 6680,
+		"stem": "piel",
+		"base": "צִוָּה",
+		"root": "צוה",
+		"family": "piel-III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h6680/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "צִוָּה",
+			"reference": "1Chr.6.34",
+			"wordId": "13ygk",
+			"morphology": "HVpp3ms",
+			"sourceLemma": "6680",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 194
+		}
+	},
+	{
+		"strongs": 4135,
+		"stem": "paal",
+		"base": "מָל",
+		"root": "מול",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h4135/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "מָל",
+			"reference": "Josh.5.4",
+			"wordId": "06S4e",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "4135 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Josh.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 2505,
+		"stem": "piel",
+		"base": "חִלֵּק",
+		"root": "חלק",
+		"family": "piel",
+		"reference": "https://www.blueletterbible.org/lexicon/h2505/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 4390,
+		"stem": "paal",
+		"base": "מָלֵא",
+		"root": "מלא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h4390/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "מָלֵא",
+			"reference": "1Kgs.8.10",
+			"wordId": "11wFk",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "4390",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 19
+		}
+	},
+	{
+		"strongs": 7235,
+		"stem": "paal",
+		"base": "רָבָה",
+		"root": "רבה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h7235/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 6509,
+		"stem": "paal",
+		"base": "פָּרָה",
+		"root": "פרה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h6509/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 6711,
+		"stem": "paal",
+		"base": "צָחַק",
+		"root": "צחק",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h6711/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 157,
+		"stem": "paal",
+		"base": "אָהַב",
+		"root": "אהב",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h157/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "אָהַב",
+			"reference": "1Kgs.11.1",
+			"wordId": "11iWG",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "157",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 4
+		}
+	},
+	{
+		"strongs": 8130,
+		"stem": "paal",
+		"base": "שָׂנֵא",
+		"root": "שׂנא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h8130/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׂנֵא",
+			"reference": "2Sam.13.22",
+			"wordId": "10Sgb",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "8130",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Sam.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 6679,
+		"stem": "paal",
+		"base": "צָד",
+		"root": "צוד",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h6679/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 7167,
+		"stem": "paal",
+		"base": "קָרַע",
+		"root": "קרע",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7167/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קָרַע",
+			"reference": "1Sam.15.28",
+			"wordId": "099tK",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7167",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 3
+		}
+	},
+	{
+		"strongs": 7126,
+		"stem": "paal",
+		"base": "קָרַב",
+		"root": "קרב",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h7126/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קָרַב",
+			"reference": "Exod.14.20",
+			"wordId": "02XTG",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7126",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Exod.xml",
+			"occurrences": 4
+		}
+	},
+	{
+		"strongs": 5066,
+		"stem": "paal",
+		"base": "נָגַשׁ",
+		"root": "נגשׁ",
+		"family": "I-nun",
+		"reference": "https://www.blueletterbible.org/lexicon/h5066/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "Lexical comparison form only; a regular Biblical Qal perfect is not supplied in this chart.",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 8248,
+		"stem": "hifil",
+		"base": "הִשְׁקָה",
+		"root": "שׁקה",
+		"family": "hifil-III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h8248/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 6605,
+		"stem": "paal",
+		"base": "פָּתַח",
+		"root": "פתח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h6605/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "פָּתַח",
+			"reference": "2Chr.29.3",
+			"wordId": "14XSc",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6605 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Chr.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 2232,
+		"stem": "paal",
+		"base": "זָרַע",
+		"root": "זרע",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h2232/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "זָרַע",
+			"reference": "Judg.6.3",
+			"wordId": "07aee",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2232",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Judg.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 2734,
+		"stem": "paal",
+		"base": "חָרָה",
+		"root": "חרה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h2734/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "חָרָה",
+			"reference": "2Kgs.23.26",
+			"wordId": "12ATJ",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2734",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Kgs.xml",
+			"occurrences": 17
+		}
+	},
+	{
+		"strongs": 3254,
+		"stem": "paal",
+		"base": "יָסַף",
+		"root": "יסף",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3254/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָסַף",
+			"reference": "1Sam.15.35",
+			"wordId": "093KU",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3254",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 6912,
+		"stem": "paal",
+		"base": "קָבַר",
+		"root": "קבר",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h6912/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קָבַר",
+			"reference": "Gen.23.19",
+			"wordId": "01dPE",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6912",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 7392,
+		"stem": "paal",
+		"base": "רָכַב",
+		"root": "רכב",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h7392/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "רָכַב",
+			"reference": "Esth.6.8",
+			"wordId": "17fA1",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7392",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Esth.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 7579,
+		"stem": "paal",
+		"base": "שָׁאַב",
+		"root": "שׁאב",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7579/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 2388,
+		"stem": "paal",
+		"base": "חָזַק",
+		"root": "חזק",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h2388/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "חָזַק",
+			"reference": "1Chr.21.4",
+			"wordId": "139hw",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2388",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 2470,
+		"stem": "paal",
+		"base": "חָלָה",
+		"root": "חלה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h2470/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "חָלָה",
+			"reference": "1Kgs.14.1",
+			"wordId": "11HSf",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2470 a",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 9
+		}
+	},
+	{
+		"strongs": 1540,
+		"stem": "paal",
+		"base": "גָּלָה",
+		"root": "גלה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h1540/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "גָּלָה",
+			"reference": "1Sam.4.21",
+			"wordId": "09kKo",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1540",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 7
+		}
+	},
+	{
+		"strongs": 7925,
+		"stem": "hifil",
+		"base": "הִשְׁכִּים",
+		"root": "שׁכם",
+		"family": "hifil",
+		"reference": "https://www.blueletterbible.org/lexicon/h7925/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הִשְׁכִּים",
+			"reference": "Job.1.5",
+			"wordId": "18A4a",
+			"morphology": "HC/Vhp3ms",
+			"sourceLemma": "c/7925",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Job.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 1245,
+		"stem": "piel",
+		"base": "בִּקֵּשׁ",
+		"root": "בקשׁ",
+		"family": "piel",
+		"reference": "https://www.blueletterbible.org/lexicon/h1245/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בִּקֵּשׁ",
+			"reference": "1Sam.13.14",
+			"wordId": "09xEy",
+			"morphology": "HVpp3ms",
+			"sourceLemma": "1245",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 5
+		}
+	},
+	{
+		"strongs": 4672,
+		"stem": "paal",
+		"base": "מָצָא",
+		"root": "מצא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h4672/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "מָצָא",
+			"reference": "1Chr.17.25",
+			"wordId": "13Aab",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "4672",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 27
+		}
+	},
+	{
+		"strongs": 7462,
+		"stem": "paal",
+		"base": "רָעָה",
+		"root": "רעה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h7462/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 1272,
+		"stem": "paal",
+		"base": "בָּרַח",
+		"root": "ברח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h1272/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "בָּרַח",
+			"reference": "1Kgs.11.23",
+			"wordId": "1142a",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "1272",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 7
+		}
+	},
+	{
+		"strongs": 6475,
+		"stem": "paal",
+		"base": "פָּצָה",
+		"root": "פצה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h6475/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 8199,
+		"stem": "paal",
+		"base": "שָׁפַט",
+		"root": "שׁפט",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h8199/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁפַט",
+			"reference": "1Kgs.3.28",
+			"wordId": "11hEY",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "8199",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 4
+		}
+	},
+	{
+		"strongs": 4910,
+		"stem": "paal",
+		"base": "מָשַׁל",
+		"root": "משׁל",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h4910/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 3462,
+		"stem": "paal",
+		"base": "יָשֵׁן",
+		"root": "ישׁן",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3462/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 3201,
+		"stem": "paal",
+		"base": "יָכֹל",
+		"root": "יכל",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3201/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָכֹל",
+			"reference": "1Chr.21.30",
+			"wordId": "13kG8",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3201",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Chr.xml",
+			"occurrences": 9
+		}
+	},
+	{
+		"strongs": 2583,
+		"stem": "paal",
+		"base": "חָנָה",
+		"root": "חנה",
+		"family": "III-he",
+		"reference": "https://www.blueletterbible.org/lexicon/h2583/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "חָנָה",
+			"reference": "1Sam.26.5",
+			"wordId": "09HcT",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2583",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Sam.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 6491,
+		"stem": "paal",
+		"base": "פָּקַח",
+		"root": "פקח",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h6491/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "פָּקַח",
+			"reference": "Job.27.19",
+			"wordId": "18dmq",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "6491",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Job.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 7891,
+		"stem": "paal",
+		"base": "שָׁר",
+		"root": "שׁיר",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h7891/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁר",
+			"reference": "Ps.7.1",
+			"wordId": "19XjR",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7891",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Ps.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 7043,
+		"stem": "piel",
+		"base": "קִלֵּל",
+		"root": "קלל",
+		"family": "piel",
+		"reference": "https://www.blueletterbible.org/lexicon/h7043/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "קִלֵּל",
+			"reference": "2Sam.19.22",
+			"wordId": "103aP",
+			"morphology": "HVpp3ms",
+			"sourceLemma": "7043",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Sam.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 6684,
+		"stem": "paal",
+		"base": "צָם",
+		"root": "צום",
+		"family": "hollow",
+		"reference": "https://www.blueletterbible.org/lexicon/h6684/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 7364,
+		"stem": "paal",
+		"base": "רָחַץ",
+		"root": "רחץ",
+		"family": "guttural",
+		"reference": "https://www.blueletterbible.org/lexicon/h7364/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "רָחַץ",
+			"reference": "Isa.4.4",
+			"wordId": "23DCB",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7364",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Isa.xml",
+			"occurrences": 3
+		}
+	},
+	{
+		"strongs": 2398,
+		"stem": "paal",
+		"base": "חָטָא",
+		"root": "חטא",
+		"family": "III-aleph",
+		"reference": "https://www.blueletterbible.org/lexicon/h2398/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "חָטָא",
+			"reference": "1Kgs.14.16",
+			"wordId": "11gWv",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "2398",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 30
+		}
+	},
+	{
+		"strongs": 7993,
+		"stem": "hifil",
+		"base": "הִשְׁלִיךְ",
+		"root": "שׁלך",
+		"family": "hifil",
+		"reference": "https://www.blueletterbible.org/lexicon/h7993/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "הִשְׁלִיךְ",
+			"reference": "2Kgs.23.12",
+			"wordId": "12u4q",
+			"morphology": "HC/Vhp3ms",
+			"sourceLemma": "c/7993",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Kgs.xml",
+			"occurrences": 8
+		}
+	},
+	{
+		"strongs": 7665,
+		"stem": "paal",
+		"base": "שָׁבַר",
+		"root": "שׁבר",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h7665/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "שָׁבַר",
+			"reference": "1Kgs.13.28",
+			"wordId": "118ey",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "7665",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/1Kgs.xml",
+			"occurrences": 2
+		}
+	},
+	{
+		"strongs": 3423,
+		"stem": "paal",
+		"base": "יָרַשׁ",
+		"root": "ירשׁ",
+		"family": "I-yod",
+		"reference": "https://www.blueletterbible.org/lexicon/h3423/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "יָרַשׁ",
+			"reference": "Jer.49.1",
+			"wordId": "246au",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3423",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/Jer.xml",
+			"occurrences": 1
+		}
+	},
+	{
+		"strongs": 5619,
+		"stem": "paal",
+		"base": "סָקַל",
+		"root": "סקל",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h5619/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "lexical",
+		"source": null
+	},
+	{
+		"strongs": 3789,
+		"stem": "paal",
+		"base": "כָּתַב",
+		"root": "כתב",
+		"family": "strong",
+		"reference": "https://www.blueletterbible.org/lexicon/h3789/wlc/wlc/0-1/",
+		"checks": [
+			"introduced-stem",
+			"masculine-base",
+			"family-classification"
+		],
+		"note": "",
+		"status": "attested",
+		"source": {
+			"form": "כָּתַב",
+			"reference": "2Chr.26.22",
+			"wordId": "14pGx",
+			"morphology": "HVqp3ms",
+			"sourceLemma": "3789",
+			"pausal": false,
+			"normalization": "Removed cantillation and meteg; normalized Hebrew presentation forms.",
+			"source": "https://github.com/openscriptures/morphhb/blob/master/wlc/2Chr.xml",
+			"occurrences": 10
+		}
+	}
+]

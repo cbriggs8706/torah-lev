@@ -1,0 +1,252 @@
+[
+	{
+		"strongs": 7650,
+		"tense": "Past (Qatal)",
+		"base": "נִשְׁבַּע",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿti", "class": "" }
+				],
+				"english": [
+					{ "text": "I swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) swore / took an oath", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿtem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) swore / took an oath", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" }
+				],
+				"translit": [
+					{ "text": "nishbaʿ", "class": "" }
+				],
+				"english": [
+					{ "text": "he swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbəʿa", "class": "" }
+				],
+				"english": [
+					{ "text": "she swore / took an oath", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbəʿu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbəʿu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

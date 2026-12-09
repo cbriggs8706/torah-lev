@@ -1,0 +1,485 @@
+[
+	{
+		"strongs": 5221,
+		"tense": "Present (Participle)",
+		"base": "הִכָּה",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "make", "class": "" }
+				],
+				"english": [
+					{ "text": "he is striking / hitting", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "maka", "class": "" }
+				],
+				"english": [
+					{ "text": "she is striking / hitting", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "makim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are striking / hitting", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "makot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are striking / hitting", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 5046,
+		"tense": "Present (Participle)",
+		"base": "הִגִּיד",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" }
+				],
+				"translit": [
+					{ "text": "magid", "class": "" }
+				],
+				"english": [
+					{ "text": "he is telling / reporting / declaring", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "magedet", "class": "" }
+				],
+				"english": [
+					{ "text": "she is telling / reporting / declaring", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "magidim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are telling / reporting / declaring", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "magidot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are telling / reporting / declaring", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 8248,
+		"tense": "Present (Participle)",
+		"base": "הִשְׁקָה",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "mashqe", "class": "" }
+				],
+				"english": [
+					{ "text": "he is giving water / causing to drink", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashqa", "class": "" }
+				],
+				"english": [
+					{ "text": "she is giving water / causing to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashqim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are giving water / causing to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashqot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are giving water / causing to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 7925,
+		"tense": "Present (Participle)",
+		"base": "הִשְׁכִּים",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ם", "class": "" }
+				],
+				"translit": [
+					{ "text": "mashkim", "class": "" }
+				],
+				"english": [
+					{ "text": "he is rising early", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashkima", "class": "" }
+				],
+				"english": [
+					{ "text": "she is rising early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashkimim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are rising early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashkimot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are rising early", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 7993,
+		"tense": "Present (Participle)",
+		"base": "הִשְׁלִיךְ",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
+				],
+				"translit": [
+					{ "text": "mashlikh", "class": "" }
+				],
+				"english": [
+					{ "text": "he is throwing / casting", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashlikha", "class": "" }
+				],
+				"english": [
+					{ "text": "she is throwing / casting", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashlikhim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are throwing / casting", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mashlikhot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are throwing / casting", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	}
+]

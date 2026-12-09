@@ -1,0 +1,105 @@
+[
+	{
+		"strongs": 7650,
+		"tense": "Imperative",
+		"base": "נִשְׁבַּע",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "ה", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ע", "class": "" }
+				],
+				"translit": [
+					{ "text": "hishavaʿ", "class": "" }
+				],
+				"english": [
+					{ "text": "swear / take an oath! (m. sg.)", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "ה", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishavʿi", "class": "" }
+				],
+				"english": [
+					{ "text": "swear / take an oath! (f. sg.)", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "ה", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishavʿu", "class": "" }
+				],
+				"english": [
+					{ "text": "swear / take an oath! (m. pl.)", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "ה", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishavaʿna", "class": "" }
+				],
+				"english": [
+					{ "text": "swear / take an oath! (f. pl.)", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	}
+]

@@ -54,12 +54,10 @@ export default async function HebrewVerbChartPage({ params }: Params) {
 	const hasData = Object.values(conjugations).some(
 		(arr) => Array.isArray(arr) && arr.length > 0
 	)
-	console.log('hasData', hasData)
 	if (!hasData) return notFound()
 
 	// ✅ Find the base verb info from index.json
 	const verb = allVerbs.find((v) => v.strongs === strongs)
-	console.log('verb', verb)
 	if (!verb) return notFound()
 
 	return (

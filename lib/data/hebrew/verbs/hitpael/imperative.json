@@ -1,0 +1,116 @@
+[
+	{
+		"strongs": 7812,
+		"tense": "Imperative",
+		"base": "הִשְׁתַּחֲוָה",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăve", "class": "" }
+				],
+				"english": [
+					{ "text": "bow down / prostrate oneself! (m. sg.)", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăvi", "class": "" }
+				],
+				"english": [
+					{ "text": "bow down / prostrate oneself! (f. sg.)", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăvu", "class": "" }
+				],
+				"english": [
+					{ "text": "bow down / prostrate oneself! (m. pl.)", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "bow down / prostrate oneself! (f. pl.)", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	}
+]

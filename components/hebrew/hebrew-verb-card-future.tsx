@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import HebrewVerbForm from './hebrew-verb-form'
 import {
 	FutureConjugationTable,
 	FutureConjugationRow,
@@ -17,18 +18,16 @@ export default function HebrewVerbFutureCard({ data, title }: Props) {
 		row ? (
 			<div className="flex flex-col items-center">
 				<div className="font-serif text-3xl sm:text-4xl text-center">
-					{row.hebrew.map((h, i) => (
-						<span key={i}>{h.char}</span>
-					))}
+					<HebrewVerbForm row={row} />
 				</div>
-				<div className="italic text-xs sm:text-sm text-red-600">
+				<div className="italic text-xs sm:text-sm text-gray-600">
 					{row.translit.map((t, i) => (
-						<span key={i}>{t.text}</span>
+						<span key={i} className={t.class}>{t.text}</span>
 					))}
 				</div>
 				<div className="text-[11px] sm:text-sm text-gray-700">
 					{row.english.map((e, i) => (
-						<span key={i}>{e.text}</span>
+						<span key={i} className={e.class}>{e.text}</span>
 					))}
 				</div>
 			</div>

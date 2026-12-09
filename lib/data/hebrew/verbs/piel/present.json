@@ -2,92 +2,586 @@
 	{
 		"strongs": 1288,
 		"tense": "Present (Participle)",
+		"base": "בֵּרַךְ",
 		"rows": [
 			{
 				"number": "s",
 				"gender": "m",
-				"hebrew": [{ "char": "מְבָרֵךְ", "class": "" }],
-				"translit": [{ "text": "mevarekh", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
+				],
+				"translit": [
+					{ "text": "məvarekh", "class": "" }
+				],
 				"english": [
-					{ "text": "I ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "he is blessing", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"number": "s",
 				"gender": "f",
-				"hebrew": [{ "char": "מְבָרֶכֶת", "class": "" }],
-				"translit": [{ "text": "mevarekhet", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məvarekhet", "class": "" }
+				],
 				"english": [
-					{ "text": "I (f.) ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "she is blessing", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"number": "p",
 				"gender": "m",
-				"hebrew": [{ "char": "מְבָרְכִים", "class": "" }],
-				"translit": [{ "text": "mevarkhim", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məvarkhim", "class": "" }
+				],
 				"english": [
-					{ "text": "we / you m. pl. / they m. ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "they (m.) are blessing", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"number": "p",
 				"gender": "f",
-				"hebrew": [{ "char": "מְבָרְכוֹת", "class": "" }],
-				"translit": [{ "text": "mevarkhot", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məvarkhot", "class": "" }
+				],
 				"english": [
-					{ "text": "we / you f. pl. / they f. ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "they (f.) are blessing", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	},
 	{
 		"strongs": 1696,
 		"tense": "Present (Participle)",
+		"base": "דִּבֵּר",
 		"rows": [
 			{
 				"number": "s",
 				"gender": "m",
-				"hebrew": [{ "char": "מְדַבֵּר", "class": "" }],
-				"translit": [{ "text": "medaber", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
+				],
+				"translit": [
+					{ "text": "mədaber", "class": "" }
+				],
 				"english": [
-					{ "text": "I ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "he is speaking", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"number": "s",
 				"gender": "f",
-				"hebrew": [{ "char": "מְדַבֶּרֶת", "class": "" }],
-				"translit": [{ "text": "medaberet", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mədaberet", "class": "" }
+				],
 				"english": [
-					{ "text": "I (f.) ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "she is speaking", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"number": "p",
 				"gender": "m",
-				"hebrew": [{ "char": "מְדַבְּרִים", "class": "" }],
-				"translit": [{ "text": "medabrim", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mədabrim", "class": "" }
+				],
 				"english": [
-					{ "text": "we / you m. pl. / they m. ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "they (m.) are speaking", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"number": "p",
 				"gender": "f",
-				"hebrew": [{ "char": "מְדַבְּרוֹת", "class": "" }],
-				"translit": [{ "text": "medabrot", "class": "" }],
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "mədabrot", "class": "" }
+				],
 				"english": [
-					{ "text": "we / you f. pl. / they f. ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "they (f.) are speaking", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 6680,
+		"tense": "Present (Participle)",
+		"base": "צִוָּה",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "məṣave", "class": "" }
+				],
+				"english": [
+					{ "text": "he is commanding", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məṣava", "class": "" }
+				],
+				"english": [
+					{ "text": "she is commanding", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məṣavim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are commanding", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məṣauot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are commanding", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 2505,
+		"tense": "Present (Participle)",
+		"base": "חִלֵּק",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "məḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "he is dividing / distributing", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məḥaleqet", "class": "" }
+				],
+				"english": [
+					{ "text": "she is dividing / distributing", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məḥalqim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are dividing / distributing", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məḥalqot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are dividing / distributing", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 1245,
+		"tense": "Present (Participle)",
+		"base": "בִּקֵּשׁ",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "məvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "he is seeking / requesting", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məvaqeshet", "class": "" }
+				],
+				"english": [
+					{ "text": "she is seeking / requesting", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məvaqshim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are seeking / requesting", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məvaqshot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are seeking / requesting", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 7043,
+		"tense": "Present (Participle)",
+		"base": "קִלֵּל",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "məqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "he is cursing", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məqalelet", "class": "" }
+				],
+				"english": [
+					{ "text": "she is cursing", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məqallim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are cursing", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "מ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "məqallot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are cursing", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	}

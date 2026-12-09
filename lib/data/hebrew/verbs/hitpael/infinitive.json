@@ -1,0 +1,36 @@
+[
+	{
+		"strongs": 7812,
+		"tense": "Infinitive",
+		"base": "הִשְׁתַּחֲוָה",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ləhishtaḥăot", "class": "" }
+				],
+				"english": [
+					{ "text": "to bow down / prostrate oneself", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

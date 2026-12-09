@@ -2,282 +2,1356 @@
 	{
 		"strongs": 1288,
 		"tense": "Future (Yiqtol)",
+		"base": "בֵּרַךְ",
 		"rows": [
 			{
 				"person": "1sc",
 				"hebrew": [
-					{ "char": "אֲ", "class": "" },
-					{ "char": "בָרֵךְ", "class": "" }
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
-				"translit": [{ "text": "avarekh", "class": "" }],
+				"translit": [
+					{ "text": "ʾăvarekh", "class": "" }
+				],
 				"english": [
-					{ "text": "I will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "I will bless", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "1pc",
 				"hebrew": [
-					{ "char": "נְ", "class": "" },
-					{ "char": "בָרֵךְ", "class": "" }
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
-				"translit": [{ "text": "nevarekh", "class": "" }],
+				"translit": [
+					{ "text": "nəvarekh", "class": "" }
+				],
 				"english": [
-					{ "text": "we will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "we will bless", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2ms",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "בָרֵךְ", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
-				"translit": [{ "text": "tevarekh", "class": "" }],
+				"translit": [
+					{ "text": "təvarekh", "class": "" }
+				],
 				"english": [
-					{ "text": "you (m. sg.) will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "you (m. sg.) will bless", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fs",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "בָרְכִי", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "tevarkhi", "class": "" }],
+				"translit": [
+					{ "text": "təvarkhi", "class": "" }
+				],
 				"english": [
-					{ "text": "you (f. sg.) will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "you (f. sg.) will bless", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "2mp",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "בָרְכוּ", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "tevarkhu", "class": "" }],
+				"translit": [
+					{ "text": "təvarăkhu", "class": "" }
+				],
 				"english": [
-					{ "text": "you (m. pl.) will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "you (m. pl.) will bless", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fp",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "בָרֵכְנָה", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "tevarekh’nah", "class": "" }],
+				"translit": [
+					{ "text": "təvarakhna", "class": "" }
+				],
 				"english": [
-					{ "text": "you (f. pl.) will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "you (f. pl.) will bless", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3ms",
 				"hebrew": [
-					{ "char": "יְ", "class": "" },
-					{ "char": "בָרֵךְ", "class": "" }
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
-				"translit": [{ "text": "yevarekh", "class": "" }],
+				"translit": [
+					{ "text": "yəvarekh", "class": "" }
+				],
 				"english": [
-					{ "text": "he/it will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "he will bless", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fs",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "בָרֵךְ", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
-				"translit": [{ "text": "tevarekh", "class": "" }],
+				"translit": [
+					{ "text": "təvarekh", "class": "" }
+				],
 				"english": [
-					{ "text": "she/it will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "she will bless", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3mp",
 				"hebrew": [
-					{ "char": "יְ", "class": "" },
-					{ "char": "בָרְכוּ", "class": "" }
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "yevarkhu", "class": "" }],
+				"translit": [
+					{ "text": "yəvarekhu", "class": "" }
+				],
 				"english": [
-					{ "text": "they (m.) will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "they (m.) will bless", "class": "" }
+				],
+				"status": "attested",
+				"note": "Attested pausal form; vocalization reflects its Biblical context."
 			},
 			{
 				"person": "3fp",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "בָרֵכְנָה", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "tevarekh’nah", "class": "" }],
+				"translit": [
+					{ "text": "təvarakhna", "class": "" }
+				],
 				"english": [
-					{ "text": "they (f.) will ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "they (f.) will bless", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	},
 	{
 		"strongs": 1696,
 		"tense": "Future (Yiqtol)",
+		"base": "דִּבֵּר",
 		"rows": [
 			{
 				"person": "1sc",
 				"hebrew": [
-					{ "char": "אֲ", "class": "" },
-					{ "char": "דַבֵּר", "class": "" }
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "a", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "ʾădaber", "class": "" }
 				],
 				"english": [
-					{ "text": "I will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "I will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "1pc",
 				"hebrew": [
-					{ "char": "נְ", "class": "" },
-					{ "char": "דַבֵּר", "class": "" }
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "ne", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "nədaber", "class": "" }
 				],
 				"english": [
-					{ "text": "we will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "we will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2ms",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "דַבֵּר", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "te", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "tədaber", "class": "" }
 				],
 				"english": [
-					{ "text": "you (m. sg.) will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "you (m. sg.) will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fs",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "דַבְּרִי", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "te", "class": "" },
-					{ "text": "dabri", "class": "" }
+					{ "text": "tədaberi", "class": "" }
 				],
 				"english": [
-					{ "text": "you (f. sg.) will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "you (f. sg.) will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2mp",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "דַבְּרוּ", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "te", "class": "" },
-					{ "text": "dabru", "class": "" }
+					{ "text": "tədabru", "class": "" }
 				],
 				"english": [
-					{ "text": "you (m. pl.) will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "you (m. pl.) will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fp",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "דַבֵּרְנָה", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "te", "class": "" },
-					{ "text": "dabernah", "class": "" }
+					{ "text": "tədabarna", "class": "" }
 				],
 				"english": [
-					{ "text": "you (f. pl.) will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "you (f. pl.) will speak", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3ms",
 				"hebrew": [
-					{ "char": "יְ", "class": "" },
-					{ "char": "דַבֵּר", "class": "" }
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "ye", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "yədaber", "class": "" }
 				],
 				"english": [
-					{ "text": "he/it will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "he will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fs",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "דַבֵּר", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "te", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "tədaber", "class": "" }
 				],
 				"english": [
-					{ "text": "she/it will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "she will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3mp",
 				"hebrew": [
-					{ "char": "יְ", "class": "" },
-					{ "char": "דַבְּרוּ", "class": "" }
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "ye", "class": "" },
-					{ "text": "dabru", "class": "" }
+					{ "text": "yədabru", "class": "" }
 				],
 				"english": [
-					{ "text": "they (m.) will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "they (m.) will speak", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fp",
 				"hebrew": [
-					{ "char": "תְ", "class": "" },
-					{ "char": "דַבֵּרְנָה", "class": "" }
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "te", "class": "" },
-					{ "text": "dabernah", "class": "" }
+					{ "text": "tədaberna", "class": "" }
 				],
 				"english": [
-					{ "text": "they (f.) will ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "they (f.) will speak", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 6680,
+		"tense": "Future (Yiqtol)",
+		"base": "צִוָּה",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "ʾăṣave", "class": "" }
+				],
+				"english": [
+					{ "text": "I will command", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "nəṣave", "class": "" }
+				],
+				"english": [
+					{ "text": "we will command", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "təṣave", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) will command", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təṣavi", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) will command", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təṣauu", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) will command", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təṣaveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) will command", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "yəṣave", "class": "" }
+				],
+				"english": [
+					{ "text": "he will command", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "təṣave", "class": "" }
+				],
+				"english": [
+					{ "text": "she will command", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "yəṣauu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) will command", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təṣaveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) will command", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 2505,
+		"tense": "Future (Yiqtol)",
+		"base": "חִלֵּק",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "ʾăḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "I will divide / distribute", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "nəḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "we will divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "təḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) will divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təḥalqi", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) will divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təḥalqu", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) will divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təḥalaqna", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) will divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "yəḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "he will divide / distribute", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "təḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "she will divide / distribute", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "yəḥalqu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) will divide / distribute", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təḥalaqna", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) will divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 1245,
+		"tense": "Future (Yiqtol)",
+		"base": "בִּקֵּשׁ",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "ʾăvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "I will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "nəvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "we will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "təvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təvaqshi", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təvaqshu", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təvaqashna", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) will seek / request", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "yəvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "he will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "təvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "she will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "yəvaqshu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) will seek / request", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təvaqashna", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) will seek / request", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 7043,
+		"tense": "Future (Yiqtol)",
+		"base": "קִלֵּל",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "ʾăqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "I will curse", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "nəqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "we will curse", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "təqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) will curse", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təqalli", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) will curse", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təqallu", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) will curse", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təqalalna", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) will curse", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "yəqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "he will curse", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "təqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "she will curse", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "yəqallu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) will curse", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "təqalalna", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) will curse", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	}

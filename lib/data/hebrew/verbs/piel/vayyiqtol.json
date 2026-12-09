@@ -2,160 +2,609 @@
 	{
 		"strongs": 1288,
 		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "בֵּרַךְ",
 		"rows": [
 			{
 				"person": "3ms",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "י", "class": "" },
-					{ "char": "ְ", "class": "" },
-					{ "char": "בָרֶךְ", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "ye", "class": "" },
-					{ "text": "varekh", "class": "" }
+					{ "text": "vayvarekh", "class": "" }
 				],
 				"english": [
-					{ "text": "and he ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "and he blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fs",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "תְּ", "class": "" },
-					{ "char": "בָרֶךְ", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "te", "class": "" },
-					{ "text": "varekh", "class": "" }
+					{ "text": "vatvarekh", "class": "" }
 				],
 				"english": [
-					{ "text": "and she ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "and she blessed", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3mp",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "י", "class": "" },
-					{ "char": "ְ", "class": "" },
-					{ "char": "בָרְכוּ", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "ye", "class": "" },
-					{ "text": "varkhu", "class": "" }
+					{ "text": "vayvarăkhu", "class": "" }
 				],
 				"english": [
-					{ "text": "and they (m.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "and they (m.) blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fp",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
 					{ "char": "ַ", "class": "" },
-					{ "char": "תְּ", "class": "" },
-					{ "char": "בָרֵכְנָה", "class": "" }
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "te", "class": "" },
-					{ "text": "varekh’nah", "class": "" }
+					{ "text": "vatvarakhna", "class": "" }
 				],
 				"english": [
-					{ "text": "and they (f.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "and they (f.) blessed", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	},
 	{
 		"strongs": 1696,
 		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "דִּבֵּר",
 		"rows": [
 			{
 				"person": "3ms",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "י", "class": "" },
-					{ "char": "ְ", "class": "" },
-					{ "char": "דַּבֵּר", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "ye", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "vaydaber", "class": "" }
 				],
 				"english": [
-					{ "text": "and he ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "and he spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fs",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "תְּ", "class": "" },
-					{ "char": "דַּבֵּר", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "te", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "vatdaber", "class": "" }
 				],
 				"english": [
-					{ "text": "and she ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "and she spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3mp",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "י", "class": "" },
-					{ "char": "ְ", "class": "" },
-					{ "char": "דִּבְּרוּ", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "ye", "class": "" },
-					{ "text": "dibru", "class": "" }
+					{ "text": "vaydabru", "class": "" }
 				],
 				"english": [
-					{ "text": "and they (m.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "and they (m.) spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fp",
 				"hebrew": [
-					{ "char": "ו", "class": "" },
-					{ "char": "ַ", "class": "" },
-					{ "char": "תְּ", "class": "" },
-					{ "char": "דַּבֵּרְנָה", "class": "" }
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "va", "class": "" },
-					{ "text": "te", "class": "" },
-					{ "text": "dabber’nah", "class": "" }
+					{ "text": "vatdaberna", "class": "" }
 				],
 				"english": [
-					{ "text": "and they (f.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "and they (f.) spoke", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 6680,
+		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "צִוָּה",
+		"rows": [
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" }
+				],
+				"translit": [
+					{ "text": "vayṣav", "class": "" }
+				],
+				"english": [
+					{ "text": "and he commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" }
+				],
+				"translit": [
+					{ "text": "vatṣav", "class": "" }
+				],
+				"english": [
+					{ "text": "and she commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayṣauu", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (m.) commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatṣaveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (f.) commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 2505,
+		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "חִלֵּק",
+		"rows": [
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "vayḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "and he divided / distributed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "vatḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "and she divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayḥalqu", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (m.) divided / distributed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatḥalaqna", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (f.) divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 1245,
+		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "בִּקֵּשׁ",
+		"rows": [
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "vayvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "and he sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "vatvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "and she sought / requested", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayvaqshu", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (m.) sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatvaqashna", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (f.) sought / requested", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 7043,
+		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "קִלֵּל",
+		"rows": [
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "vayqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "and he cursed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "vatqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "and she cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayqallu", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (m.) cursed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatqalalna", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (f.) cursed", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	}
