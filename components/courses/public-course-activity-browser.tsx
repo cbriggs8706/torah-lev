@@ -129,46 +129,52 @@ export default function PublicCourseActivityBrowser({
 			]),
 		)
 
-		return lessons.map((lesson) => ({
-			...lesson,
-			scheduledDate: scheduledDates.get(lesson.publicCourseLessonId) ?? null,
-			activities: lesson.activities
+		return lessons.map((lesson, index) => {
+			const activities = lesson.activities
 				.filter((activity) => activity.isEnabled)
 				.sort((a, b) => a.order - b.order)
-				.map((activity) => ({
+				.map((activity) => {
+					const progress = progressByActivityId.get(activity.id)
+					return {
+						...activity,
+						isCompleted: isVideoActivityComplete(
+							lesson,
+							activity,
+							completedLessonVideoIdSet,
+							progress?.status,
+						),
+						href: buildPublicCourseActivityHref({
+							activityKey: activity.activityKey,
+							courseId: lesson.platformCourseId,
+							lessonNumber: lesson.lessonNumber ?? String(index + 1),
+							publicCourseId: courseId,
+							publicCourseLessonId: lesson.publicCourseLessonId,
+							publicCourseLessonActivityId: activity.id,
+							enrollmentId: enrollment?.id ?? null,
+							lessonScriptId: lesson.lessonScriptId,
+							lessonScriptPartBId: lesson.lessonScriptPartBId,
+							lessonScriptReviewId: lesson.lessonScriptReviewId,
+							filterConfig: activity.filterConfig,
+						}),
+					}
+				})
+			const firstActivity = activities[0]
+			const pendingPrerequisite = firstActivity?.href && !firstActivity.isCompleted
+
+			return {
+				...lesson,
+				scheduledDate: scheduledDates.get(lesson.publicCourseLessonId) ?? null,
+				activities: activities.map((activity, activityIndex) => ({
 					...activity,
-					progress: progressByActivityId.get(activity.id) ?? null,
+					isLocked: Boolean(pendingPrerequisite && activityIndex > 0 && !activity.isCompleted),
 				})),
-		}))
-	}, [enrollment, lessons])
-
-	const nextActivityId = useMemo(() => {
-		for (const lesson of lessonsWithSchedule) {
-			for (const activity of lesson.activities) {
-				const isCompleted =
-					getPublicCourseActivityVideoId({
-						activityKey: activity.activityKey,
-						filterConfig: activity.filterConfig,
-						lessonScriptId: lesson.lessonScriptId,
-						lessonScriptPartBId: lesson.lessonScriptPartBId,
-						lessonScriptReviewId: lesson.lessonScriptReviewId,
-					}) != null
-						? isVideoActivityComplete(
-								lesson,
-								activity,
-								completedLessonVideoIdSet,
-								activity.progress?.status,
-						  )
-						: activity.progress?.status === 'completed'
-
-				if (!isCompleted) {
-					return activity.id
-				}
 			}
-		}
+		})
+	}, [completedLessonVideoIdSet, courseId, enrollment, lessons])
 
-		return null
-	}, [completedLessonVideoIdSet, lessonsWithSchedule])
+	const nextActivityId = lessonsWithSchedule
+		.flatMap((lesson) => lesson.activities)
+		.find((activity) => activity.href && !activity.isLocked && !activity.isCompleted)?.id
 
 	const fallbackTargetEndDate = enrollment?.targetEndDate ?? new Date().toISOString().slice(0, 10)
 
@@ -251,39 +257,9 @@ export default function PublicCourseActivityBrowser({
 
 			<div className="space-y-8">
 				{lessonsWithSchedule.map((lesson, index) => {
-					const firstActivity = lesson.activities[0] ?? null
-					const firstCompleted =
-						firstActivity &&
-						getPublicCourseActivityVideoId({
-							activityKey: firstActivity.activityKey,
-							filterConfig: firstActivity.filterConfig,
-							lessonScriptId: lesson.lessonScriptId,
-							lessonScriptPartBId: lesson.lessonScriptPartBId,
-							lessonScriptReviewId: lesson.lessonScriptReviewId,
-						}) != null
-							? isVideoActivityComplete(
-									lesson,
-									firstActivity,
-									completedLessonVideoIdSet,
-									firstActivity.progress?.status,
-							  )
-							: firstActivity?.progress?.status === 'completed'
 					const lessonTotalActivities = lesson.activities.length
-					const lessonCompletedActivities = lesson.activities.filter((activity) =>
-						getPublicCourseActivityVideoId({
-							activityKey: activity.activityKey,
-							filterConfig: activity.filterConfig,
-							lessonScriptId: lesson.lessonScriptId,
-							lessonScriptPartBId: lesson.lessonScriptPartBId,
-							lessonScriptReviewId: lesson.lessonScriptReviewId,
-						}) != null
-							? isVideoActivityComplete(
-									lesson,
-									activity,
-									completedLessonVideoIdSet,
-									activity.progress?.status,
-							  )
-							: activity.progress?.status === 'completed',
+					const lessonCompletedActivities = lesson.activities.filter(
+						(activity) => activity.isCompleted,
 					).length
 					const lessonProgressPercent =
 						lessonTotalActivities > 0
@@ -335,41 +311,12 @@ export default function PublicCourseActivityBrowser({
 								dir="rtl"
 								className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4"
 							>
-								{lesson.activities.map((activity, activityIndex) => {
+								{lesson.activities.map((activity) => {
 									const presentation = getActivityPresentation(activity)
 									if (!presentation) return null
 
-									const isFirst = activityIndex === 0
-									const isCompleted =
-										getPublicCourseActivityVideoId({
-											activityKey: activity.activityKey,
-											filterConfig: activity.filterConfig,
-											lessonScriptId: lesson.lessonScriptId,
-											lessonScriptPartBId: lesson.lessonScriptPartBId,
-											lessonScriptReviewId: lesson.lessonScriptReviewId,
-										}) != null
-											? isVideoActivityComplete(
-													lesson,
-													activity,
-													completedLessonVideoIdSet,
-													activity.progress?.status,
-											  )
-											: activity.progress?.status === 'completed'
+									const { href, isCompleted, isLocked } = activity
 									const isCurrent = activity.id === nextActivityId
-									const isLocked = !isFirst && !firstCompleted
-									const href = buildPublicCourseActivityHref({
-										activityKey: activity.activityKey,
-										courseId: lesson.platformCourseId,
-										lessonNumber: lesson.lessonNumber ?? String(index + 1),
-										publicCourseId: courseId,
-										publicCourseLessonId: lesson.publicCourseLessonId,
-										publicCourseLessonActivityId: activity.id,
-										enrollmentId: enrollment?.id ?? null,
-										lessonScriptId: lesson.lessonScriptId,
-										lessonScriptPartBId: lesson.lessonScriptPartBId,
-										lessonScriptReviewId: lesson.lessonScriptReviewId,
-										filterConfig: activity.filterConfig,
-									})
 
 									const cardContent = (
 										<div
@@ -389,7 +336,7 @@ export default function PublicCourseActivityBrowser({
 											)}
 										>
 											{isCurrent ? (
-												<div className="absolute -top-3 inset-x-0 z-20 mx-auto w-fit rounded-xl border-2 bg-white px-3 py-2.5 font-bold uppercase tracking-wide text-sky-600 animate-bounce">
+												<div className="absolute -top-3 inset-x-0 z-20 mx-auto w-fit rounded-xl border-2 bg-white px-3 py-2.5 font-bold uppercase tracking-wide text-sky-600 motion-safe:animate-bounce">
 													Start
 													<div className="absolute left-1/2 -bottom-2 h-0 w-0 -translate-x-1/2 transform border-x-8 border-x-transparent border-t-8" />
 												</div>
@@ -405,7 +352,7 @@ export default function PublicCourseActivityBrowser({
 											<div className="relative flex h-[92px] w-[92px] items-center justify-center">
 												<Image
 													src={presentation.iconSrc}
-													alt={presentation.label}
+													alt=""
 													height={70}
 													width={93}
 													className={`h-[72px] w-[72px] object-contain drop-shadow-md ${
@@ -432,9 +379,11 @@ export default function PublicCourseActivityBrowser({
 													{presentation.label}
 												</p>
 												<p className="text-xs text-slate-500">
-													{isLocked
-														? 'Finish the introduction first to unlock this activity.'
-														: `Open this lesson's ${presentation.label.toLowerCase()}.`}
+													{!href
+														? 'This activity is unavailable.'
+														: isLocked
+															? 'Finish the first activity to unlock this activity.'
+															: `Open this lesson's ${presentation.label.toLowerCase()}.`}
 												</p>
 											</div>
 
@@ -452,7 +401,9 @@ export default function PublicCourseActivityBrowser({
 													? 'Start here'
 													: isCompleted
 														? 'Review'
-														: 'Not started'}
+														: href
+																	? 'Not started'
+																	: 'Unavailable'}
 											</div>
 										</div>
 									)
@@ -472,7 +423,7 @@ export default function PublicCourseActivityBrowser({
 										<Link
 											key={`${lesson.publicCourseLessonId}-${activity.id}`}
 											href={href}
-											className="group"
+											className="group rounded-3xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-700"
 											prefetch={false}
 										>
 											{cardContent}
