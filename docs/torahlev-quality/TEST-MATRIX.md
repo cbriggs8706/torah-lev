@@ -1,0 +1,202 @@
+# Test matrix
+
+## Executed checks
+
+| Check | Result |
+| --- | --- |
+| Introduction missing media ID, then quiz | Base fails on missing quiz link. Patched component marks introduction unavailable and links to the quiz as the next activity. |
+| Working introduction pending | Patched component links to the video and keeps the quiz gated. |
+| Working introduction completed | Patched component links to the quiz. |
+| Disabled introduction | Patched component omits the disabled entry and links to the quiz. |
+| Completed quiz with a currently unfinished introduction | Patched component links to the quiz for review. |
+| Course render regression | Pass with `node --import tsx scripts/test-public-course-activity-browser.ts`. Server-rendered fixtures use the production component. |
+| Scheduled URLs | Pass for all 13 activity definitions with configured fixture references. Checks route files and lesson, enrollment, activity, and return parameters. |
+| Production build | Webpack compilation failed while fetching Google Fonts in the Cloud environment. |
+| Flashcard scheduler suite | Pass with `node --import tsx scripts/test-flashcard-scheduler.ts`. |
+| Focused ESLint | Pass on changed component and regression script. |
+| Type check | Default check stops on deprecated `downlevelIteration` with TypeScript 6. Retrying with `--ignoreDeprecations 6.0` surfaces errors outside the changed files, including public-course typing. |
+| Production Chrome | Blocked by `ERR_TUNNEL_CONNECTION_FAILED` while opening the homepage. |
+
+## Coverage still needed
+
+| Area | Activity or workflow | Current status |
+| --- | --- | --- |
+| Catalog and roles | Guest, anonymous sign-in, non-enrolled, enrolled, group member, group owner, admin | Source entry points identified. Runtime blocked by access and fixture data. |
+| Scheduled media | Introduction (script), Part B, Review, Video, Song | Introduction gate tested with render fixtures. End-to-end media and completion pending for all five. |
+| Scheduled vocabulary and practice | Words, Phrases, Flashcards, Quiz, Matchup, Opposites, Spelling, Scramble | Quiz card launch eligibility tested. Actual submissions, scoring, and course mapping pending for all eight. Flashcard scheduler unit checks passed. |
+| Persistence | Enrollment updates, resume, reload, retry, repeated/concurrent completion, expiry, return from activity | Pending disposable database and test users. |
+| Content | Missing scripts, stale IDs, zero vocabulary matches, optional and disabled entries, live per-course inventory | Missing ID and disabled fixtures tested. Live course rows unavailable. |
+| Browser and accessibility | Chrome desktop, Firefox, WebKit, mobile portrait/landscape, keyboard, screen reader, zoom/text size, mixed RTL, niqqud, reduced motion | Pending runnable browser app and representative course content. |
+| Broader site | Links, errors, CRUD, touch and keyboard, response time, media loading | Route inventory only. Runtime sweep pending. |
+
+## Route inventory
+
+Generated from tracked App Router page and handler entry points. Route groups are omitted. Treat this as a static inventory of implemented entry files. Runtime visibility and role requirements remain to be verified.
+
+### Learner and public pages (62)
+
+- `/`
+- `/auth/signin`
+- `/buttons`
+- `/calendar`
+- `/courses`
+- `/courses/public/[id]`
+- `/courses/study-group/[studyGroupId]/[courseId]`
+- `/curriculum`
+- `/dev-roadmap`
+- `/he/construct-absolute`
+- `/he/construct-absolute/conversion`
+- `/he/construct-absolute/identify-form`
+- `/he/construct-absolute/word-sort`
+- `/he/dashboard`
+- `/he/dictionary`
+- `/he/flashcards`
+- `/he/grammar-lessons`
+- `/he/introduction`
+- `/he/leaderboard`
+- `/he/learn`
+- `/he/letter-quiz`
+- `/he/matchup`
+- `/he/memorize`
+- `/he/mistaken`
+- `/he/music`
+- `/he/music/[id]`
+- `/he/number-quiz`
+- `/he/opposites`
+- `/he/prayer`
+- `/he/prayer/[id]`
+- `/he/quiz`
+- `/he/scramble`
+- `/he/scripture`
+- `/he/scripture/[id]`
+- `/he/sentence-builder`
+- `/he/speed-quiz`
+- `/he/spelling`
+- `/he/stories`
+- `/he/stories/[id]`
+- `/he/syllables`
+- `/he/tanakh-books`
+- `/he/verbs`
+- `/he/verbs/[binyan]/[id]`
+- `/he/videos`
+- `/he/videos/[id]`
+- `/he/vocabulary`
+- `/he/vowel-quiz`
+- `/he/vowels`
+- `/he/vowels/historic-short`
+- `/he/vowels/sorting`
+- `/help`
+- `/learn`
+- `/learnssss`
+- `/lesson`
+- `/lesson/[lessonId]`
+- `/market`
+- `/progress`
+- `/study-group/[id]`
+- `/study-group/[id]/messages`
+- `/study-group/[id]/settings`
+- `/test`
+- `/timer`
+
+### Admin pages (29)
+
+- `/admin`
+- `/admin/[...slug]`
+- `/admin/challenge/[[...slug]]`
+- `/admin/challengeOption/[[...slug]]`
+- `/admin/challengeOptions`
+- `/admin/challengeOptions/[...slug]`
+- `/admin/challenges`
+- `/admin/challenges/[...slug]`
+- `/admin/construct-absolute-words`
+- `/admin/construct-absolute-words/[...slug]`
+- `/admin/course/[[...slug]]`
+- `/admin/courses`
+- `/admin/courses/[...slug]`
+- `/admin/el-lesson-scripts`
+- `/admin/el-lesson-scripts/[...slug]`
+- `/admin/english-lesson-scripts/[[...slug]]`
+- `/admin/generate-challenges`
+- `/admin/grammar-lessons`
+- `/admin/grammar-lessons/[...slug]`
+- `/admin/lesson/[[...slug]]`
+- `/admin/lessons`
+- `/admin/lessons/[...slug]`
+- `/admin/unit/[[...slug]]`
+- `/admin/units`
+- `/admin/units/[...slug]`
+- `/admin/vocab-entries`
+- `/admin/vocab-entries/[...slug]`
+- `/admin/vocab-intros`
+- `/admin/vocab-relations`
+
+### API handlers (68)
+
+- `/api/admin/impersonation`
+- `/api/auth/[...nextauth]`
+- `/api/award-points`
+- `/api/challengeOptions`
+- `/api/challengeOptions/[challengeOptionId]`
+- `/api/challenges`
+- `/api/challenges/[challengeId]`
+- `/api/construct-absolute-words`
+- `/api/construct-absolute-words/[id]`
+- `/api/curriculum`
+- `/api/curriculum/[courseId]`
+- `/api/curriculum/[courseId]/lessons`
+- `/api/el-lesson-scripts`
+- `/api/el-lesson-scripts/[lessonScriptId]`
+- `/api/english-lesson-scripts`
+- `/api/english-lesson-scripts/[lessonScriptId]`
+- `/api/flashcards/history`
+- `/api/flashcards/review`
+- `/api/flashcards/session`
+- `/api/flashcards/settings`
+- `/api/flashcards/status`
+- `/api/flashcards/update`
+- `/api/generate-challenges`
+- `/api/grammar-lessons`
+- `/api/grammar-lessons/[grammarLessonId]`
+- `/api/guest`
+- `/api/guest-course`
+- `/api/he-lesson-scripts`
+- `/api/he-lesson-scripts/[lessonScriptId]`
+- `/api/he-music-library`
+- `/api/he-stories`
+- `/api/he-stories/[storyId]`
+- `/api/lessons`
+- `/api/lessons/[lessonId]`
+- `/api/lessons/[lessonId]/challenges`
+- `/api/preview-challenges`
+- `/api/public-course-activity-options`
+- `/api/public-course-activity-progress`
+- `/api/public-courses`
+- `/api/public-courses/[courseId]`
+- `/api/public-courses/[courseId]/enrollment`
+- `/api/public-courses/[courseId]/lessons`
+- `/api/public/curriculum`
+- `/api/public/curriculum/[courseId]/lessons`
+- `/api/public/lessons`
+- `/api/public/lessons/[lessonId]`
+- `/api/public/lessons/by-ids`
+- `/api/public/units`
+- `/api/reduce-course-heart`
+- `/api/spelling-completion`
+- `/api/study-groups/[id]/courses`
+- `/api/study-groups/[id]/courses/[courseId]`
+- `/api/study-groups/[id]/join`
+- `/api/study-groups/[id]/members`
+- `/api/study-groups/[id]/messages`
+- `/api/study-groups/[id]/schedule`
+- `/api/study-groups/[id]/schedule/[scheduleId]`
+- `/api/study-groups/[id]/schedule/options`
+- `/api/units`
+- `/api/units/[unitId]`
+- `/api/upload`
+- `/api/video-media-upload`
+- `/api/videos`
+- `/api/videos/[videoId]`
+- `/api/vocab-entries`
+- `/api/vocab-entries/[id]`
+- `/api/vocab-media-upload`
+- `/api/vocab-relations`
