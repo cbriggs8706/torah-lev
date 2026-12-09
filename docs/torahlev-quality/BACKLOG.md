@@ -2,6 +2,9 @@
 
 | Priority | Finding | Status and next action |
 | --- | --- | --- |
+| P1 | English-course sidebar throws because `BookOpen` / `BookDashed` are not imported. | Reproduced on clean main `e26b398c`; fixed with two imports. Regression verifies course 12, 24 course/locale contexts, and the Hebrew friend-only gate. Ready for owner merge review. |
+| P2 | Repository-wide type checks fail before and after the recovered verb work. | Baseline comparison shows no new errors; sidebar fix removes two. Existing route/course/Supabase typing and TypeScript 6 configuration work require a separate focused milestone. Production build skips types. |
+| P2 | Recovered verb charts include 1,552 reconstructed and 98 unavailable cells. | Coverage/provenance and all desktop/mobile renderings validated. Preserve explicit labels; content owner can review `docs/hebrew-verbs/review.json` before accepting the branch. No independent expert certification claimed. |
 | P1 | Unlaunchable first activity locks the lesson. | Component regression reproduced and verified. Measure live prevalence when read-only course data becomes available. |
 | P1 | Completion and rewards may diverge during retry or concurrent submission. | Suspected. Exercise valid simultaneous submissions and injected persistence failures in a disposable database, then design an atomic write. |
 | P1 | Returning to the course page may show a stale progress snapshot. | Suspected. Test browser Back, in-app return, reload, and session expiry. The course browser initializes enrollment from props and keeps a client copy. |

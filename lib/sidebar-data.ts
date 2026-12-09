@@ -1,5 +1,7 @@
 import {
 	BookAudio,
+	BookDashed,
+	BookOpen,
 	Brain,
 	HeartHandshake,
 	Library,
