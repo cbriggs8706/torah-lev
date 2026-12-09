@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import HebrewVerbForm from './hebrew-verb-form'
 import {
 	VayyiqtolConjugationTable,
 	VayyiqtolConjugationRow,
@@ -29,11 +30,7 @@ export default function HebrewVayyiqtolVerbChart({ data }: Props) {
 	const renderHebrew = (row?: VayyiqtolConjugationRow) =>
 		row ? (
 			<div className="font-serif text-4xl leading-snug text-center">
-				{row.hebrew.map((h, i) => (
-					<span key={i} className={h.class}>
-						{h.char}
-					</span>
-				))}
+				<HebrewVerbForm row={row} />
 			</div>
 		) : (
 			<div className="text-gray-300">—</div>

@@ -2,50 +2,164 @@
 	{
 		"strongs": 1288,
 		"tense": "Infinitive",
+		"base": "בֵּרַךְ",
 		"rows": [
 			{
 				"person": "inf",
 				"hebrew": [
-					{ "char": "ל", "class": "" },
-					{ "char": "ְ", "class": "" },
-					{ "char": "בָּ", "class": "" },
-					{ "char": "רֵ", "class": "" },
-					{ "char": "ךְ", "class": "" }
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
 				"translit": [
-					{ "text": "le", "class": "" },
-					{ "text": "varekh", "class": "" }
+					{ "text": "ləvarekh", "class": "" }
 				],
 				"english": [
-					{ "text": "to ", "class": "" },
-					{ "text": "bless", "class": "font-bold" }
-				]
+					{ "text": "to bless", "class": "" }
+				],
+				"status": "attested"
 			}
 		]
 	},
 	{
 		"strongs": 1696,
 		"tense": "Infinitive",
+		"base": "דִּבֵּר",
 		"rows": [
 			{
 				"person": "inf",
 				"hebrew": [
-					{ "char": "ל", "class": "" },
-					{ "char": "ְ", "class": "" },
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
 					{ "char": "ד", "class": "" },
-					{ "char": "ַ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
 					{ "char": "ב", "class": "" },
 					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
 					{ "char": "ר", "class": "" }
 				],
 				"translit": [
-					{ "text": "le", "class": "" },
-					{ "text": "daber", "class": "" }
+					{ "text": "lədaber", "class": "" }
 				],
 				"english": [
-					{ "text": "to ", "class": "" },
-					{ "text": "speak", "class": "font-bold" }
-				]
+					{ "text": "to speak", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 6680,
+		"tense": "Infinitive",
+		"base": "צִוָּה",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "צ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ləṣauot", "class": "" }
+				],
+				"english": [
+					{ "text": "to command", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 2505,
+		"tense": "Infinitive",
+		"base": "חִלֵּק",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "ləḥaleq", "class": "" }
+				],
+				"english": [
+					{ "text": "to divide / distribute", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 1245,
+		"tense": "Infinitive",
+		"base": "בִּקֵּשׁ",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "ləvaqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "to seek / request", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 7043,
+		"tense": "Infinitive",
+		"base": "קִלֵּל",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "ləqalel", "class": "" }
+				],
+				"english": [
+					{ "text": "to curse", "class": "" }
+				],
+				"status": "attested"
 			}
 		]
 	}

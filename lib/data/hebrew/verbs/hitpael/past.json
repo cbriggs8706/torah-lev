@@ -1,0 +1,278 @@
+[
+	{
+		"strongs": 7812,
+		"tense": "Past (Qatal)",
+		"base": "הִשְׁתַּחֲוָה",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveyti", "class": "" }
+				],
+				"english": [
+					{ "text": "I bowed down / prostrated myself", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveynu", "class": "" }
+				],
+				"english": [
+					{ "text": "we bowed down / prostrated ourselves", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveyta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) bowed down / prostrated yourself", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveyt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) bowed down / prostrated yourself", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveytem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) bowed down / prostrated yourselves", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăveyten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) bowed down / prostrated yourselves", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăva", "class": "" }
+				],
+				"english": [
+					{ "text": "he bowed down / prostrated himself", "class": "" }
+				],
+				"status": "reconstructed",
+				"note": "Traditional Hitpael chart; this irregular worship paradigm is also classified as Hishtaphel."
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăvta", "class": "" }
+				],
+				"english": [
+					{ "text": "she bowed down / prostrated herself", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăvu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) bowed down / prostrated themselves", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishtaḥăvu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) bowed down / prostrated themselves", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

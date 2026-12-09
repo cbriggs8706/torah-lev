@@ -1,0 +1,150 @@
+[
+	{
+		"strongs": 5221,
+		"tense": "Infinitive",
+		"base": "הִכָּה",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ləhakot", "class": "" }
+				],
+				"english": [
+					{ "text": "to strike / hit", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 5046,
+		"tense": "Infinitive",
+		"base": "הִגִּיד",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" }
+				],
+				"translit": [
+					{ "text": "ləhagid", "class": "" }
+				],
+				"english": [
+					{ "text": "to tell / report / declare", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 8248,
+		"tense": "Infinitive",
+		"base": "הִשְׁקָה",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ləhashqot", "class": "" }
+				],
+				"english": [
+					{ "text": "to give water / cause to drink", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 7925,
+		"tense": "Infinitive",
+		"base": "הִשְׁכִּים",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ם", "class": "" }
+				],
+				"translit": [
+					{ "text": "ləhashkim", "class": "" }
+				],
+				"english": [
+					{ "text": "to rise early", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 7993,
+		"tense": "Infinitive",
+		"base": "הִשְׁלִיךְ",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
+				],
+				"translit": [
+					{ "text": "ləhashlikh", "class": "" }
+				],
+				"english": [
+					{ "text": "to throw / cast", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

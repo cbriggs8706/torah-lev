@@ -1,0 +1,105 @@
+[
+	{
+		"strongs": 7650,
+		"tense": "Present (Participle)",
+		"base": "נִשְׁבַּע",
+		"rows": [
+			{
+				"number": "s",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" }
+				],
+				"translit": [
+					{ "text": "nishbaʿ", "class": "" }
+				],
+				"english": [
+					{ "text": "he is swearing / taking an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "s",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿat", "class": "" }
+				],
+				"english": [
+					{ "text": "she is swearing / taking an oath", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"number": "p",
+				"gender": "m",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿim", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) are swearing / taking an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"number": "p",
+				"gender": "f",
+				"hebrew": [
+					{ "char": "נ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ֹ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "nishbaʿot", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) are swearing / taking an oath", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

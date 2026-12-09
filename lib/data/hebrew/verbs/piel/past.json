@@ -1,321 +1,1334 @@
 [
 	{
-		"strongs": 1696,
+		"strongs": 1288,
 		"tense": "Past (Qatal)",
+		"base": "בֵּרַךְ",
 		"rows": [
 			{
 				"person": "1sc",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בַּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "תִּי", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "di", "class": "" },
-					{ "text": "barti", "class": "" }
+					{ "text": "berakhti", "class": "" }
 				],
 				"english": [
-					{ "text": "I ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "I blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "1pc",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בַּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "נוּ", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "di", "class": "" },
-					{ "text": "barnu", "class": "" }
+					{ "text": "berakhnu", "class": "" }
 				],
 				"english": [
-					{ "text": "we ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "we blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2ms",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בַּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "תָּ", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "di", "class": "" },
-					{ "text": "barta", "class": "" }
+					{ "text": "berakhta", "class": "" }
 				],
 				"english": [
-					{ "text": "you (m. sg.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "you (m. sg.) blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fs",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בַּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "תְּ", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "di", "class": "" },
-					{ "text": "bart", "class": "" }
+					{ "text": "berakht", "class": "" }
 				],
 				"english": [
-					{ "text": "you (f. sg.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "you (f. sg.) blessed", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "2mp",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בַּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "תֶּם", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "di", "class": "" },
-					{ "text": "bartem", "class": "" }
+					{ "text": "berakhtem", "class": "" }
 				],
 				"english": [
-					{ "text": "you (m. pl.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "you (m. pl.) blessed", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "2fp",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בַּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "תֶּן", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "di", "class": "" },
-					{ "text": "barten", "class": "" }
+					{ "text": "berakhten", "class": "" }
 				],
 				"english": [
-					{ "text": "you (f. pl.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "you (f. pl.) blessed", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3ms",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "ר", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
 				],
-				"translit": [{ "text": "diber", "class": "" }],
+				"translit": [
+					{ "text": "berakh", "class": "" }
+				],
 				"english": [
-					{ "text": "he/it ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "he blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fs",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בְּ", "class": "" },
-					{ "char": "רָה", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "dibrah", "class": "" }],
+				"translit": [
+					{ "text": "berkha", "class": "" }
+				],
 				"english": [
-					{ "text": "she/it ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "she blessed", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3mp",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בְּ", "class": "" },
-					{ "char": "רוּ", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "diberu", "class": "" }],
+				"translit": [
+					{ "text": "berăkhu", "class": "" }
+				],
 				"english": [
-					{ "text": "they (m.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "they (m.) blessed", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fp",
 				"hebrew": [
-					{ "char": "דִּ", "class": "" },
-					{ "char": "בְּ", "class": "" },
-					{ "char": "רוּ", "class": "" }
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ֲ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "diberu", "class": "" }],
+				"translit": [
+					{ "text": "berăkhu", "class": "" }
+				],
 				"english": [
-					{ "text": "they (f.) ", "class": "" },
-					{ "text": "spoke", "class": "font-bold" }
-				]
+					{ "text": "they (f.) blessed", "class": "" }
+				],
+				"status": "attested"
 			}
 		]
 	},
 	{
-		"strongs": 1288,
+		"strongs": 1696,
 		"tense": "Past (Qatal)",
+		"base": "דִּבֵּר",
 		"rows": [
 			{
 				"person": "1sc",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כְ", "class": "" },
-					{ "char": "תִּי", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "be", "class": "" },
-					{ "text": "rachtí", "class": "" }
+					{ "text": "dibarti", "class": "" }
 				],
 				"english": [
-					{ "text": "I ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "I spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "1pc",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כְ", "class": "" },
-					{ "char": "נוּ", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "be", "class": "" },
-					{ "text": "rachnu", "class": "" }
+					{ "text": "dibarnu", "class": "" }
 				],
 				"english": [
-					{ "text": "we ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "we spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2ms",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כְ", "class": "" },
-					{ "char": "תָּ", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "be", "class": "" },
-					{ "text": "rakhta", "class": "" }
+					{ "text": "dibarta", "class": "" }
 				],
 				"english": [
-					{ "text": "you (m. sg.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "you (m. sg.) spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fs",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כְ", "class": "" },
-					{ "char": "תְּ", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "be", "class": "" },
-					{ "text": "rakht", "class": "" }
+					{ "text": "dibart", "class": "" }
 				],
 				"english": [
-					{ "text": "you (f. sg.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "you (f. sg.) spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2mp",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כְ", "class": "" },
-					{ "char": "תֶּם", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "be", "class": "" },
-					{ "text": "rakhtem", "class": "" }
+					{ "text": "dibartem", "class": "" }
 				],
 				"english": [
-					{ "text": "you (m. pl.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "you (m. pl.) spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "2fp",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כְ", "class": "" },
-					{ "char": "תֶּן", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
 				],
 				"translit": [
-					{ "text": "be", "class": "" },
-					{ "text": "rakhten", "class": "" }
+					{ "text": "dibarten", "class": "" }
 				],
 				"english": [
-					{ "text": "you (f. pl.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "you (f. pl.) spoke", "class": "" }
+				],
+				"status": "reconstructed"
 			},
 			{
 				"person": "3ms",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "ךְ", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" }
 				],
-				"translit": [{ "text": "berach", "class": "" }],
+				"translit": [
+					{ "text": "diber", "class": "" }
+				],
 				"english": [
-					{ "text": "he/it ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "he spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fs",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "כָה", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "berchah", "class": "" }],
+				"translit": [
+					{ "text": "dibra", "class": "" }
+				],
 				"english": [
-					{ "text": "she/it ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "she spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3mp",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רְ", "class": "" },
-					{ "char": "כוּ", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "berchu", "class": "" }],
+				"translit": [
+					{ "text": "dibru", "class": "" }
+				],
 				"english": [
-					{ "text": "they (m.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "they (m.) spoke", "class": "" }
+				],
+				"status": "attested"
 			},
 			{
 				"person": "3fp",
 				"hebrew": [
-					{ "char": "בֵּ", "class": "" },
-					{ "char": "רַ", "class": "" },
-					{ "char": "כוּ", "class": "" }
+					{ "char": "ד", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ר", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
 				],
-				"translit": [{ "text": "berchu", "class": "" }],
+				"translit": [
+					{ "text": "dibru", "class": "" }
+				],
 				"english": [
-					{ "text": "they (f.) ", "class": "" },
-					{ "text": "blessed", "class": "font-bold" }
-				]
+					{ "text": "they (f.) spoke", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 6680,
+		"tense": "Past (Qatal)",
+		"base": "צִוָּה",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣiviti", "class": "" }
+				],
+				"english": [
+					{ "text": "I commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣivinu", "class": "" }
+				],
+				"english": [
+					{ "text": "we commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣivita", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣivit", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣivitem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣiviten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "ṣiva", "class": "" }
+				],
+				"english": [
+					{ "text": "he commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣivta", "class": "" }
+				],
+				"english": [
+					{ "text": "she commanded", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣiuu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "צ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ṣiuu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) commanded", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	},
+	{
+		"strongs": 2505,
+		"tense": "Past (Qatal)",
+		"base": "חִלֵּק",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilaqti", "class": "" }
+				],
+				"english": [
+					{ "text": "I divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilaqnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilaqta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilaqt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilaqtem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilaqten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" }
+				],
+				"translit": [
+					{ "text": "ḥileq", "class": "" }
+				],
+				"english": [
+					{ "text": "he divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilqa", "class": "" }
+				],
+				"english": [
+					{ "text": "she divided / distributed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilequ", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) divided / distributed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ח", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ḥilequ", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) divided / distributed", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 1245,
+		"tense": "Past (Qatal)",
+		"base": "בִּקֵּשׁ",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqashti", "class": "" }
+				],
+				"english": [
+					{ "text": "I sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqashnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we sought / requested", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqashta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) sought / requested", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqasht", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) sought / requested", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqashtem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqashten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) sought / requested", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" }
+				],
+				"translit": [
+					{ "text": "biqesh", "class": "" }
+				],
+				"english": [
+					{ "text": "he sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqsha", "class": "" }
+				],
+				"english": [
+					{ "text": "she sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqshu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) sought / requested", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ב", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "biqshu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) sought / requested", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 7043,
+		"tense": "Past (Qatal)",
+		"base": "קִלֵּל",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilalti", "class": "" }
+				],
+				"english": [
+					{ "text": "I cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilalnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilalta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) cursed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilalt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilaltem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilalten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ֵ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" }
+				],
+				"translit": [
+					{ "text": "qilel", "class": "" }
+				],
+				"english": [
+					{ "text": "he cursed", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qilla", "class": "" }
+				],
+				"english": [
+					{ "text": "she cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qillu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) cursed", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ק", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "qillu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) cursed", "class": "" }
+				],
+				"status": "reconstructed"
 			}
 		]
 	}

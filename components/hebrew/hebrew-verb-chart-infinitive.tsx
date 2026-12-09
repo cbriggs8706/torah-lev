@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import HebrewVerbForm from './hebrew-verb-form'
 import {
 	InfinitiveConjugationTable,
 	InfinitiveConjugationRow,
@@ -24,11 +25,7 @@ export default function HebrewInfinitiveVerbChart({ data }: Props) {
 
 	const renderHebrew = (r: InfinitiveConjugationRow) => (
 		<div className="font-serif text-4xl leading-snug text-center">
-			{r.hebrew.map((h, i) => (
-				<span key={i} className={h.class}>
-					{h.char}
-				</span>
-			))}
+			<HebrewVerbForm row={r} />
 		</div>
 	)
 

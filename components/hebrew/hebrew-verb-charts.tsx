@@ -78,7 +78,6 @@ export default function HebrewVerbCharts({
 			? conjugations.infinitive[0]
 			: null
 
-	console.log('imperativeData', imperativeData)
 
 	return (
 		<div className="mt-6 w-full">
@@ -87,6 +86,15 @@ export default function HebrewVerbCharts({
 				<h2 className="text-8xl font-serif text-neutral-800">{verb.verb}</h2>
 				<p className="italic text-gray-600">{verb.engTransliteration}</p>
 				<p className="text-gray-700 font-nunito">{verb.engTranslation}</p>
+				{pastData?.base && (
+					<p className="mt-3 text-sm text-neutral-600">
+						{pastData.rows.find((row: { person: string; status?: string }) => row.person === '3ms')?.status === 'unavailable'
+							? 'Lexical color reference (3ms past not supplied): '
+							: 'Color baseline (3ms past): '}
+						<span lang="he" dir="rtl" className="font-serif text-2xl text-black">{pastData.base}</span>
+						<span className="mt-1 block">Unchanged letters and marks stay black; additions and changes are red.</span>
+					</p>
+				)}
 				<p className="mt-2 text-sm text-gray-500">
 					Binyan: <span className="font-semibold">{binyan}</span> • Strong’s:{' '}
 					{verb.strongs}
@@ -167,7 +175,7 @@ export default function HebrewVerbCharts({
 					</div>
 					<div className="mb-12">
 						<h3 className="text-2xl font-bold text-sky-800 mb-3 text-center">
-							Vayyiqtol (Perfect)
+							Vayyiqtol (Biblical Narrative)
 						</h3>
 						<HebrewVayyiqtolVerbChart data={vayyiqtolData} />
 					</div>

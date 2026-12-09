@@ -1,0 +1,111 @@
+[
+	{
+		"strongs": 7650,
+		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "נִשְׁבַּע",
+		"rows": [
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ע", "class": "" }
+				],
+				"translit": [
+					{ "text": "vayishavaʿ", "class": "" }
+				],
+				"english": [
+					{ "text": "and he swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ע", "class": "" }
+				],
+				"translit": [
+					{ "text": "vatishavaʿ", "class": "" }
+				],
+				"english": [
+					{ "text": "and she swore / took an oath", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayishavʿu", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (m.) swore / took an oath", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatishavaʿna", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (f.) swore / took an oath", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	}
+]

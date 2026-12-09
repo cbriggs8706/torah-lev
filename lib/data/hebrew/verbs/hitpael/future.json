@@ -1,0 +1,271 @@
+[
+	{
+		"strongs": 7812,
+		"tense": "Future (Yiqtol)",
+		"base": "הִשְׁתַּחֲוָה",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "א", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "ʾeshtaḥăve", "class": "" }
+				],
+				"english": [
+					{ "text": "I will bow down / prostrate myself", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "nishtaḥăve", "class": "" }
+				],
+				"english": [
+					{ "text": "we will bow down / prostrate ourselves", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "tishtaḥăve", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) will bow down / prostrate yourself", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "tishtaḥăvi", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) will bow down / prostrate yourself", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "tishtaḥăvu", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) will bow down / prostrate yourselves", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "tishtaḥăveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) will bow down / prostrate yourselves", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "yishtaḥăve", "class": "" }
+				],
+				"english": [
+					{ "text": "he will bow down / prostrate himself", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "tishtaḥăve", "class": "" }
+				],
+				"english": [
+					{ "text": "she will bow down / prostrate herself", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "yishtaḥăvu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) will bow down / prostrate themselves", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "tishtaḥăveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) will bow down / prostrate themselves", "class": "" }
+				],
+				"status": "reconstructed"
+			}
+		]
+	}
+]

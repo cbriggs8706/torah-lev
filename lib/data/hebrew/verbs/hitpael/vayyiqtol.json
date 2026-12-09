@@ -1,0 +1,119 @@
+[
+	{
+		"strongs": 7812,
+		"tense": "Vayyiqtol (Biblical Narrative)",
+		"base": "הִשְׁתַּחֲוָה",
+		"rows": [
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayishtaḥu", "class": "" }
+				],
+				"english": [
+					{ "text": "and he bowed down / prostrated himself", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatishtaḥu", "class": "" }
+				],
+				"english": [
+					{ "text": "and she bowed down / prostrated herself", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vayishtaḥăvu", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (m.) bowed down / prostrated themselves", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ת", "class": "" },
+					{ "char": "ַ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ח", "class": "" },
+					{ "char": "ֲ", "class": "" },
+					{ "char": "ו", "class": "" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "vatishtaḥăveyna", "class": "" }
+				],
+				"english": [
+					{ "text": "and they (f.) bowed down / prostrated themselves", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

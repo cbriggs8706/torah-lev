@@ -1,10 +1,17 @@
+export type ConjugationFormMetadata = {
+	status?: 'attested' | 'reconstructed' | 'unavailable'
+	note?: string
+	alternatives?: string[]
+}
+
 export type FutureConjugationTable = {
 	strongs: number
+	base?: string
 	tense: string
 	rows: FutureConjugationRow[]
 }
 
-export type FutureConjugationRow = {
+export type FutureConjugationRow = ConjugationFormMetadata & {
 	person:
 		| '1sc' // first-person singular common
 		| '1pc' // first-person plural common
@@ -23,11 +30,12 @@ export type FutureConjugationRow = {
 
 export type ImperativeConjugationTable = {
 	strongs: number
+	base?: string
 	tense: 'Imperative'
 	rows: ImperativeConjugationRow[]
 }
 
-export type ImperativeConjugationRow = {
+export type ImperativeConjugationRow = ConjugationFormMetadata & {
 	number: 's' | 'p' // singular / plural
 	gender: 'm' | 'f' // masculine / feminine
 	hebrew: HebrewChar[]
@@ -37,11 +45,12 @@ export type ImperativeConjugationRow = {
 
 export type InfinitiveConjugationTable = {
 	strongs: number
+	base?: string
 	tense: 'Infinitive'
 	rows: InfinitiveConjugationRow[]
 }
 
-export type InfinitiveConjugationRow = {
+export type InfinitiveConjugationRow = ConjugationFormMetadata & {
 	person: 'inf'
 	hebrew: HebrewChar[]
 	translit: TransliterationPart[]
@@ -50,11 +59,12 @@ export type InfinitiveConjugationRow = {
 
 export type PastConjugationTable = {
 	strongs: number
+	base?: string
 	tense: 'Past (Qatal)'
 	rows: PastConjugationRow[]
 }
 
-export type PastConjugationRow = {
+export type PastConjugationRow = ConjugationFormMetadata & {
 	person:
 		| '1sc' // first-person singular
 		| '1pc' // first-person plural
@@ -73,11 +83,12 @@ export type PastConjugationRow = {
 
 export type PresentConjugationTable = {
 	strongs: number
+	base?: string
 	tense: 'Present (Participle)'
 	rows: PresentConjugationRow[]
 }
 
-export type PresentConjugationRow = {
+export type PresentConjugationRow = ConjugationFormMetadata & {
 	number: 's' | 'p' // singular / plural
 	gender: 'm' | 'f' // masculine / feminine
 	hebrew: HebrewChar[]
@@ -87,11 +98,12 @@ export type PresentConjugationRow = {
 
 export type VayyiqtolConjugationTable = {
 	strongs: number
+	base?: string
 	tense: 'Vayyiqtol (Biblical Narrative)'
 	rows: VayyiqtolConjugationRow[]
 }
 
-export type VayyiqtolConjugationRow = {
+export type VayyiqtolConjugationRow = ConjugationFormMetadata & {
 	person: '3ms' | '3fs' | '3mp' | '3fp'
 	hebrew: HebrewChar[]
 	translit: TransliterationPart[]

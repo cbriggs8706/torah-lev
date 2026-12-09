@@ -5,6 +5,7 @@ import {
 	FutureConjugationTable,
 } from '@/types/hebrew/verbs'
 import React from 'react'
+import HebrewVerbForm from './hebrew-verb-form'
 
 import { Male, Female } from '@mui/icons-material'
 
@@ -30,11 +31,7 @@ export default function FutureVerbChart({ data }: Props) {
 	const renderHebrew = (row: FutureConjugationRow | undefined) =>
 		row ? (
 			<div className="font-serif text-4xl leading-snug text-center">
-				{row.hebrew.map((h, i) => (
-					<span key={i} className={h.class}>
-						{h.char}
-					</span>
-				))}
+				<HebrewVerbForm row={row} />
 			</div>
 		) : (
 			<div className="text-gray-300">—</div>

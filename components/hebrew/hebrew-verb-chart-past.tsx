@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import HebrewVerbForm from './hebrew-verb-form'
 import { PastConjugationTable, PastConjugationRow } from '@/types/hebrew/verbs'
 import { Male, Female } from '@mui/icons-material'
 
@@ -26,11 +27,7 @@ export default function HebrewPastVerbChart({ data }: Props) {
 	const renderHebrew = (row?: PastConjugationRow) =>
 		row ? (
 			<div className="font-serif text-3xl sm:text-4xl leading-snug text-center break-words">
-				{row.hebrew.map((h, i) => (
-					<span key={i} className={h.class}>
-						{h.char}
-					</span>
-				))}
+				<HebrewVerbForm row={row} />
 			</div>
 		) : (
 			<div className="text-gray-300">—</div>
@@ -63,7 +60,7 @@ export default function HebrewPastVerbChart({ data }: Props) {
 	return (
 		<div className="w-full overflow-x-auto mt-6 border border-neutral-300 rounded-lg bg-white shadow-xl">
 			<div className="min-w-[640px] sm:min-w-0">
-				{' '}
+
 				{/* Ensures scrollable width on very small screens */}
 				<table className="w-full text-center border-collapse text-sm sm:text-base">
 					<thead className="bg-yellow-500 text-white">
@@ -103,7 +100,7 @@ export default function HebrewPastVerbChart({ data }: Props) {
 						</tr>
 					</thead>
 					<tbody className="text-xs sm:text-sm">
-						{' '}
+
 						{Object.entries(grouped).map(([label], i) => {
 							const p = label[0] // "1", "2", or "3"
 

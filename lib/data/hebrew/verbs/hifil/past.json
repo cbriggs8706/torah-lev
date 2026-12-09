@@ -1,0 +1,1155 @@
+[
+	{
+		"strongs": 5221,
+		"tense": "Past (Qatal)",
+		"base": "הִכָּה",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikeyti", "class": "" }
+				],
+				"english": [
+					{ "text": "I struck / hit", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikeynu", "class": "" }
+				],
+				"english": [
+					{ "text": "we struck / hit", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikita", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) struck / hit", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikeyt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) struck / hit", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikitem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) struck / hit", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikeyten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) struck / hit", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "hika", "class": "" }
+				],
+				"english": [
+					{ "text": "he struck / hit", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hikta", "class": "" }
+				],
+				"english": [
+					{ "text": "she struck / hit", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hiku", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) struck / hit", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hiku", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) struck / hit", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 5046,
+		"tense": "Past (Qatal)",
+		"base": "הִגִּיד",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higadti", "class": "" }
+				],
+				"english": [
+					{ "text": "I told / reported / declared", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higadnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we told / reported / declared", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higadta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) told / reported / declared", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higadt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) told / reported / declared", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higadtem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) told / reported / declared", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higadten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) told / reported / declared", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" }
+				],
+				"translit": [
+					{ "text": "higid", "class": "" }
+				],
+				"english": [
+					{ "text": "he told / reported / declared", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higida", "class": "" }
+				],
+				"english": [
+					{ "text": "she told / reported / declared", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higidu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) told / reported / declared", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ג", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ד", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "higidu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) told / reported / declared", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 8248,
+		"tense": "Past (Qatal)",
+		"base": "הִשְׁקָה",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqeyti", "class": "" }
+				],
+				"english": [
+					{ "text": "I gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqeynu", "class": "" }
+				],
+				"english": [
+					{ "text": "we gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqeyta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqeyt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqeytem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqeyten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ה", "class": "" }
+				],
+				"translit": [
+					{ "text": "hishqa", "class": "" }
+				],
+				"english": [
+					{ "text": "he gave water / caused to drink", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ָ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqata", "class": "" }
+				],
+				"english": [
+					{ "text": "she gave water / caused to drink", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) gave water / caused to drink", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ק", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishqu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) gave water / caused to drink", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 7925,
+		"tense": "Past (Qatal)",
+		"base": "הִשְׁכִּים",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkamti", "class": "" }
+				],
+				"english": [
+					{ "text": "I rose early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkamnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we rose early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkamta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) rose early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkamt", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) rose early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkamtem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) rose early", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkamten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) rose early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ם", "class": "" }
+				],
+				"translit": [
+					{ "text": "hishkim", "class": "" }
+				],
+				"english": [
+					{ "text": "he rose early", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkima", "class": "" }
+				],
+				"english": [
+					{ "text": "she rose early", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkimu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) rose early", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ּ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "מ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishkimu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) rose early", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	},
+	{
+		"strongs": 7993,
+		"tense": "Past (Qatal)",
+		"base": "הִשְׁלִיךְ",
+		"rows": [
+			{
+				"person": "1sc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "י", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlakhti", "class": "" }
+				],
+				"english": [
+					{ "text": "I threw / cast", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "1pc",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "נ", "class": "text-red-500" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlakhnu", "class": "" }
+				],
+				"english": [
+					{ "text": "we threw / cast", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlakhta", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. sg.) threw / cast", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "2fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlakht", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. sg.) threw / cast", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ם", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlakhtem", "class": "" }
+				],
+				"english": [
+					{ "text": "you (m. pl.) threw / cast", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "2fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ת", "class": "text-red-500" },
+					{ "char": "ֶ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ן", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlakhten", "class": "" }
+				],
+				"english": [
+					{ "text": "you (f. pl.) threw / cast", "class": "" }
+				],
+				"status": "reconstructed"
+			},
+			{
+				"person": "3ms",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "ך", "class": "" },
+					{ "char": "ְ", "class": "" }
+				],
+				"translit": [
+					{ "text": "hishlikh", "class": "" }
+				],
+				"english": [
+					{ "text": "he threw / cast", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fs",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlikha", "class": "" }
+				],
+				"english": [
+					{ "text": "she threw / cast", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3mp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlikhu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (m.) threw / cast", "class": "" }
+				],
+				"status": "attested"
+			},
+			{
+				"person": "3fp",
+				"hebrew": [
+					{ "char": "ה", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ְ", "class": "" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ל", "class": "" },
+					{ "char": "ִ", "class": "" },
+					{ "char": "י", "class": "" },
+					{ "char": "כ", "class": "" },
+					{ "char": "ו", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "hishlikhu", "class": "" }
+				],
+				"english": [
+					{ "text": "they (f.) threw / cast", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]

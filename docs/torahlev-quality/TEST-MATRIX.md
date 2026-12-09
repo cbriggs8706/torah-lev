@@ -1,5 +1,29 @@
 # Test matrix
 
+## Local merge-preparation verification — 2026-12-09
+
+Base: `e26b398c` (fetched `origin/main`); branch: `codex/hebrew-verbs-merge-ready`. Tests use synthetic component data or static Hebrew chart data. No authenticated student session, student records, production writes, or persistent rewards were exercised. Viewport is not applicable to these server-rendered assertions; the earlier phone-width visual review is recorded separately in `docs/hebrew-verbs/README.md` and was not rerun in this pass.
+
+| Command / check | Before and after evidence |
+| --- | --- |
+| `git fetch origin main` and ancestry check | Base equals remote main; no merge conflicts. |
+| `pnpm verbs:validate` | Pass: 107 verbs, 642 tables, 3,531 cells; corpus sources, normalization, row keys, metadata, and colors verified. |
+| `pnpm test:verbs` | Pass: ten morphology/Unicode/irregular/highlighting scenarios. |
+| `pnpm test:verbs:render` | Pass: actual desktop charts and mobile cards render every expected form exactly once, 7,062 cells. Unavailable explanations and reconstruction labels preserved. |
+| `node --import tsx scripts/test-hebrew-verb-rendering.ts --source-root /private/tmp/torahlev-main-baseline-e26b398c` | Expected failure on clean main: mobile past chart drops supplied red highlighting. Current component passes. |
+| `pnpm test:sidebar` | Before fix: `ReferenceError: BookOpen is not defined` for course 12. After two imports: English icons, 24 course/locale contexts, and friend-only prayer gate pass. |
+| `node --import tsx scripts/test-public-course-activity-browser.ts` | Pass: five prerequisite/review scenarios and all 13 scheduled activity link mappings. |
+| `node --import tsx scripts/test-flashcard-scheduler.ts` | Pass. |
+| Generator replay and SHA256 comparison | `python3 scripts/hebrew-verbs/build.py` leaves every chart and JSON review artifact byte-identical. |
+| `pnpm lint` on branch and clean main | Both pass with zero errors and one unchanged `hooks/useSocket.ts` dependency warning. |
+| `tsc --noEmit --incremental false` | Stops on pre-existing `downlevelIteration` deprecation with TypeScript 6. |
+| `tsc --noEmit --incremental false --ignoreDeprecations 6.0`, branch vs clean main | Same diagnostics before sidebar fix, with generated Next types aligned. After fix: two missing-icon diagnostics removed, zero new diagnostics. Remaining baseline failures are open. |
+| `pnpm build` | Initial sandbox attempt failed fetching Google Fonts. Network-enabled build passed, including a second complete build after the sidebar fix. Types are skipped by the existing Next configuration. |
+| `git diff --check` | Pass. |
+
+No live progression, persistence, concurrency, audio, or browser accessibility claim is made from the static render tests. Existing staging milestones remain below.
+
+
 ## Executed checks
 
 | Check | Result |

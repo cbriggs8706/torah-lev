@@ -1,0 +1,14 @@
+{
+	"verbs": 107,
+	"charts": 642,
+	"rows": 3531,
+	"statuses": {
+		"attested": 1881,
+		"reconstructed": 1552,
+		"unavailable": 98
+	},
+	"source": "Open Scriptures Hebrew Bible Project, CC BY 4.0; WLC text public domain",
+	"sourceURL": "https://github.com/openscriptures/morphhb",
+	"evidenceSHA256": "fe8af5e9e88329ed1896d1f51f65e3198cd39b24ef0d7a505e0af32ba2d78b6c",
+	"reviewLevel": "Corpus matches and explicit family paradigms; not an independent expert certification."
+}

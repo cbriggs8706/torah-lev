@@ -1,0 +1,33 @@
+[
+	{
+		"strongs": 7650,
+		"tense": "Infinitive",
+		"base": "נִשְׁבַּע",
+		"rows": [
+			{
+				"person": "inf",
+				"hebrew": [
+					{ "char": "ל", "class": "text-red-500" },
+					{ "char": "ְ", "class": "text-red-500" },
+					{ "char": "ה", "class": "text-red-500" },
+					{ "char": "ִ", "class": "text-red-500" },
+					{ "char": "ש", "class": "" },
+					{ "char": "ָ", "class": "text-red-500" },
+					{ "char": "ּ", "class": "text-red-500" },
+					{ "char": "ׁ", "class": "" },
+					{ "char": "ב", "class": "" },
+					{ "char": "ֵ", "class": "text-red-500" },
+					{ "char": "ע", "class": "" },
+					{ "char": "ַ", "class": "text-red-500" }
+				],
+				"translit": [
+					{ "text": "ləhishaveaʿ", "class": "" }
+				],
+				"english": [
+					{ "text": "to swear / take an oath", "class": "" }
+				],
+				"status": "attested"
+			}
+		]
+	}
+]
