@@ -1,0 +1,176 @@
+'use client'
+
+import {
+	DndContext,
+	PointerSensor,
+	useDraggable,
+	useDroppable,
+	useSensor,
+} from '@dnd-kit/core'
+import { CSS } from '@dnd-kit/utilities'
+import { useEffect, useId, useRef, useState } from 'react'
+
+import { Button } from '@/components/ui/button'
+import { createGenderRound, type Gender, type GenderWord } from '@/lib/genders'
+import { cn } from '@/lib/utils'
+
+const genderNames = { masculine: 'Masculine', feminine: 'Feminine' } as const
+
+function Word({ word, selected, onSelect }: {
+	word: GenderWord
+	selected: boolean
+	onSelect: () => void
+}) {
+	const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({ id: word.id })
+
+	return (
+		<button
+			ref={setNodeRef}
+			{...attributes}
+			{...listeners}
+			type="button"
+			aria-pressed={selected}
+			onClick={onSelect}
+			style={{ transform: CSS.Translate.toString(transform) }}
+			className={cn(
+				'relative min-h-12 touch-none rounded-lg border-2 bg-white px-4 py-2 text-2xl leading-relaxed text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
+				selected ? 'border-sky-700 bg-sky-50' : 'border-slate-300',
+				isDragging && 'z-10 shadow-lg',
+			)}
+		>
+			<bdi lang="he" dir="rtl" className="font-cardo">{word.hebrew}</bdi>
+		</button>
+	)
+}
+
+function GenderTarget({ gender, disabled, onAssign }: {
+	gender: Gender
+	disabled: boolean
+	onAssign: () => void
+}) {
+	const { isOver, setNodeRef } = useDroppable({ id: gender })
+	return (
+		<Button
+			ref={setNodeRef}
+			type="button"
+			aria-disabled={disabled}
+			variant="ghost"
+			onClick={onAssign}
+			className={cn(
+				'h-auto min-h-16 w-full whitespace-normal rounded-xl border-2 border-dashed border-slate-400 bg-slate-50 px-2 text-slate-900',
+				isOver && 'border-sky-700 bg-sky-100',
+			)}
+		>
+			{genderNames[gender]}
+		</Button>
+	)
+}
+
+type Answer = { word: GenderWord; assigned: Gender }
+
+export default function HebrewGenders({ pool, initialRound }: {
+	pool: GenderWord[]
+	initialRound: GenderWord[]
+}) {
+	const [round, setRound] = useState(initialRound)
+	const [answers, setAnswers] = useState<Answer[]>([])
+	const [selectedId, setSelectedId] = useState<number | null>(null)
+	const pointer = useSensor(PointerSensor, { activationConstraint: { distance: 8 } })
+	const dndId = useId()
+	const heading = useRef<HTMLHeadingElement>(null)
+	const instructions = useRef<HTMLParagraphElement>(null)
+	const remaining = round.filter(({ id }) => !answers.some(({ word }) => word.id === id))
+	const latest = answers.at(-1)
+	const finished = remaining.length === 0
+	const missed = answers.filter(({ word, assigned }) => word.gender !== assigned)
+	const correct = answers.length - missed.length
+
+	useEffect(() => {
+		if (finished) heading.current?.focus()
+	}, [finished])
+
+	function assign(id: number | null, gender: Gender) {
+		const word = remaining.find((item) => item.id === id)
+		if (!word) return
+		setAnswers((current) => current.some((answer) => answer.word.id === id)
+			? current
+			: [...current, { word, assigned: gender }])
+		setSelectedId(null)
+	}
+
+	function start(words: GenderWord[]) {
+		setRound(words)
+		setAnswers([])
+		setSelectedId(null)
+		requestAnimationFrame(() => instructions.current?.focus())
+	}
+
+	return (
+		<div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-4 text-slate-900 sm:p-6">
+			{finished ? (
+				<div className="space-y-4">
+					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">Round complete</h2>
+					<p>{correct} of {round.length} correct</p>
+					{missed.length > 0 && (
+						<ul className="space-y-1" aria-label="Words to review">
+							{missed.map(({ word }) => (
+								<li key={word.id}>
+									<bdi lang="he" dir="rtl" className="font-cardo text-xl">{word.hebrew}</bdi>
+									{' · '}{genderNames[word.gender]}
+								</li>
+							))}
+						</ul>
+					)}
+					<div className="flex flex-wrap gap-3">
+						{missed.length > 0 && (
+							<Button onClick={() => start(missed.map(({ word }) => word))}>Retry missed words</Button>
+						)}
+						<Button variant="ghost" onClick={() => start(createGenderRound(pool))}>New round</Button>
+					</div>
+				</div>
+			) : (
+				<>
+					<p ref={instructions} tabIndex={-1}>
+						Select a word, then choose Masculine or Feminine. You can also drag a word to a category.
+					</p>
+					<p className="text-sm">{answers.length} of {round.length} sorted</p>
+					<DndContext
+						id={dndId}
+						sensors={[pointer]}
+						accessibility={{ screenReaderInstructions: {
+							draggable: 'Press Enter or Space to select this word, then choose Masculine or Feminine.',
+						} }}
+						onDragEnd={({ active, over }) => {
+							if (over?.id === 'masculine' || over?.id === 'feminine') {
+								assign(Number(active.id), over.id)
+							}
+						}}
+					>
+						<ul aria-label="Words to sort" className="flex flex-wrap gap-3">
+							{remaining.map((word) => (
+								<li key={word.id}>
+									<Word word={word} selected={selectedId === word.id}
+										onSelect={() => setSelectedId(selectedId === word.id ? null : word.id)}
+									/>
+								</li>
+							))}
+						</ul>
+						<div className="grid grid-cols-2 gap-3">
+							<GenderTarget gender="masculine" disabled={selectedId === null} onAssign={() => assign(selectedId, 'masculine')} />
+							<GenderTarget gender="feminine" disabled={selectedId === null} onAssign={() => assign(selectedId, 'feminine')} />
+						</div>
+					</DndContext>
+				</>
+			)}
+			<p role="status" aria-atomic="true" className="min-h-6 text-sm font-medium">
+				{latest && (
+					<>
+						{latest.word.gender === latest.assigned ? 'Correct.' : 'Incorrect.'}{' '}
+						<bdi lang="he" dir="rtl" className="font-cardo text-lg">{latest.word.hebrew}</bdi>
+						{' is '}{genderNames[latest.word.gender].toLowerCase()}.
+					</>
+				)}
+			</p>
+		</div>
+	)
+}

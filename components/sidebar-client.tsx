@@ -183,6 +183,14 @@ export default function SidebarClient({
 								onClick={onItemClick}
 								className="font-cardo text-xl"
 							/>
+							{isSignedIn && (
+								<SidebarItem
+									label="Genders"
+									href="/he/genders"
+									iconSrc="/gameIcons/groupSort.png"
+									onClick={onItemClick}
+								/>
+							)}
 							<SidebarItem
 								label="מילון"
 								href="/he/dictionary"
