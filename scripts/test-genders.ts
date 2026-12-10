@@ -5,7 +5,7 @@ import abc from '../lib/data/vocab/abcVocab.json'
 import awb from '../lib/data/vocab/awbVocab.json'
 import hs from '../lib/data/vocab/hsVocab.json'
 
-const noun = { id: 1, hebNiqqud: 'סוּס', heb: 'סוס', type: 'word', partOfSpeech: ['noun'], lessons: ['1'], genderPerson: 'ms' }
+const noun = { id: 1, hebNiqqud: 'סוּס', heb: 'סוס', eng: ' horse ', type: 'word', partOfSpeech: ['noun'], lessons: ['1'], genderPerson: 'ms' }
 const eligible = getGenderWordPool([
 	noun,
 	{ ...noun, id: 2, hebNiqqud: 'תּוֹרוֹת', genderPerson: 'fp', lessons: ['"1"'] },
@@ -24,12 +24,13 @@ const eligible = getGenderWordPool([
 assert.deepEqual(eligible.map(({ id, gender, mastered }) => [id, gender, mastered]), [
 	[12, 'masculine', true], [2, 'feminine', true], [3, 'feminine', false],
 ])
+assert.equal(eligible[0].gloss, 'horse')
 assert.equal(eligible[0].hebrew, 'סוּס'.normalize('NFC'))
 assert.equal(eligible[2].hebrew, 'דרך')
 assert.deepEqual(getGenderWordPool([noun], new Set(), new Set([1])), [])
 
 const abundant: GenderWord[] = Array.from({ length: 18 }, (_, index) => ({
-	id: index, hebrew: String(index), gender: index < 9 ? 'masculine' : 'feminine', mastered: index % 3 === 0,
+	id: index, hebrew: String(index), gloss: String(index), gender: index < 9 ? 'masculine' : 'feminine', mastered: index % 3 === 0,
 }))
 const balanced = createGenderRound(abundant, () => 0.23)
 assert.equal(balanced.length, 10)

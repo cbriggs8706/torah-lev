@@ -1,12 +1,12 @@
 import type { HebrewVocab } from '@/lib/vocab'
 
 export type Gender = 'masculine' | 'feminine'
-export type GenderWord = { id: number; hebrew: string; gender: Gender; mastered: boolean }
+export type GenderWord = { id: number; hebrew: string; gloss: string; gender: Gender; mastered: boolean }
 
 export const GENDERS_COURSE_IDS: readonly number[] = [6, 11, 14]
 
 type VocabularyEntry = Pick<HebrewVocab,
-	'id' | 'hebNiqqud' | 'heb' | 'type' | 'partOfSpeech' | 'genderPerson' | 'rootGender' | 'lessons'
+	'id' | 'hebNiqqud' | 'heb' | 'eng' | 'type' | 'partOfSpeech' | 'genderPerson' | 'rootGender' | 'lessons'
 >
 
 const genderLabels: ReadonlyMap<string, Gender> = new Map([
@@ -57,7 +57,7 @@ export function getGenderWordPool(
 		if (!entry.lessons.some((lesson) => eligibleLessons.has(lessonKey(lesson)))) continue
 		const mastered = masteredIds.has(entry.id)
 		if (!previous || (mastered && !previous.mastered)) {
-			wordsBySpelling.set(hebrew, { id: entry.id, hebrew, gender, mastered })
+			wordsBySpelling.set(hebrew, { id: entry.id, hebrew, gloss: entry.eng.trim(), gender, mastered })
 		}
 	}
 

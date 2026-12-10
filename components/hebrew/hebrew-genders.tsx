@@ -81,6 +81,7 @@ export default function HebrewGenders({ pool, initialRound }: {
 	const instructions = useRef<HTMLParagraphElement>(null)
 	const remaining = round.filter(({ id }) => !answers.some(({ word }) => word.id === id))
 	const latest = answers.at(-1)
+	const latestCorrect = latest?.word.gender === latest?.assigned
 	const finished = remaining.length === 0
 	const missed = answers.filter(({ word, assigned }) => word.gender !== assigned)
 	const correct = answers.length - missed.length
@@ -116,6 +117,7 @@ export default function HebrewGenders({ pool, initialRound }: {
 							{missed.map(({ word }) => (
 								<li key={word.id}>
 									<bdi lang="he" dir="rtl" className="font-cardo text-xl">{word.hebrew}</bdi>
+									{word.gloss && ` — ${word.gloss}`}
 									{' · '}{genderNames[word.gender]}
 								</li>
 							))}
@@ -162,15 +164,23 @@ export default function HebrewGenders({ pool, initialRound }: {
 					</DndContext>
 				</>
 			)}
-			<p role="status" aria-atomic="true" className="min-h-6 text-sm font-medium">
+			<div role="status" aria-atomic="true">
 				{latest && (
-					<>
-						{latest.word.gender === latest.assigned ? 'Correct.' : 'Incorrect.'}{' '}
-						<bdi lang="he" dir="rtl" className="font-cardo text-lg">{latest.word.hebrew}</bdi>
-						{' is '}{genderNames[latest.word.gender].toLowerCase()}.
-					</>
+					<div className={cn(
+						'rounded-xl border p-4 sm:p-5',
+						latestCorrect
+							? 'border-emerald-200 bg-emerald-50 text-emerald-950'
+							: 'border-amber-200 bg-amber-50 text-amber-950',
+					)}>
+						<p className="text-2xl font-bold">{latestCorrect ? 'Correct' : 'Incorrect'}</p>
+						<p className="mt-1 text-lg leading-relaxed">
+							<bdi lang="he" dir="rtl" className="font-cardo text-2xl">{latest.word.hebrew}</bdi>
+							{latest.word.gloss && ` (${latest.word.gloss})`}
+							{' is '}{genderNames[latest.word.gender].toLowerCase()}.
+						</p>
+					</div>
 				)}
-			</p>
+			</div>
 		</div>
 	)
 }
