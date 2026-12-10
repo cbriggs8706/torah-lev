@@ -1,0 +1,204 @@
+'use client'
+
+import { DndContext, PointerSensor, useDroppable, useSensor } from '@dnd-kit/core'
+import { useEffect, useId, useRef, useState } from 'react'
+
+import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
+import { Button } from '@/components/ui/button'
+import { createPossessiveRound, possessiveSlots, type PossessiveSlot, type PossessiveWord, type SuffixMode } from '@/lib/possessive-suffixes'
+import { cn } from '@/lib/utils'
+
+const modes = { singular: 'Singular', plural: 'Plural', both: 'Both' } as const
+const chartRows = {
+	singular: [['1cs'], ['2ms', '2fs'], ['3ms', '3fs']],
+	plural: [['1cp'], ['2mp', '2fp'], ['3mp', '3fp']],
+} as const
+const personLabels = ['1st person', '2nd person', '3rd person']
+
+function ChartTarget({ slot, onAssign, selected }: {
+	slot: PossessiveSlot
+	onAssign: (slot: PossessiveSlot) => void
+	selected: boolean
+}) {
+	const { setNodeRef, isOver } = useDroppable({ id: slot })
+	const { example, label } = possessiveSlots[slot]
+	return (
+		<button
+			ref={setNodeRef}
+			type="button"
+			aria-disabled={!selected}
+			onClick={() => onAssign(slot)}
+			className={cn(
+				'flex min-h-16 w-full flex-col items-center justify-center rounded border border-slate-300 p-1 text-xs text-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
+				isOver ? 'border-sky-700 bg-sky-100' : 'bg-white',
+			)}
+		>
+			<bdi lang="he" dir="rtl" className="font-cardo text-2xl leading-relaxed">{example}</bdi>
+			<span>{label}</span>
+		</button>
+	)
+}
+
+function SuffixChart({ number, selected, onAssign, answers }: {
+	number: 'singular' | 'plural'
+	answers: Answer[]
+	selected: boolean
+	onAssign: (slot: PossessiveSlot) => void
+}) {
+	return (
+		<table className="w-full table-fixed border-separate border-spacing-1 text-center text-sm">
+			<caption className="mb-1 text-lg font-bold">{modes[number]} possessor</caption>
+			<thead>
+				<tr>
+					<th scope="col" className="w-16">Person</th>
+					<th scope="col">Masculine</th>
+					<th scope="col">Feminine</th>
+				</tr>
+			</thead>
+			<tbody>
+				{chartRows[number].map((slots, index) => (
+					<tr key={personLabels[index]}>
+						<th scope="row">{personLabels[index]}</th>
+						{slots.map((slot) => (
+							<td key={slot} colSpan={slots.length === 1 ? 2 : 1}>
+								<ChartTarget slot={slot} onAssign={onAssign} selected={selected} />
+								{answers.filter(({ word }) => word.slot === slot).map(({ word }) => (
+									<bdi key={word.id} lang="he" dir="rtl"
+										className="mt-1 block break-words rounded bg-slate-100 px-1 font-cardo text-lg">
+										{word.hebrew}
+									</bdi>
+								))}
+							</td>
+						))}
+					</tr>
+				))}
+			</tbody>
+		</table>
+	)
+}
+
+type Answer = { word: PossessiveWord; assigned: PossessiveSlot }
+
+export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
+	pool: PossessiveWord[]
+	initialRound: PossessiveWord[]
+}) {
+	const [mode, setMode] = useState<SuffixMode>('both')
+	const [round, setRound] = useState(initialRound)
+	const [answers, setAnswers] = useState<Answer[]>([])
+	const [selectedId, setSelectedId] = useState<number | null>(null)
+	const pointer = useSensor(PointerSensor, { activationConstraint: { distance: 8 } })
+	const dndId = useId()
+	const heading = useRef<HTMLHeadingElement>(null)
+	const remaining = round.filter(({ id }) => !answers.some(({ word }) => word.id === id))
+	const latest = answers.at(-1)
+	const finished = round.length > 0 && remaining.length === 0
+	const missed = answers.filter(({ word, assigned }) => word.slot !== assigned)
+
+	useEffect(() => {
+		if (finished) heading.current?.focus()
+	}, [finished])
+
+	function assign(id: number | null, slot: PossessiveSlot) {
+		const word = remaining.find((item) => item.id === id)
+		if (!word) return
+		setAnswers((current) => current.some((answer) => answer.word.id === id)
+			? current
+			: [...current, { word, assigned: slot }])
+		setSelectedId(null)
+	}
+
+	function start(words: PossessiveWord[]) {
+		setRound(words)
+		setAnswers([])
+		setSelectedId(null)
+	}
+
+	return (
+		<div className="space-y-4 rounded-xl border border-slate-200 bg-white p-3 text-slate-900 sm:p-5">
+			<div className="flex flex-wrap items-center gap-2" role="group" aria-label="Possessor number">
+				{(Object.keys(modes) as SuffixMode[]).map((option) => (
+					<Button
+						key={option}
+						type="button"
+						variant={option === mode ? 'primary' : 'default'}
+						aria-pressed={option === mode}
+						onClick={() => {
+							if (option === mode) return
+							setMode(option)
+							start(createPossessiveRound(pool, option))
+						}}
+					>
+						{modes[option]}
+					</Button>
+				))}
+			</div>
+			{!round.length ? (
+				<p role="status">Your completed lessons don&apos;t have eligible nouns for this mode yet. Try another mode or complete more lessons.</p>
+			) : finished ? (
+				<div className="space-y-3">
+					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">Round complete</h2>
+					<p>{answers.length - missed.length} of {round.length} correct</p>
+					{missed.length > 0 && (
+						<ul aria-label="Words to review">
+							{missed.map(({ word }) => (
+								<li key={word.id}>
+									<bdi lang="he" dir="rtl" className="font-cardo text-xl">{word.hebrew}</bdi>
+									{' · '}{possessiveSlots[word.slot].label}{word.gloss && (' · ' + word.gloss)}
+								</li>
+							))}
+						</ul>
+					)}
+					<div className="flex flex-wrap gap-2">
+						{missed.length > 0 && (
+							<Button onClick={() => start(missed.map(({ word }) => word))}>Retry missed words</Button>
+						)}
+						<Button onClick={() => start(createPossessiveRound(pool, mode))}>New round</Button>
+					</div>
+				</div>
+			) : (
+				<>
+					<p>Select or drag each noun into the chart. Sort by who owns it. The chart shows common suffix examples.</p>
+					<p className="text-sm">{answers.length} of {round.length} sorted</p>
+					<DndContext
+						id={dndId}
+						sensors={[pointer]}
+						accessibility={{ screenReaderInstructions: {
+							draggable: 'Press Enter or Space to select this noun, then choose a cell in the chart.',
+						} }}
+						onDragEnd={({ active, over }) => {
+							if (over && typeof over.id === 'string' && Object.hasOwn(possessiveSlots, over.id)) {
+								assign(Number(active.id), over.id as PossessiveSlot)
+							}
+						}}
+					>
+						<ul aria-label="Nouns to sort" className="flex flex-wrap gap-2">
+							{remaining.map((word) => (
+								<li key={word.id}>
+									<SortableHebrewWord word={word} selected={selectedId === word.id}
+										onSelect={() => setSelectedId(selectedId === word.id ? null : word.id)} />
+								</li>
+							))}
+						</ul>
+						<div className={cn('grid gap-3', mode === 'both' && 'lg:grid-cols-2')}>
+							{(mode === 'both' ? ['singular', 'plural'] as const : [mode]).map((number) => (
+								<SuffixChart key={number} number={number} answers={answers} selected={selectedId !== null}
+									onAssign={(slot) => assign(selectedId, slot)} />
+							))}
+						</div>
+					</DndContext>
+				</>
+			)}
+			<p role="status" aria-atomic="true" className="min-h-6 text-sm">
+				{latest && (
+					<>
+						{latest.word.slot === latest.assigned ? 'Correct.' : 'Incorrect.'}{' '}
+						<bdi lang="he" dir="rtl" className="font-cardo text-lg">{latest.word.hebrew}</bdi>
+						{' · '}{possessiveSlots[latest.word.slot].label}
+						{latest.word.gloss && (' · ' + latest.word.gloss)}
+					</>
+				)}
+			</p>
+		</div>
+	)
+}

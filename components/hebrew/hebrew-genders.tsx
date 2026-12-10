@@ -3,45 +3,17 @@
 import {
 	DndContext,
 	PointerSensor,
-	useDraggable,
 	useDroppable,
 	useSensor,
 } from '@dnd-kit/core'
-import { CSS } from '@dnd-kit/utilities'
 import { useEffect, useId, useRef, useState } from 'react'
 
+import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
 import { Button } from '@/components/ui/button'
 import { createGenderRound, type Gender, type GenderWord } from '@/lib/genders'
 import { cn } from '@/lib/utils'
 
 const genderNames = { masculine: 'Masculine', feminine: 'Feminine' } as const
-
-function Word({ word, selected, onSelect }: {
-	word: GenderWord
-	selected: boolean
-	onSelect: () => void
-}) {
-	const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({ id: word.id })
-
-	return (
-		<button
-			ref={setNodeRef}
-			{...attributes}
-			{...listeners}
-			type="button"
-			aria-pressed={selected}
-			onClick={onSelect}
-			style={{ transform: CSS.Translate.toString(transform) }}
-			className={cn(
-				'relative min-h-12 touch-none rounded-lg border-2 bg-white px-4 py-2 text-2xl leading-relaxed text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
-				selected ? 'border-sky-700 bg-sky-50' : 'border-slate-300',
-				isDragging && 'z-10 shadow-lg',
-			)}
-		>
-			<bdi lang="he" dir="rtl" className="font-cardo">{word.hebrew}</bdi>
-		</button>
-	)
-}
 
 function GenderTarget({ gender, disabled, onAssign }: {
 	gender: Gender
@@ -149,7 +121,7 @@ export default function HebrewGenders({ pool, initialRound }: {
 						<ul aria-label="Words to sort" className="flex flex-wrap gap-3">
 							{remaining.map((word) => (
 								<li key={word.id}>
-									<Word word={word} selected={selectedId === word.id}
+									<SortableHebrewWord word={word} selected={selectedId === word.id}
 										onSelect={() => setSelectedId(selectedId === word.id ? null : word.id)}
 									/>
 								</li>
