@@ -17,12 +17,14 @@ const chartRows = {
 } as const
 const personLabels = ['1st person', '2nd person', '3rd person']
 
-function ChartTarget({ slot, onAssign, selected }: {
+function ChartTarget({ slot, onAssign, selected, showHints }: {
 	slot: PossessiveSlot
 	onAssign: (slot: PossessiveSlot) => void
 	selected: boolean
+	showHints: boolean
 }) {
 	const { setNodeRef, isOver } = useDroppable({ id: slot })
+	const hintId = useId()
 	const { example, label } = possessiveSlots[slot]
 	return (
 		<button
@@ -30,21 +32,25 @@ function ChartTarget({ slot, onAssign, selected }: {
 			type="button"
 			aria-disabled={!selected}
 			aria-label={label}
+			aria-describedby={showHints ? hintId : undefined}
 			onClick={() => onAssign(slot)}
 			className={cn(
 				'flex min-h-11 w-full items-center justify-center rounded border border-slate-300 p-0.5 text-slate-800 sm:min-h-16 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
 				isOver ? 'border-sky-700 bg-sky-100' : 'bg-white',
 			)}
 		>
-			<bdi lang="he" dir="rtl" className="font-cardo text-xl leading-relaxed sm:text-2xl">{example}</bdi>
+			{showHints && (
+				<bdi id={hintId} lang="he" dir="rtl" className="font-cardo text-xl leading-relaxed sm:text-2xl">{example}</bdi>
+			)}
 		</button>
 	)
 }
 
-function SuffixChart({ mode, selected, onAssign, answers }: {
+function SuffixChart({ mode, selected, onAssign, answers, showHints }: {
 	mode: SuffixMode
 	answers: Answer[]
 	selected: boolean
+	showHints: boolean
 	onAssign: (slot: PossessiveSlot) => void
 }) {
 	const numbers = mode === 'both' ? ['singular', 'plural'] as const : [mode]
@@ -77,7 +83,7 @@ function SuffixChart({ mode, selected, onAssign, answers }: {
 							const slots = chartRows[number][index]
 							return slots.map((slot) => (
 								<td key={slot} colSpan={slots.length === 1 ? 2 : 1} className="p-0 align-top">
-									<ChartTarget slot={slot} onAssign={onAssign} selected={selected} />
+									<ChartTarget slot={slot} onAssign={onAssign} selected={selected} showHints={showHints} />
 									{answers.filter(({ word }) => word.slot === slot).map(({ word }) => (
 										<bdi key={word.id} lang="he" dir="rtl"
 											className="mt-1 block break-words rounded bg-slate-100 px-0.5 font-cardo text-sm sm:text-lg">
@@ -101,6 +107,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 	initialRound: PossessiveWord[]
 }) {
 	const [mode, setMode] = useState<SuffixMode>('both')
+	const [showHints, setShowHints] = useState(false)
 	const [round, setRound] = useState(initialRound)
 	const filters = useHebrewPracticeFilters(pool)
 	const filteredPool = useMemo(
@@ -149,6 +156,13 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 	return (
 		<div className="mx-auto w-full max-w-5xl space-y-4 rounded-xl border border-slate-200 bg-white p-3 text-slate-900 sm:p-5">
 			<HebrewPracticeFilters pool={pool} filters={filters} onStart={startFilteredRound}
+				extraOptions={(
+					<label className="flex min-h-11 items-center gap-2">
+						<input type="checkbox" checked={showHints}
+							onChange={(event) => setShowHints(event.target.checked)} />
+						Show suffix hints
+					</label>
+				)}
 				emptyMessage={!canStartRound ? 'Choose lessons or mastery settings with eligible nouns for this mode.' : undefined} />
 			<div className="flex flex-wrap items-center gap-2" role="group" aria-label="Possessor number">
 				{(Object.keys(modes) as SuffixMode[]).map((option) => (
@@ -192,7 +206,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 				</div>
 			) : (
 				<>
-					<p ref={instructions} tabIndex={-1}>Select or drag each noun into the chart. Sort by who owns it. The chart shows common suffix examples.</p>
+					<p ref={instructions} tabIndex={-1}>Select or drag each noun into the chart. Sort by who owns it.</p>
 					<p className="text-sm">{answers.length} of {round.length} sorted</p>
 					<DndContext
 						id={dndId}
@@ -215,7 +229,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 								</li>
 							))}
 						</ul>
-						<SuffixChart mode={mode} answers={answers} selected={selectedId !== null}
+						<SuffixChart mode={mode} answers={answers} selected={selectedId !== null} showHints={showHints}
 							onAssign={(slot) => assign(selectedId, slot)} />
 					</DndContext>
 				</>

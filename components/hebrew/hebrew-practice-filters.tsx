@@ -1,6 +1,6 @@
 'use client'
 
-import { useId, useState } from 'react'
+import { useId, useState, type ReactNode } from 'react'
 
 import ActivityFilterButton from '@/components/filters/activity-filter-button'
 import LessonFilter from '@/components/filters/filter-lesson'
@@ -17,11 +17,12 @@ export function useHebrewPracticeFilters(pool: readonly LessonItem[]) {
 	return { open, setOpen, selectedLessons, setSelectedLessons, mastery, setMastery, withNiqqud, setWithNiqqud }
 }
 
-export default function HebrewPracticeFilters({ pool, filters, onStart, emptyMessage }: {
+export default function HebrewPracticeFilters({ pool, filters, onStart, emptyMessage, extraOptions }: {
 	pool: LessonItem[]
 	filters: ReturnType<typeof useHebrewPracticeFilters>
 	onStart: () => void
 	emptyMessage?: string
+	extraOptions?: ReactNode
 }) {
 	const filtersId = useId()
 
@@ -51,6 +52,7 @@ export default function HebrewPracticeFilters({ pool, filters, onStart, emptyMes
 							onChange={(event) => filters.setWithNiqqud(event.target.checked)} />
 						Show niqqud
 					</label>
+					{extraOptions}
 				</div>
 				{emptyMessage && <p role="status">{emptyMessage}</p>}
 				<Button type="button" variant="primary" disabled={!!emptyMessage} onClick={onStart}>
