@@ -1,7 +1,7 @@
 'use client'
 
 import { DndContext, PointerSensor, useDroppable, useSensor } from '@dnd-kit/core'
-import { useEffect, useId, useMemo, useRef, useState } from 'react'
+import { Fragment, useEffect, useId, useMemo, useRef, useState } from 'react'
 
 import HebrewPracticeFilters, { useHebrewPracticeFilters } from '@/components/hebrew/hebrew-practice-filters'
 import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
@@ -29,49 +29,64 @@ function ChartTarget({ slot, onAssign, selected }: {
 			ref={setNodeRef}
 			type="button"
 			aria-disabled={!selected}
+			aria-label={label}
 			onClick={() => onAssign(slot)}
 			className={cn(
-				'flex min-h-16 w-full flex-col items-center justify-center rounded border border-slate-300 p-1 text-xs text-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
+				'flex min-h-11 w-full items-center justify-center rounded border border-slate-300 p-0.5 text-slate-800 sm:min-h-16 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
 				isOver ? 'border-sky-700 bg-sky-100' : 'bg-white',
 			)}
 		>
-			<bdi lang="he" dir="rtl" className="font-cardo text-2xl leading-relaxed">{example}</bdi>
-			<span>{label}</span>
+			<bdi lang="he" dir="rtl" className="font-cardo text-xl leading-relaxed sm:text-2xl">{example}</bdi>
 		</button>
 	)
 }
 
-function SuffixChart({ number, selected, onAssign, answers }: {
-	number: 'singular' | 'plural'
+function SuffixChart({ mode, selected, onAssign, answers }: {
+	mode: SuffixMode
 	answers: Answer[]
 	selected: boolean
 	onAssign: (slot: PossessiveSlot) => void
 }) {
+	const numbers = mode === 'both' ? ['singular', 'plural'] as const : [mode]
 	return (
-		<table className="w-full table-fixed border-separate border-spacing-1 text-center text-sm">
-			<caption className="mb-1 text-lg font-bold">{modes[number]} possessor</caption>
+		<table className="w-full table-fixed border-separate border-spacing-0.5 text-center text-[10px] leading-tight sm:border-spacing-1 sm:text-sm">
+			<caption className="sr-only">Possessive suffixes by person, number, and gender</caption>
+			<colgroup><col className="w-10 sm:w-20" /></colgroup>
+			{numbers.map((number) => <colgroup key={number} span={2} />)}
 			<thead>
 				<tr>
-					<th scope="col" className="w-16">Person</th>
-					<th scope="col">Masculine</th>
-					<th scope="col">Feminine</th>
+					<th scope="col" rowSpan={2} className="align-bottom">Person</th>
+					{numbers.map((number) => (
+						<th key={number} scope="colgroup" colSpan={2} className="text-sm sm:text-lg">{modes[number]}</th>
+					))}
+				</tr>
+				<tr>
+					{numbers.map((number) => (
+						<Fragment key={number}>
+							<th scope="col" className="break-words">Masculine</th>
+							<th scope="col" className="break-words">Feminine</th>
+						</Fragment>
+					))}
 				</tr>
 			</thead>
 			<tbody>
-				{chartRows[number].map((slots, index) => (
-					<tr key={personLabels[index]}>
-						<th scope="row">{personLabels[index]}</th>
-						{slots.map((slot) => (
-							<td key={slot} colSpan={slots.length === 1 ? 2 : 1}>
-								<ChartTarget slot={slot} onAssign={onAssign} selected={selected} />
-								{answers.filter(({ word }) => word.slot === slot).map(({ word }) => (
-									<bdi key={word.id} lang="he" dir="rtl"
-										className="mt-1 block break-words rounded bg-slate-100 px-1 font-cardo text-lg">
-										{word.hebrew}
-									</bdi>
-								))}
-							</td>
-						))}
+				{personLabels.map((person, index) => (
+					<tr key={person}>
+						<th scope="row" className="px-0.5 py-0 text-[10px] sm:text-sm">{person}</th>
+						{numbers.flatMap((number) => {
+							const slots = chartRows[number][index]
+							return slots.map((slot) => (
+								<td key={slot} colSpan={slots.length === 1 ? 2 : 1} className="p-0 align-top">
+									<ChartTarget slot={slot} onAssign={onAssign} selected={selected} />
+									{answers.filter(({ word }) => word.slot === slot).map(({ word }) => (
+										<bdi key={word.id} lang="he" dir="rtl"
+											className="mt-1 block break-words rounded bg-slate-100 px-0.5 font-cardo text-sm sm:text-lg">
+											{word.hebrew}
+										</bdi>
+									))}
+								</td>
+							))
+						})}
 					</tr>
 				))}
 			</tbody>
@@ -199,12 +214,8 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 								</li>
 							))}
 						</ul>
-						<div className={cn('grid gap-3', mode === 'both' && 'lg:grid-cols-2')}>
-							{(mode === 'both' ? ['singular', 'plural'] as const : [mode]).map((number) => (
-								<SuffixChart key={number} number={number} answers={answers} selected={selectedId !== null}
-									onAssign={(slot) => assign(selectedId, slot)} />
-							))}
-						</div>
+						<SuffixChart mode={mode} answers={answers} selected={selectedId !== null}
+							onAssign={(slot) => assign(selectedId, slot)} />
 					</DndContext>
 				</>
 			)}
