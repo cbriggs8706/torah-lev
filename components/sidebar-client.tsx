@@ -191,6 +191,14 @@ export default function SidebarClient({
 									onClick={onItemClick}
 								/>
 							)}
+							{isSignedIn && (
+								<SidebarItem
+									label="Possessive Suffixes"
+									href="/he/possessive-suffixes"
+									iconSrc="/gameIcons/groupSort.png"
+									onClick={onItemClick}
+								/>
+							)}
 							<SidebarItem
 								label="מילון"
 								href="/he/dictionary"
