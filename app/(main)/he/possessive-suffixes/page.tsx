@@ -1,5 +1,7 @@
 import Link from 'next/link'
 
+import HebrewPracticePage from '@/components/hebrew/hebrew-practice-page'
+
 import HebrewPossessiveSuffixes from '@/components/hebrew/hebrew-possessive-suffixes'
 import { getCurrentUserActiveCourseId } from '@/db/queries'
 import { getSession } from '@/lib/auth'
@@ -47,9 +49,8 @@ export default async function PossessiveSuffixesPage() {
 	}
 
 	return (
-		<section className="mx-auto w-full max-w-5xl space-y-4 px-4 py-6">
-			<h1 className="text-3xl font-bold text-neutral-900">Possessive Suffixes</h1>
+		<HebrewPracticePage title="Possessive Suffixes" hebrewTitle="סוֹפִיּוֹת שַׁיָּכוּת">
 			{content}
-		</section>
+		</HebrewPracticePage>
 	)
 }

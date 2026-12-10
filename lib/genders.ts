@@ -1,3 +1,4 @@
+import { filterHebrewPracticeWords, type PracticeMastery } from '@/lib/hebrew-practice-filters'
 import type { HebrewVocab } from '@/lib/vocab'
 
 export type Gender = 'masculine' | 'feminine'
@@ -87,26 +88,10 @@ export function getGenderWordPool(
 export function filterGenderWords(
 	pool: readonly GenderWord[],
 	selectedLessons: readonly string[],
-	mastery: 'all' | 'mastered' | 'unmastered',
+	mastery: PracticeMastery,
 	withNiqqud: boolean,
 ) {
-	const lessons = new Set(selectedLessons)
-	const filtered = pool.filter((word) =>
-		word.lessons.some((lesson) => lessons.has(lesson)) &&
-		(mastery === 'all' || word.mastered === (mastery === 'mastered')),
-	)
-	if (withNiqqud) return filtered
-
-	const words = new Map<string, GenderWord>()
-	const conflicts = new Set<string>()
-	for (const word of filtered) {
-		const previous = words.get(word.unpointed)
-		if (previous && previous.gender !== word.gender) conflicts.add(word.unpointed)
-		if (!previous || (word.mastered && !previous.mastered)) {
-			words.set(word.unpointed, { ...word, hebrew: word.unpointed })
-		}
-	}
-	return [...words.values()].filter((word) => !conflicts.has(word.unpointed))
+	return filterHebrewPracticeWords(pool, selectedLessons, mastery, withNiqqud, (word) => word.gender)
 }
 
 function shuffle<T>(values: readonly T[], random: () => number) {

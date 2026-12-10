@@ -15,7 +15,7 @@ export const possessiveSlots = {
 
 export type PossessiveSlot = keyof typeof possessiveSlots
 export type SuffixMode = 'singular' | 'plural' | 'both'
-export type PossessiveWord = { id: number; hebrew: string; gloss: string; slot: PossessiveSlot; mastered: boolean }
+export type PossessiveWord = { id: number; hebrew: string; unpointed: string; lessons: string[]; gloss: string; slot: PossessiveSlot; mastered: boolean }
 
 type Entry = Pick<HebrewVocab, 'id' | 'heb' | 'hebNiqqud' | 'eng' | 'lessons' |
 	'partOfSpeech' | 'genderPerson' | 'suffixPerson' | 'suffixNumber' | 'suffixGender'>
@@ -85,10 +85,18 @@ export function getPossessiveWordPool(
 		const previousSlot = slotsBySpelling.get(spelling)
 		if (previousSlot && previousSlot !== slot) conflicts.add(spelling)
 		slotsBySpelling.set(spelling, slot)
-		if (!entry.lessons.some((lesson) => lessons.has(lessonKey(lesson)))) continue
+		const eligible = entry.lessons.map(lessonKey).filter((lesson) => lessons.has(lesson))
+		if (!eligible.length) continue
 		const mastered = masteredIds.has(entry.id)
-		if (!pool.has(spelling) || (mastered && !pool.get(spelling)?.mastered)) {
-			pool.set(spelling, { id: entry.id, hebrew, gloss: entry.eng, slot, mastered })
+		const previous = pool.get(spelling)
+		const combinedLessons = [...new Set([...(previous?.lessons ?? []), ...eligible])]
+		if (!previous || (mastered && !previous.mastered)) {
+			pool.set(spelling, {
+				id: entry.id, hebrew, gloss: entry.eng.trim(), slot, mastered, lessons: combinedLessons,
+				unpointed: (entry.heb.trim() || hebrew).normalize('NFKD').replace(/\p{M}/gu, '').normalize('NFC'),
+			})
+		} else {
+			previous.lessons = combinedLessons
 		}
 	}
 	return [...pool].flatMap(([spelling, word]) => conflicts.has(spelling) ? [] : [word])

@@ -8,5 +8,5 @@ The word pool comes from the active Hebrew course and completed lessons. Slots a
 
 - `node --import tsx scripts/test-possessive-suffixes.ts` verifies eligibility, ambiguity, modes, and bundled vocabulary coverage. The bundled content yields 77 AWB and 43 ABC candidates, with one and four plural examples respectively, when every lesson tag is eligible. Bundled HS currently has no eligible entries. Live database counts may differ.
 - Staging verification should use a disposable learner with completed lessons and check live course coverage, an empty plural pool, and selection from mastered words. The implementation does not write progress, rewards, or vocabulary.
-- This branch builds on the Genders draft and reuses its vocabulary loader and sortable noun buttons.
+- This activity ships in the same pull request as Genders. Both share the image-led Hebrew activity header, the books-icon filter control used by Matchup, the lesson and mastery filters, and the niqqud toggle.
 - A Chromium component fixture passed mode switching, keyboard selection and assignment, pointer drag, narrow touch selection, scoring, and retry. The 320px fixture showed no horizontal overflow. This did not exercise the authenticated route.

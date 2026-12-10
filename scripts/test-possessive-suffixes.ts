@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 
+import { filterHebrewPracticeWords } from '../lib/hebrew-practice-filters'
+
 import { createPossessiveRound, getPossessiveWordPool, possessiveSlots } from '../lib/possessive-suffixes'
 import awb from '../lib/data/vocab/awbVocab.json'
 import abc from '../lib/data/vocab/abcVocab.json'
@@ -12,7 +14,7 @@ const noun = {
 const pool = getPossessiveWordPool([
 	noun,
 	{ ...noun, id: 2, hebNiqqud: 'יָדֵינוּ', eng: 'our hands', genderPerson: '1cp' },
-	{ ...noun, id: 3, hebNiqqud: 'יָדָם', eng: 'their hand', partOfSpeech: ['noun'],
+	{ ...noun, id: 3, heb: 'ידם', hebNiqqud: 'יָדָם', eng: 'their hand', partOfSpeech: ['noun'],
 		suffixPerson: '3rd person', suffixGender: 'masculine', suffixNumber: 'plural' },
 	{ ...noun, id: 4, hebNiqqud: 'יָדֵךְ', eng: 'your hand', genderPerson: '2fs' },
 	{ ...noun, id: 5, hebNiqqud: 'יָדָהּ', eng: 'her hand', genderPerson: '3ms' },
@@ -28,6 +30,10 @@ assert.equal(createPossessiveRound(pool, 'both').length, 4)
 assert.deepEqual(createPossessiveRound(pool, 'singular').map(({ slot }) => slot).sort(), ['1cs', '2fs'])
 assert.deepEqual(createPossessiveRound(pool, 'plural').map(({ slot }) => slot).sort(), ['1cp', '3mp'])
 assert.deepEqual(createPossessiveRound([pool[0]], 'plural'), [])
+const masteredRound = filterHebrewPracticeWords(pool, ['1'], 'mastered', false, (word) => word.slot)
+assert.deepEqual(masteredRound.map(({ id, hebrew }) => [id, hebrew]), [[3, 'ידם']])
+assert.deepEqual(filterHebrewPracticeWords(pool, ['2'], 'all', true, (word) => word.slot), [])
+
 assert.equal(Object.keys(possessiveSlots).length, 10)
 
 for (const [name, vocabulary] of Object.entries({ awb, abc, hs })) {

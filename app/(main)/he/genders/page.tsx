@@ -1,5 +1,7 @@
 import Link from 'next/link'
 
+import HebrewPracticePage from '@/components/hebrew/hebrew-practice-page'
+
 import HebrewGenders from '@/components/hebrew/hebrew-genders'
 import { getCurrentUserActiveCourseId } from '@/db/queries'
 import { getSession } from '@/lib/auth'
@@ -46,9 +48,8 @@ export default async function GendersPage() {
 	}
 
 	return (
-		<section className="mx-auto w-full max-w-3xl space-y-4 px-4 py-6">
-			<h1 className="text-3xl font-bold text-neutral-900">Genders</h1>
+		<HebrewPracticePage title="Genders" hebrewTitle="מִין דִּקְדּוּקִי">
 			{content}
-		</section>
+		</HebrewPracticePage>
 	)
 }

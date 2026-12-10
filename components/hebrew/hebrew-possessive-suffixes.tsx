@@ -1,11 +1,13 @@
 'use client'
 
 import { DndContext, PointerSensor, useDroppable, useSensor } from '@dnd-kit/core'
-import { useEffect, useId, useRef, useState } from 'react'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 
+import HebrewPracticeFilters, { useHebrewPracticeFilters } from '@/components/hebrew/hebrew-practice-filters'
 import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
 import { Button } from '@/components/ui/button'
 import { createPossessiveRound, possessiveSlots, type PossessiveSlot, type PossessiveWord, type SuffixMode } from '@/lib/possessive-suffixes'
+import { filterHebrewPracticeWords } from '@/lib/hebrew-practice-filters'
 import { cn } from '@/lib/utils'
 
 const modes = { singular: 'Singular', plural: 'Plural', both: 'Both' } as const
@@ -85,13 +87,21 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 }) {
 	const [mode, setMode] = useState<SuffixMode>('both')
 	const [round, setRound] = useState(initialRound)
+	const filters = useHebrewPracticeFilters(pool)
+	const filteredPool = useMemo(
+		() => filterHebrewPracticeWords(pool, filters.selectedLessons, filters.mastery, filters.withNiqqud, (word) => word.slot),
+		[pool, filters.selectedLessons, filters.mastery, filters.withNiqqud],
+	)
+	const canStartRound = filteredPool.some(({ slot }) => mode === 'both' || slot.endsWith(mode === 'singular' ? 's' : 'p'))
 	const [answers, setAnswers] = useState<Answer[]>([])
 	const [selectedId, setSelectedId] = useState<number | null>(null)
 	const pointer = useSensor(PointerSensor, { activationConstraint: { distance: 8 } })
 	const dndId = useId()
 	const heading = useRef<HTMLHeadingElement>(null)
+	const instructions = useRef<HTMLParagraphElement>(null)
 	const remaining = round.filter(({ id }) => !answers.some(({ word }) => word.id === id))
 	const latest = answers.at(-1)
+	const latestCorrect = latest?.word.slot === latest?.assigned
 	const finished = round.length > 0 && remaining.length === 0
 	const missed = answers.filter(({ word, assigned }) => word.slot !== assigned)
 
@@ -112,10 +122,19 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 		setRound(words)
 		setAnswers([])
 		setSelectedId(null)
+		requestAnimationFrame(() => instructions.current?.focus())
+	}
+
+	function startFilteredRound() {
+		if (!canStartRound) return
+		start(createPossessiveRound(filteredPool, mode))
+		filters.setOpen(false)
 	}
 
 	return (
-		<div className="space-y-4 rounded-xl border border-slate-200 bg-white p-3 text-slate-900 sm:p-5">
+		<div className="mx-auto w-full max-w-5xl space-y-4 rounded-xl border border-slate-200 bg-white p-3 text-slate-900 sm:p-5">
+			<HebrewPracticeFilters pool={pool} filters={filters} onStart={startFilteredRound}
+				emptyMessage={!canStartRound ? 'Choose lessons or mastery settings with eligible nouns for this mode.' : undefined} />
 			<div className="flex flex-wrap items-center gap-2" role="group" aria-label="Possessor number">
 				{(Object.keys(modes) as SuffixMode[]).map((option) => (
 					<Button
@@ -126,7 +145,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 						onClick={() => {
 							if (option === mode) return
 							setMode(option)
-							start(createPossessiveRound(pool, option))
+							start(createPossessiveRound(filteredPool, option))
 						}}
 					>
 						{modes[option]}
@@ -134,7 +153,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 				))}
 			</div>
 			{!round.length ? (
-				<p role="status">Your completed lessons don&apos;t have eligible nouns for this mode yet. Try another mode or complete more lessons.</p>
+				<p role="status">No eligible nouns match this mode and the selected filters. Try another mode or change your filters.</p>
 			) : finished ? (
 				<div className="space-y-3">
 					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">Round complete</h2>
@@ -153,12 +172,12 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 						{missed.length > 0 && (
 							<Button onClick={() => start(missed.map(({ word }) => word))}>Retry missed words</Button>
 						)}
-						<Button onClick={() => start(createPossessiveRound(pool, mode))}>New round</Button>
+						<Button variant="primary" disabled={!canStartRound} onClick={startFilteredRound}>New round</Button>
 					</div>
 				</div>
 			) : (
 				<>
-					<p>Select or drag each noun into the chart. Sort by who owns it. The chart shows common suffix examples.</p>
+					<p ref={instructions} tabIndex={-1}>Select or drag each noun into the chart. Sort by who owns it. The chart shows common suffix examples.</p>
 					<p className="text-sm">{answers.length} of {round.length} sorted</p>
 					<DndContext
 						id={dndId}
@@ -189,16 +208,23 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 					</DndContext>
 				</>
 			)}
-			<p role="status" aria-atomic="true" className="min-h-6 text-sm">
+			<div role="status" aria-atomic="true">
 				{latest && (
-					<>
-						{latest.word.slot === latest.assigned ? 'Correct.' : 'Incorrect.'}{' '}
-						<bdi lang="he" dir="rtl" className="font-cardo text-lg">{latest.word.hebrew}</bdi>
-						{' · '}{possessiveSlots[latest.word.slot].label}
-						{latest.word.gloss && (' · ' + latest.word.gloss)}
-					</>
+					<div className={cn(
+						'rounded-xl border p-4 sm:p-5',
+						latestCorrect
+							? 'border-emerald-200 bg-emerald-50 text-emerald-950'
+							: 'border-amber-200 bg-amber-50 text-amber-950',
+					)}>
+						<p className="text-2xl font-bold">{latestCorrect ? 'Correct' : 'Incorrect'}</p>
+						<p className="mt-1 text-lg leading-relaxed">
+							<bdi lang="he" dir="rtl" className="font-cardo text-2xl">{latest.word.hebrew}</bdi>
+							{latest.word.gloss && ` (${latest.word.gloss})`}
+							{' · '}{possessiveSlots[latest.word.slot].label}
+						</p>
+					</div>
 				)}
-			</p>
+			</div>
 		</div>
 	)
 }

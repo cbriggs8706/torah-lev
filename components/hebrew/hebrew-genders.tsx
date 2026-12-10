@@ -3,46 +3,18 @@
 import {
 	DndContext,
 	PointerSensor,
-	useDraggable,
 	useDroppable,
 	useSensor,
 } from '@dnd-kit/core'
-import { CSS } from '@dnd-kit/utilities'
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 
-import LessonFilter from '@/components/filters/filter-lesson'
+import HebrewPracticeFilters, { useHebrewPracticeFilters } from '@/components/hebrew/hebrew-practice-filters'
+import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
 import { Button } from '@/components/ui/button'
 import { createGenderRound, filterGenderWords, type Gender, type GenderWord } from '@/lib/genders'
 import { cn } from '@/lib/utils'
 
 const genderNames = { masculine: 'Masculine', feminine: 'Feminine' } as const
-
-function Word({ word, selected, onSelect }: {
-	word: GenderWord
-	selected: boolean
-	onSelect: () => void
-}) {
-	const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({ id: word.id })
-
-	return (
-		<button
-			ref={setNodeRef}
-			{...attributes}
-			{...listeners}
-			type="button"
-			aria-pressed={selected}
-			onClick={onSelect}
-			style={{ transform: CSS.Translate.toString(transform) }}
-			className={cn(
-				'relative min-h-12 touch-none rounded-lg border-2 bg-white px-4 py-2 text-2xl leading-relaxed text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700',
-				selected ? 'border-sky-700 bg-sky-50' : 'border-slate-300',
-				isDragging && 'z-10 shadow-lg',
-			)}
-		>
-			<bdi lang="he" dir="rtl" className="font-cardo">{word.hebrew}</bdi>
-		</button>
-	)
-}
 
 function GenderTarget({ gender, disabled, onAssign }: {
 	gender: Gender
@@ -74,13 +46,10 @@ export default function HebrewGenders({ pool, initialRound }: {
 	initialRound: GenderWord[]
 }) {
 	const [round, setRound] = useState(initialRound)
-	const [showFilters, setShowFilters] = useState(false)
-	const [selectedLessons, setSelectedLessons] = useState(() => [...new Set(pool.flatMap((word) => word.lessons))])
-	const [mastery, setMastery] = useState<'all' | 'mastered' | 'unmastered'>('all')
-	const [withNiqqud, setWithNiqqud] = useState(true)
+	const filters = useHebrewPracticeFilters(pool)
 	const filteredPool = useMemo(
-		() => filterGenderWords(pool, selectedLessons, mastery, withNiqqud),
-		[pool, selectedLessons, mastery, withNiqqud],
+		() => filterGenderWords(pool, filters.selectedLessons, filters.mastery, filters.withNiqqud),
+		[pool, filters.selectedLessons, filters.mastery, filters.withNiqqud],
 	)
 	const canStartRound = filteredPool.some((word) => word.gender === 'masculine')
 		&& filteredPool.some((word) => word.gender === 'feminine')
@@ -88,7 +57,6 @@ export default function HebrewGenders({ pool, initialRound }: {
 	const [selectedId, setSelectedId] = useState<number | null>(null)
 	const pointer = useSensor(PointerSensor, { activationConstraint: { distance: 8 } })
 	const dndId = useId()
-	const filtersId = useId()
 	const heading = useRef<HTMLHeadingElement>(null)
 	const instructions = useRef<HTMLParagraphElement>(null)
 	const remaining = round.filter(({ id }) => !answers.some(({ word }) => word.id === id))
@@ -121,43 +89,13 @@ export default function HebrewGenders({ pool, initialRound }: {
 	function startFilteredRound() {
 		if (!canStartRound) return
 		start(createGenderRound(filteredPool))
-		setShowFilters(false)
+		filters.setOpen(false)
 	}
 
 	return (
-		<div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-4 text-slate-900 sm:p-6">
-			<Button type="button" aria-expanded={showFilters} aria-controls={filtersId}
-				onClick={() => setShowFilters((current) => !current)}>
-				{showFilters ? 'Hide filters' : 'Show filters'}
-			</Button>
-			<div id={filtersId} hidden={!showFilters} className="space-y-4 rounded-xl border border-slate-200 p-4">
-				<LessonFilter data={pool} selectedLessons={selectedLessons} setSelectedLessons={setSelectedLessons} />
-				<div className="flex flex-wrap items-end gap-4">
-					<label className="space-y-1">
-						<span className="block font-medium">Mastery</span>
-						<select className="min-h-11 rounded-lg border border-slate-400 bg-white px-3" value={mastery}
-							onChange={(event) => {
-								const value = event.target.value
-								if (value === 'all' || value === 'mastered' || value === 'unmastered') setMastery(value)
-							}}>
-							<option value="all">All eligible words</option>
-							<option value="mastered">Mastered only</option>
-							<option value="unmastered">Unmastered only</option>
-						</select>
-					</label>
-					<label className="flex min-h-11 items-center gap-2">
-						<input type="checkbox" checked={withNiqqud}
-							onChange={(event) => setWithNiqqud(event.target.checked)} />
-						Show niqqud
-					</label>
-				</div>
-				{!canStartRound && (
-					<p role="status">Choose filters that include at least one masculine and one feminine noun.</p>
-				)}
-				<Button type="button" variant="primary" disabled={!canStartRound} onClick={startFilteredRound}>
-					Start filtered round
-				</Button>
-			</div>
+		<div className="mx-auto w-full max-w-3xl space-y-5 rounded-2xl border border-slate-200 bg-white p-4 text-slate-900 sm:p-6">
+			<HebrewPracticeFilters pool={pool} filters={filters} onStart={startFilteredRound}
+				emptyMessage={!canStartRound ? 'Choose filters that include at least one masculine and one feminine noun.' : undefined} />
 			{finished ? (
 				<div className="space-y-4">
 					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">Round complete</h2>
@@ -201,7 +139,7 @@ export default function HebrewGenders({ pool, initialRound }: {
 						<ul aria-label="Words to sort" className="flex flex-wrap gap-3">
 							{remaining.map((word) => (
 								<li key={word.id}>
-									<Word word={word} selected={selectedId === word.id}
+									<SortableHebrewWord word={word} selected={selectedId === word.id}
 										onSelect={() => setSelectedId(selectedId === word.id ? null : word.id)}
 									/>
 								</li>
