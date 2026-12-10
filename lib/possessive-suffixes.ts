@@ -1,16 +1,16 @@
 import type { HebrewVocab } from '@/lib/vocab'
 
 export const possessiveSlots = {
-	'1cs': { example: '־ִי', label: 'My' },
-	'2ms': { example: '־ְךָ', label: 'Your (masculine singular)' },
-	'2fs': { example: '־ֵךְ', label: 'Your (feminine singular)' },
-	'3ms': { example: '־וֹ', label: 'His' },
-	'3fs': { example: '־ָהּ', label: 'Her' },
-	'1cp': { example: '־ֵנוּ', label: 'Our' },
-	'2mp': { example: '־ְכֶם', label: 'Your (masculine plural)' },
-	'2fp': { example: '־ְכֶן', label: 'Your (feminine plural)' },
-	'3mp': { example: '־ָם', label: 'Their (masculine plural)' },
-	'3fp': { example: '־ָן', label: 'Their (feminine plural)' },
+	'1cs': { example: '־ִי' },
+	'2ms': { example: '־ְךָ' },
+	'2fs': { example: '־ֵךְ' },
+	'3ms': { example: '־וֹ' },
+	'3fs': { example: '־ָהּ' },
+	'1cp': { example: '־ֵנוּ' },
+	'2mp': { example: '־ְכֶם' },
+	'2fp': { example: '־ְכֶן' },
+	'3mp': { example: '־ָם' },
+	'3fp': { example: '־ָן' },
 } as const
 
 export type PossessiveSlot = keyof typeof possessiveSlots

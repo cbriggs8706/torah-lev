@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { getSidebarLabel } from '@/lib/sidebar-translations'
 import Image from 'next/image'
 import { Loader } from 'lucide-react'
 import { useEffect, useState } from 'react'
@@ -185,7 +186,7 @@ export default function SidebarClient({
 							/>
 							{isSignedIn && (
 								<SidebarItem
-									label="Genders"
+									label={getSidebarLabel('he', 'nav.genders')}
 									href="/he/genders"
 									iconSrc="/gameIcons/groupSort.png"
 									onClick={onItemClick}
@@ -193,7 +194,7 @@ export default function SidebarClient({
 							)}
 							{isSignedIn && (
 								<SidebarItem
-									label="Possessive Suffixes"
+									label={getSidebarLabel('he', 'nav.possessiveSuffixes')}
 									href="/he/possessive-suffixes"
 									iconSrc="/gameIcons/groupSort.png"
 									onClick={onItemClick}

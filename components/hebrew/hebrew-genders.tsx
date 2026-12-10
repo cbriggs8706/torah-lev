@@ -8,19 +8,20 @@ import {
 } from '@dnd-kit/core'
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 
+import { usePracticeLocale } from '@/components/hebrew/hebrew-practice-locale'
+import { formatPracticeCount, getPracticeMessages, practiceDragAccessibility } from '@/lib/hebrew-practice-translations'
 import HebrewPracticeFilters, { useHebrewPracticeFilters } from '@/components/hebrew/hebrew-practice-filters'
 import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
 import { Button } from '@/components/ui/button'
 import { createGenderRound, filterGenderWords, type Gender, type GenderWord } from '@/lib/genders'
 import { cn } from '@/lib/utils'
 
-const genderNames = { masculine: 'Masculine', feminine: 'Feminine' } as const
-
 function GenderTarget({ gender, disabled, onAssign }: {
 	gender: Gender
 	disabled: boolean
 	onAssign: () => void
 }) {
+	const text = getPracticeMessages(usePracticeLocale())
 	const { isOver, setNodeRef } = useDroppable({ id: gender })
 	return (
 		<Button
@@ -34,7 +35,7 @@ function GenderTarget({ gender, disabled, onAssign }: {
 				isOver && 'border-sky-700 bg-sky-100',
 			)}
 		>
-			{genderNames[gender]}
+			{text[gender]}
 		</Button>
 	)
 }
@@ -45,6 +46,7 @@ export default function HebrewGenders({ pool, initialRound }: {
 	pool: GenderWord[]
 	initialRound: GenderWord[]
 }) {
+	const text = getPracticeMessages(usePracticeLocale())
 	const [round, setRound] = useState(initialRound)
 	const filters = useHebrewPracticeFilters(pool)
 	const filteredPool = useMemo(
@@ -95,48 +97,46 @@ export default function HebrewGenders({ pool, initialRound }: {
 	return (
 		<div className="mx-auto w-full max-w-3xl space-y-5 rounded-2xl border border-slate-200 bg-white p-4 text-slate-900 sm:p-6">
 			<HebrewPracticeFilters pool={pool} filters={filters} onStart={startFilteredRound}
-				emptyMessage={!canStartRound ? 'Choose filters that include at least one masculine and one feminine noun.' : undefined} />
+				emptyMessage={!canStartRound ? text.genderEmpty : undefined} />
 			{finished ? (
 				<div className="space-y-4">
-					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">Round complete</h2>
-					<p>{correct} of {round.length} correct</p>
+					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">{text.complete}</h2>
+					<p>{formatPracticeCount(text.score, correct, round.length)}</p>
 					{missed.length > 0 && (
-						<ul className="space-y-1" aria-label="Words to review">
+						<ul className="space-y-1" aria-label={text.review}>
 							{missed.map(({ word }) => (
 								<li key={word.id}>
 									<bdi lang="he" dir="rtl" className="font-cardo text-xl">{word.hebrew}</bdi>
-									{word.gloss && ` — ${word.gloss}`}
-									{' · '}{genderNames[word.gender]}
+									{word.gloss && <> — <bdi lang="en" dir="ltr">{word.gloss}</bdi></>}
+									{' · '}{text[word.gender]}
 								</li>
 							))}
 						</ul>
 					)}
 					<div className="flex flex-wrap gap-3">
 						{missed.length > 0 && (
-							<Button onClick={() => start(missed.map(({ word }) => word))}>Retry missed words</Button>
+							<Button onClick={() => start(missed.map(({ word }) => word))}>{text.retry}</Button>
 						)}
-						<Button variant="primary" disabled={!canStartRound} onClick={startFilteredRound}>New round</Button>
+						<Button variant="primary" disabled={!canStartRound} onClick={startFilteredRound}>{text.newRound}</Button>
 					</div>
 				</div>
 			) : (
 				<>
 					<p ref={instructions} tabIndex={-1}>
-						Select a word, then choose Masculine or Feminine. You can also drag a word to a category.
+						{text.genderInstruction}
 					</p>
-					<p className="text-sm">{answers.length} of {round.length} sorted</p>
+					<p className="text-sm">{formatPracticeCount(text.sorted, answers.length, round.length)}</p>
 					<DndContext
 						id={dndId}
 						sensors={[pointer]}
-						accessibility={{ screenReaderInstructions: {
-							draggable: 'Press Enter or Space to select this word, then choose Masculine or Feminine.',
-						} }}
+						accessibility={practiceDragAccessibility(text)}
 						onDragEnd={({ active, over }) => {
 							if (over?.id === 'masculine' || over?.id === 'feminine') {
 								assign(Number(active.id), over.id)
 							}
 						}}
 					>
-						<ul aria-label="Words to sort" className="flex flex-wrap gap-3">
+						<ul aria-label={text.pool} className="flex flex-wrap gap-3">
 							{remaining.map((word) => (
 								<li key={word.id}>
 									<SortableHebrewWord word={word} selected={selectedId === word.id}
@@ -160,11 +160,11 @@ export default function HebrewGenders({ pool, initialRound }: {
 							? 'border-emerald-200 bg-emerald-50 text-emerald-950'
 							: 'border-amber-200 bg-amber-50 text-amber-950',
 					)}>
-						<p className="text-2xl font-bold">{latestCorrect ? 'Correct' : 'Incorrect'}</p>
+						<p className="text-2xl font-bold">{latestCorrect ? text.correct : text.incorrect}</p>
 						<p className="mt-1 text-lg leading-relaxed">
 							<bdi lang="he" dir="rtl" className="font-cardo text-2xl">{latest.word.hebrew}</bdi>
-							{latest.word.gloss && ` (${latest.word.gloss})`}
-							{' is '}{genderNames[latest.word.gender].toLowerCase()}.
+							{latest.word.gloss && <> (<bdi lang="en" dir="ltr">{latest.word.gloss}</bdi>)</>}
+							{' · '}{text[latest.word.gender]}
 						</p>
 					</div>
 				)}

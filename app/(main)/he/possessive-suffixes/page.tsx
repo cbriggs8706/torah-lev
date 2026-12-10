@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import { HebrewPracticeNotice } from '@/components/hebrew/hebrew-practice-locale'
 
 import HebrewPracticePage from '@/components/hebrew/hebrew-practice-page'
 
@@ -15,23 +15,11 @@ export default async function PossessiveSuffixesPage() {
 
 	let content
 	if (!userId || userId.startsWith('guest')) {
-		content = (
-			<p>
-				<Link className="font-semibold underline" href="/auth/signin?callbackUrl=%2Fhe%2Fpossessive-suffixes">
-					Sign in
-				</Link>{' '}to practice with vocabulary from your completed lessons.
-			</p>
-		)
+		content = <HebrewPracticeNotice reason="signIn" route="/he/possessive-suffixes" />
 	} else {
 		const courseId = await getCurrentUserActiveCourseId()
 		if (!courseId || !GENDERS_COURSE_IDS.includes(courseId)) {
-			content = (
-				<p>
-					Choose a Hebrew course from the{' '}
-					<Link className="font-semibold underline" href="/curriculum">curriculum</Link>
-					{' '}to start practicing.
-				</p>
-			)
+			content = <HebrewPracticeNotice reason="chooseCourse" route="/he/possessive-suffixes" />
 		} else {
 			const { vocabulary, completedLessons, masteredIds } = await loadHebrewPracticeVocabulary(userId, courseId)
 			const pool = getPossessiveWordPool(vocabulary, completedLessons, masteredIds)
@@ -39,17 +27,13 @@ export default async function PossessiveSuffixesPage() {
 			content = initialRound.length ? (
 				<HebrewPossessiveSuffixes pool={pool} initialRound={initialRound} />
 			) : (
-				<p>
-					Your completed lessons don&apos;t have eligible nouns with possessive suffixes yet. <Link className="font-semibold underline" href="/he/learn">
-						Continue learning
-					</Link>{' '}and check back after completing more lessons.
-				</p>
+				<HebrewPracticeNotice reason="suffixUnavailable" route="/he/possessive-suffixes" />
 			)
 		}
 	}
 
 	return (
-		<HebrewPracticePage title="Possessive Suffixes" hebrewTitle="סוֹפִיּוֹת שַׁיָּכוּת">
+		<HebrewPracticePage titleKey="nav.possessiveSuffixes" hebrewTitle="סוֹפִיּוֹת שַׁיָּכוּת">
 			{content}
 		</HebrewPracticePage>
 	)

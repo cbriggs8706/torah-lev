@@ -683,6 +683,7 @@ export default function AppSidebar({
 		}
 	}, [])
 
+	const isSignedIn = !!session?.user
 	const resolvedLocale =
 		manualLocale ?? inferLocaleFromPath(pathname, displayProgress.activeCourseId)
 	const sections = useMemo(
@@ -693,6 +694,7 @@ export default function AppSidebar({
 				isSpanishFriend,
 				isEnglishFriend,
 				isTester,
+				isSignedIn,
 				locale: resolvedLocale,
 			}),
 		[
@@ -701,6 +703,7 @@ export default function AppSidebar({
 			isSpanishFriend,
 			isEnglishFriend,
 			isTester,
+			isSignedIn,
 			resolvedLocale,
 		],
 	)
@@ -730,7 +733,6 @@ export default function AppSidebar({
 	}
 
 	const isLoading = status === 'loading'
-	const isSignedIn = !!session?.user
 	const isHebrewUi = resolvedLocale === 'he'
 	const sidebarSide = isHebrewUi ? 'right' : 'left'
 	const showHebrewCalendar = [6, 11, 14].includes(

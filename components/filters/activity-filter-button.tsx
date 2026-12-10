@@ -1,10 +1,11 @@
 import Image from 'next/image'
 import { cn } from '@/lib/utils'
 
-export default function ActivityFilterButton({ open, controls, onToggle }: {
+export default function ActivityFilterButton({ open, controls, onToggle, labels }: {
 	open: boolean
 	controls?: string
 	onToggle: () => void
+	labels?: { showFilters: string; hideFilters: string }
 }) {
 	return (
 		<button
@@ -18,7 +19,7 @@ export default function ActivityFilterButton({ open, controls, onToggle }: {
 			)}
 		>
 			<Image src="/books-svgrepo-com.svg" alt="" width={30} height={30} />
-			{open ? 'Hide Filters' : 'Show Filters'}
+			{open ? (labels?.hideFilters ?? 'Hide Filters') : (labels?.showFilters ?? 'Show Filters')}
 		</button>
 	)
 }

@@ -3,6 +3,8 @@
 import { DndContext, PointerSensor, pointerWithin, useDroppable, useSensor } from '@dnd-kit/core'
 import { Fragment, useEffect, useId, useMemo, useRef, useState } from 'react'
 
+import { usePracticeLocale } from '@/components/hebrew/hebrew-practice-locale'
+import { formatPracticeCount, getPracticeMessages, practiceDragAccessibility } from '@/lib/hebrew-practice-translations'
 import HebrewPracticeFilters, { useHebrewPracticeFilters } from '@/components/hebrew/hebrew-practice-filters'
 import SortableHebrewWord from '@/components/hebrew/sortable-hebrew-word'
 import { Button } from '@/components/ui/button'
@@ -10,12 +12,12 @@ import { createPossessiveRound, possessiveSlots, type PossessiveSlot, type Posse
 import { filterHebrewPracticeWords } from '@/lib/hebrew-practice-filters'
 import { cn } from '@/lib/utils'
 
-const modes = { singular: 'Singular', plural: 'Plural', both: 'Both' } as const
+const modes = ['singular', 'plural', 'both'] as const
 const chartRows = {
 	singular: [['1cs'], ['2ms', '2fs'], ['3ms', '3fs']],
 	plural: [['1cp'], ['2mp', '2fp'], ['3mp', '3fp']],
 } as const
-const personLabels = ['1st person', '2nd person', '3rd person']
+const persons = ['first', 'second', 'third'] as const
 
 function ChartTarget({ slot, onAssign, selected, showHints }: {
 	slot: PossessiveSlot
@@ -25,13 +27,14 @@ function ChartTarget({ slot, onAssign, selected, showHints }: {
 }) {
 	const { setNodeRef, isOver } = useDroppable({ id: slot })
 	const hintId = useId()
-	const { example, label } = possessiveSlots[slot]
+	const { example } = possessiveSlots[slot]
+	const text = getPracticeMessages(usePracticeLocale())
 	return (
 		<button
 			ref={setNodeRef}
 			type="button"
 			aria-disabled={!selected}
-			aria-label={label}
+			aria-label={text[slot]}
 			aria-describedby={showHints ? hintId : undefined}
 			onClick={() => onAssign(slot)}
 			className={cn(
@@ -53,32 +56,33 @@ function SuffixChart({ mode, selected, onAssign, answers, showHints }: {
 	showHints: boolean
 	onAssign: (slot: PossessiveSlot) => void
 }) {
+	const text = getPracticeMessages(usePracticeLocale())
 	const numbers = mode === 'both' ? ['singular', 'plural'] as const : [mode]
 	return (
 		<table className="w-full table-fixed border-separate border-spacing-0.5 text-center text-[10px] leading-tight sm:border-spacing-1 sm:text-sm">
-			<caption className="sr-only">Possessive suffixes by person, number, and gender</caption>
+			<caption className="sr-only">{text.chart}</caption>
 			<colgroup><col className="w-10 sm:w-20" /></colgroup>
 			{numbers.map((number) => <colgroup key={number} span={2} />)}
 			<thead>
 				<tr>
-					<th scope="col" rowSpan={2} className="align-bottom">Person</th>
+					<th scope="col" rowSpan={2} className="align-bottom">{text.person}</th>
 					{numbers.map((number) => (
-						<th key={number} scope="colgroup" colSpan={2} className="text-sm sm:text-lg">{modes[number]}</th>
+						<th key={number} scope="colgroup" colSpan={2} className="text-sm sm:text-lg">{text[number]}</th>
 					))}
 				</tr>
 				<tr>
 					{numbers.map((number) => (
 						<Fragment key={number}>
-							<th scope="col" className="break-words">Masculine</th>
-							<th scope="col" className="break-words">Feminine</th>
+							<th scope="col" className="break-words">{text.masculine}</th>
+							<th scope="col" className="break-words">{text.feminine}</th>
 						</Fragment>
 					))}
 				</tr>
 			</thead>
 			<tbody>
-				{personLabels.map((person, index) => (
+				{persons.map((person, index) => (
 					<tr key={person}>
-						<th scope="row" className="px-0.5 py-0 text-[10px] sm:text-sm">{person}</th>
+						<th scope="row" className="px-0.5 py-0 text-[10px] sm:text-sm">{text[person]}</th>
 						{numbers.flatMap((number) => {
 							const slots = chartRows[number][index]
 							return slots.map((slot) => (
@@ -106,6 +110,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 	pool: PossessiveWord[]
 	initialRound: PossessiveWord[]
 }) {
+	const text = getPracticeMessages(usePracticeLocale())
 	const [mode, setMode] = useState<SuffixMode>('both')
 	const [showHints, setShowHints] = useState(false)
 	const [round, setRound] = useState(initialRound)
@@ -160,12 +165,12 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 					<label className="flex min-h-11 items-center gap-2">
 						<input type="checkbox" checked={showHints}
 							onChange={(event) => setShowHints(event.target.checked)} />
-						Show suffix hints
+						{text.hint}
 					</label>
 				)}
-				emptyMessage={!canStartRound ? 'Choose lessons or mastery settings with eligible nouns for this mode.' : undefined} />
-			<div className="flex flex-wrap items-center gap-2" role="group" aria-label="Possessor number">
-				{(Object.keys(modes) as SuffixMode[]).map((option) => (
+				emptyMessage={!canStartRound ? text.suffixEmpty : undefined} />
+			<div className="flex flex-wrap items-center gap-2" role="group" aria-label={text.possessor}>
+				{modes.map((option) => (
 					<Button
 						key={option}
 						type="button"
@@ -177,51 +182,49 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 							start(createPossessiveRound(filteredPool, option))
 						}}
 					>
-						{modes[option]}
+						{text[option]}
 					</Button>
 				))}
 			</div>
 			{!round.length ? (
-				<p role="status">No eligible nouns match this mode and the selected filters. Try another mode or change your filters.</p>
+				<p role="status">{text.suffixEmpty}</p>
 			) : finished ? (
 				<div className="space-y-3">
-					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">Round complete</h2>
-					<p>{answers.length - missed.length} of {round.length} correct</p>
+					<h2 ref={heading} tabIndex={-1} className="text-2xl font-bold">{text.complete}</h2>
+					<p>{formatPracticeCount(text.score, answers.length - missed.length, round.length)}</p>
 					{missed.length > 0 && (
-						<ul aria-label="Words to review">
+						<ul aria-label={text.review}>
 							{missed.map(({ word }) => (
 								<li key={word.id}>
 									<bdi lang="he" dir="rtl" className="font-cardo text-xl">{word.hebrew}</bdi>
-									{' · '}{possessiveSlots[word.slot].label}{word.gloss && (' · ' + word.gloss)}
+									{' · '}{text[word.slot]}{word.gloss && <> · <bdi lang="en" dir="ltr">{word.gloss}</bdi></>}
 								</li>
 							))}
 						</ul>
 					)}
 					<div className="flex flex-wrap gap-2">
 						{missed.length > 0 && (
-							<Button onClick={() => start(missed.map(({ word }) => word))}>Retry missed words</Button>
+							<Button onClick={() => start(missed.map(({ word }) => word))}>{text.retry}</Button>
 						)}
-						<Button variant="primary" disabled={!canStartRound} onClick={startFilteredRound}>New round</Button>
+						<Button variant="primary" disabled={!canStartRound} onClick={startFilteredRound}>{text.newRound}</Button>
 					</div>
 				</div>
 			) : (
 				<>
-					<p ref={instructions} tabIndex={-1}>Select or drag each noun into the chart. Sort by who owns it.</p>
-					<p className="text-sm">{answers.length} of {round.length} sorted</p>
+					<p ref={instructions} tabIndex={-1}>{text.suffixInstruction}</p>
+					<p className="text-sm">{formatPracticeCount(text.sorted, answers.length, round.length)}</p>
 					<DndContext
 						id={dndId}
 						sensors={[pointer]}
 						collisionDetection={pointerWithin}
-						accessibility={{ screenReaderInstructions: {
-							draggable: 'Press Enter or Space to select this noun, then choose a cell in the chart.',
-						} }}
+						accessibility={practiceDragAccessibility(text)}
 						onDragEnd={({ active, over }) => {
 							if (over && typeof over.id === 'string' && Object.hasOwn(possessiveSlots, over.id)) {
 								assign(Number(active.id), over.id as PossessiveSlot)
 							}
 						}}
 					>
-						<ul aria-label="Nouns to sort" className="flex flex-wrap gap-2">
+						<ul aria-label={text.pool} className="flex flex-wrap gap-2">
 							{remaining.map((word) => (
 								<li key={word.id}>
 									<SortableHebrewWord word={word} selected={selectedId === word.id}
@@ -242,11 +245,11 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 							? 'border-emerald-200 bg-emerald-50 text-emerald-950'
 							: 'border-amber-200 bg-amber-50 text-amber-950',
 					)}>
-						<p className="text-2xl font-bold">{latestCorrect ? 'Correct' : 'Incorrect'}</p>
+						<p className="text-2xl font-bold">{latestCorrect ? text.correct : text.incorrect}</p>
 						<p className="mt-1 text-lg leading-relaxed">
 							<bdi lang="he" dir="rtl" className="font-cardo text-2xl">{latest.word.hebrew}</bdi>
-							{latest.word.gloss && ` (${latest.word.gloss})`}
-							{' · '}{possessiveSlots[latest.word.slot].label}
+							{latest.word.gloss && <> (<bdi lang="en" dir="ltr">{latest.word.gloss}</bdi>)</>}
+							{' · '}{text[latest.word.slot]}
 						</p>
 					</div>
 				)}

@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import { HebrewPracticeNotice } from '@/components/hebrew/hebrew-practice-locale'
 
 import HebrewPracticePage from '@/components/hebrew/hebrew-practice-page'
 
@@ -14,41 +14,24 @@ export default async function GendersPage() {
 
 	let content
 	if (!userId || userId.startsWith('guest')) {
-		content = (
-			<p>
-				<Link className="font-semibold underline" href="/auth/signin?callbackUrl=%2Fhe%2Fgenders">
-					Sign in
-				</Link>{' '}to practice with vocabulary from your completed lessons.
-			</p>
-		)
+		content = <HebrewPracticeNotice reason="signIn" route="/he/genders" />
 	} else {
 		const courseId = await getCurrentUserActiveCourseId()
 		if (!courseId || !GENDERS_COURSE_IDS.includes(courseId)) {
-			content = (
-				<p>
-					Choose a Hebrew course from the{' '}
-					<Link className="font-semibold underline" href="/curriculum">curriculum</Link>
-					{' '}to start practicing.
-				</p>
-			)
+			content = <HebrewPracticeNotice reason="chooseCourse" route="/he/genders" />
 		} else {
 			const pool = await loadGenderWordPool(userId, courseId)
 			const initialRound = createGenderRound(pool)
 			content = initialRound.length ? (
 				<HebrewGenders pool={pool} initialRound={initialRound} />
 			) : (
-				<p>
-					There aren&apos;t enough masculine and feminine nouns from your completed lessons
-					to start a round yet. <Link className="font-semibold underline" href="/he/learn">
-						Continue learning
-					</Link>{' '}and check back after completing more lessons.
-				</p>
+				<HebrewPracticeNotice reason="genderUnavailable" route="/he/genders" />
 			)
 		}
 	}
 
 	return (
-		<HebrewPracticePage title="Genders" hebrewTitle="מִין דִּקְדּוּקִי">
+		<HebrewPracticePage titleKey="nav.genders" hebrewTitle="מִין דִּקְדּוּקִי">
 			{content}
 		</HebrewPracticePage>
 	)
