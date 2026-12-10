@@ -1,7 +1,15 @@
 import type { HebrewVocab } from '@/lib/vocab'
 
 export type Gender = 'masculine' | 'feminine'
-export type GenderWord = { id: number; hebrew: string; gloss: string; gender: Gender; mastered: boolean }
+export type GenderWord = {
+	id: number
+	hebrew: string
+	unpointed: string
+	gloss: string
+	gender: Gender
+	mastered: boolean
+	lessons: string[]
+}
 
 export const GENDERS_COURSE_IDS: readonly number[] = [6, 11, 14]
 
@@ -54,14 +62,51 @@ export function getGenderWordPool(
 		if (observed && observed !== gender) conflicts.add(hebrew)
 		observedGenders.set(hebrew, gender)
 		const previous = wordsBySpelling.get(hebrew)
-		if (!entry.lessons.some((lesson) => eligibleLessons.has(lessonKey(lesson)))) continue
+		const lessons = entry.lessons.map(lessonKey).filter((lesson) => eligibleLessons.has(lesson))
+		if (!lessons.length) continue
+		const combinedLessons = [...new Set([...(previous?.lessons ?? []), ...lessons])]
 		const mastered = masteredIds.has(entry.id)
 		if (!previous || (mastered && !previous.mastered)) {
-			wordsBySpelling.set(hebrew, { id: entry.id, hebrew, gloss: entry.eng.trim(), gender, mastered })
+			wordsBySpelling.set(hebrew, {
+				id: entry.id,
+				hebrew,
+				unpointed: (entry.heb.trim() || hebrew).normalize('NFKD').replace(/\p{M}/gu, '').normalize('NFC'),
+				gloss: entry.eng.trim(),
+				gender,
+				mastered,
+				lessons: combinedLessons,
+			})
+		} else {
+			previous.lessons = combinedLessons
 		}
 	}
 
 	return [...wordsBySpelling.values()].filter((word) => !conflicts.has(word.hebrew))
+}
+
+export function filterGenderWords(
+	pool: readonly GenderWord[],
+	selectedLessons: readonly string[],
+	mastery: 'all' | 'mastered' | 'unmastered',
+	withNiqqud: boolean,
+) {
+	const lessons = new Set(selectedLessons)
+	const filtered = pool.filter((word) =>
+		word.lessons.some((lesson) => lessons.has(lesson)) &&
+		(mastery === 'all' || word.mastered === (mastery === 'mastered')),
+	)
+	if (withNiqqud) return filtered
+
+	const words = new Map<string, GenderWord>()
+	const conflicts = new Set<string>()
+	for (const word of filtered) {
+		const previous = words.get(word.unpointed)
+		if (previous && previous.gender !== word.gender) conflicts.add(word.unpointed)
+		if (!previous || (word.mastered && !previous.mastered)) {
+			words.set(word.unpointed, { ...word, hebrew: word.unpointed })
+		}
+	}
+	return [...words.values()].filter((word) => !conflicts.has(word.unpointed))
 }
 
 function shuffle<T>(values: readonly T[], random: () => number) {

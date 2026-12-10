@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 
-import { createGenderRound, getGenderWordPool, type GenderWord } from '../lib/genders'
+import { createGenderRound, filterGenderWords, getGenderWordPool, type GenderWord } from '../lib/genders'
 import abc from '../lib/data/vocab/abcVocab.json'
 import awb from '../lib/data/vocab/awbVocab.json'
 import hs from '../lib/data/vocab/hsVocab.json'
@@ -8,7 +8,7 @@ import hs from '../lib/data/vocab/hsVocab.json'
 const noun = { id: 1, hebNiqqud: 'סוּס', heb: 'סוס', eng: ' horse ', type: 'word', partOfSpeech: ['noun'], lessons: ['1'], genderPerson: 'ms' }
 const eligible = getGenderWordPool([
 	noun,
-	{ ...noun, id: 2, hebNiqqud: 'תּוֹרוֹת', genderPerson: 'fp', lessons: ['"1"'] },
+	{ ...noun, id: 2, hebNiqqud: 'תּוֹרוֹת', heb: 'תורות', genderPerson: 'fp', lessons: ['"1"'] },
 	{ ...noun, id: 3, hebNiqqud: '', heb: 'דרך', genderPerson: '—', partOfSpeech: ['Noun (fem. sg.)'] },
 	{ ...noun, id: 4, hebNiqqud: 'אֵם', genderPerson: 'f', lessons: ['2'] },
 	{ ...noun, id: 5, hebNiqqud: 'דִּבֵּר', genderPerson: '3ms', partOfSpeech: ['verb'] },
@@ -29,8 +29,18 @@ assert.equal(eligible[0].hebrew, 'סוּס'.normalize('NFC'))
 assert.equal(eligible[2].hebrew, 'דרך')
 assert.deepEqual(getGenderWordPool([noun], new Set(), new Set([1])), [])
 
+assert.deepEqual(eligible[1].lessons, ['1'])
+assert.deepEqual(filterGenderWords(eligible, [], 'all', true), [])
+assert.deepEqual(filterGenderWords(eligible, ['2'], 'all', true), [])
+assert.deepEqual(filterGenderWords(eligible, ['1'], 'mastered', true).map(({ id }) => id), [12, 2])
+assert.deepEqual(filterGenderWords(eligible, ['1'], 'unmastered', true).map(({ id }) => id), [3])
+assert.equal(filterGenderWords(eligible, ['1'], 'all', false)[0].hebrew, 'סוס')
+assert.deepEqual(filterGenderWords([
+	eligible[0], { ...eligible[1], unpointed: eligible[0].unpointed },
+], ['1'], 'all', false), [])
+
 const abundant: GenderWord[] = Array.from({ length: 18 }, (_, index) => ({
-	id: index, hebrew: String(index), gloss: String(index), gender: index < 9 ? 'masculine' : 'feminine', mastered: index % 3 === 0,
+	id: index, hebrew: String(index), unpointed: String(index), lessons: ['1'], gloss: String(index), gender: index < 9 ? 'masculine' : 'feminine', mastered: index % 3 === 0,
 }))
 const balanced = createGenderRound(abundant, () => 0.23)
 assert.equal(balanced.length, 10)
