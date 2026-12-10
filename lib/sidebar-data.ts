@@ -23,6 +23,7 @@ type SidebarContext = {
 	isSpanishFriend?: boolean
 	isEnglishFriend?: boolean
 	isTester?: boolean
+	isSignedIn?: boolean
 	locale?: SidebarLocale | string | null
 }
 
@@ -43,6 +44,7 @@ function routeLocale(activeCourseId: number | null): SidebarLocale {
 export function buildSidebarSections({
 	activeCourseId,
 	isHebrewFriend,
+	isSignedIn,
 	locale,
 }: SidebarContext): SidebarNavSection[] {
 	const resolvedLocale = normalizeSidebarLocale(
@@ -169,6 +171,23 @@ export function buildSidebarSections({
 				iconSrc: '/construction-worker-medium-skin-tone-svgrepo-com.svg',
 			},
 		)
+
+		if (isSignedIn) {
+			gameItems.push(
+				{
+					key: 'genders',
+					label: localize(resolvedLocale, 'nav.genders'),
+					href: '/he/genders',
+					iconSrc: '/gameIcons/groupSort.png',
+				},
+				{
+					key: 'possessive-suffixes',
+					label: localize(resolvedLocale, 'nav.possessiveSuffixes'),
+					href: '/he/possessive-suffixes',
+					iconSrc: '/gameIcons/groupSort.png',
+				},
+			)
+		}
 
 		toolItems.push(
 			{

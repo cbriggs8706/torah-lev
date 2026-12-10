@@ -48,6 +48,8 @@ export type SidebarTranslationKey =
 	| 'nav.speedQuiz'
 	| 'nav.scramble'
 	| 'nav.sentenceBuilder'
+	| 'nav.genders'
+	| 'nav.possessiveSuffixes'
 	| 'nav.constructAbsolute'
 	| 'nav.wordSort'
 	| 'nav.conversionGame'

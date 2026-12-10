@@ -12,6 +12,7 @@ interface LessonFilterProps {
 	setSelectedLessons: React.Dispatch<React.SetStateAction<string[]>>
 	showRanges?: boolean
 	selectionMode?: 'single' | 'multiple'
+	labels?: { selectLessons: string; clearAll: string; all: string }
 }
 
 export default function LessonFilter({
@@ -20,6 +21,7 @@ export default function LessonFilter({
 	setSelectedLessons,
 	showRanges = true,
 	selectionMode = 'multiple',
+	labels,
 }: LessonFilterProps) {
 	function parseLessonKey(key: string) {
 		const match = key.match(/^(\d+)?([a-zA-Z]*)$/)
@@ -93,14 +95,14 @@ export default function LessonFilter({
 
 	return (
 		<div className="space-y-3 mb-4">
-			<h2 className="text-xl font-semibold text-center mb-2">Select Lessons</h2>
+			<h2 className="text-xl font-semibold text-center mb-2">{labels?.selectLessons ?? 'Select Lessons'}</h2>
 			{selectionMode === 'multiple' ? (
 				<div className="flex flex-row-reverse flex-wrap justify-center gap-2">
 					<button
 						onClick={() => setSelectedLessons([])}
 						className="px-3 py-1 border rounded-full text-xs bg-red-100 hover:bg-red-200"
 					>
-						Clear All
+						{labels?.clearAll ?? 'Clear All'}
 					</button>
 
 					<button
@@ -111,7 +113,7 @@ export default function LessonFilter({
 								: 'bg-gray-200'
 						}`}
 					>
-						All
+						{labels?.all ?? 'All'}
 					</button>
 
 					{lessonRanges.map((range) => (

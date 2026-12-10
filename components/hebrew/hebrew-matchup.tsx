@@ -1,11 +1,12 @@
 'use client'
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
 import { ActivityCompletionScreen } from '@/components/activity-completion-screen'
 import { HebrewVocab } from '@/lib/vocab'
 import { formatRootMorphology, hasRootMorphology } from '@/lib/vocab-morphology'
 import { resolveVocabMediaUrl } from '@/lib/vocab-media'
+import ActivityFilterButton from '../filters/activity-filter-button'
 import TypeFilter from '../filters/filter-type'
 import LessonFilter from '../filters/filter-lesson'
 import { markPublicCourseActivityComplete } from '@/lib/public-course-progress'
@@ -121,6 +122,7 @@ export default function WordMatchGame({
 }: WordMatchGameProps) {
 	const router = useRouter()
 	const [showFilter, setShowFilter] = useState(false)
+	const filterId = useId()
 	const [selectedPrompt, setSelectedPrompt] =
 		useState<MatchupKey>(DEFAULT_PROMPT_KEY)
 	const [selectedResponse, setSelectedResponse] = useState<MatchupKey>(
@@ -809,20 +811,8 @@ export default function WordMatchGame({
 			<div className="mb-4 space-y-4">
 				<div className="flex flex-wrap items-center justify-center gap-3">
 					{!hideFilters ? (
-						<button
-							onClick={() => setShowFilter((prev) => !prev)}
-							className={`flex items-center justify-center gap-4 rounded-2xl px-4 py-2 shadow transition ${
-								showFilter ? 'bg-sky-600 text-white' : 'bg-gray-200 text-slate-800'
-							}`}
-						>
-							<Image
-								src="/books-svgrepo-com.svg"
-								alt="Filter icon"
-								width={30}
-								height={30}
-							/>
-							{showFilter ? 'Hide Filters' : 'Show Filters'}
-						</button>
+						<ActivityFilterButton open={showFilter} controls={showFilter ? filterId : undefined}
+							onToggle={() => setShowFilter((prev) => !prev)} />
 					) : null}
 
 					<div className="flex items-center gap-2 rounded-2xl border bg-gray-50 px-3 py-2">
@@ -866,7 +856,7 @@ export default function WordMatchGame({
 			</div>
 
 			{showFilter && !hideFilters && (
-				<div className="mb-4 space-y-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+				<div id={filterId} className="mb-4 space-y-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
 					<div className="space-y-3">
 						<h2 className="text-center text-lg font-semibold text-slate-900">
 							Prompt
