@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TorahLev · Onboarding prototype</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f3ed; color: #192c26; font: 16px/1.55 system-ui, sans-serif; }
+  main { width: min(100%, 32rem); margin: auto; padding: 1.25rem; }
+  header { display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; margin-bottom: 2.5rem; }
+  header strong { font-size: 1.25rem; }
+  small, .muted { color: #496257; }
+  h1 { font-size: clamp(1.65rem, 7vw, 2.4rem); line-height: 1.15; margin: 0 0 .75rem; }
+  h2 { font-size: 1.18rem; }
+  .card { background: #fffdf7; border: 1px solid #cccfc5; border-radius: 1rem; padding: 1rem; }
+  .actions { display: grid; gap: .65rem; margin-top: 1.2rem; }
+  button { min-height: 44px; padding: .55rem .8rem; color: #192c26; background: white; border: 1px solid #6c8175; border-radius: .55rem; font: inherit; cursor: pointer; }
+  .primary { background: #24513d; color: white; border-color: #24513d; font-weight: 650; }
+  .quiet { background: transparent; border-color: transparent; text-decoration: underline; }
+  :focus-visible { outline: 3px solid #805000; outline-offset: 3px; }
+  #prompt { font-size: 2.4rem; }
+  #feedback { min-height: 1.55rem; }
+</style>
+<main>
+  <header><strong>TorahLev</strong><small>Review prototype</small></header>
+  <section id="welcome" aria-labelledby="welcome-title">
+    <h1 id="welcome-title" tabindex="-1">Start learning Biblical Hebrew</h1>
+    <p>You can try a short beginner lesson as a guest.</p>
+    <div class="actions">
+      <button class="primary" data-go="lesson">Start the first lesson</button>
+      <button data-go="placement">I already know some Hebrew</button>
+      <button class="quiet" data-go="catalog">Explore courses</button>
+    </div>
+  </section>
+  <section id="placement" hidden aria-labelledby="placement-title">
+    <h1 id="placement-title" tabindex="-1">Find your starting point</h1>
+    <p>Choose what feels closest to where you are now.</p>
+    <div class="actions">
+      <button class="primary" data-go="lesson">Start from the beginning</button>
+      <button data-go="catalog">Explore other starting levels</button>
+      <button data-go="welcome">Back</button>
+    </div>
+  </section>
+  <section id="catalog" hidden aria-labelledby="catalog-title">
+    <h1 id="catalog-title" tabindex="-1">Explore courses</h1>
+    <div class="card"><h2>Beginner Biblical Hebrew</h2><p>Start with familiar words and short examples.</p>
+      <button class="primary" data-go="lesson">Try the beginner lesson</button></div>
+    <p class="muted">Other course and level options would use the existing catalog.</p>
+    <button data-go="welcome">Back</button>
+  </section>
+  <section id="lesson" hidden aria-labelledby="lesson-title">
+    <h1 id="lesson-title" tabindex="-1">A first Hebrew word</h1>
+    <p>Sample screen for testing the journey. Lesson content is illustrative.</p>
+    <div class="card">
+      <bdi id="prompt" lang="he" dir="rtl">שָׁלוֹם</bdi>
+      <p>What does this word mean?</p>
+      <div class="actions">
+        <button data-answer="yes">Peace</button>
+        <button data-answer="no">Bread</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <button class="primary" id="finish" data-go="complete" hidden>Finish practice</button>
+    </div>
+    <p><button data-go="placement">Change starting point</button></p>
+  </section>
+  <section id="complete" hidden aria-labelledby="complete-title">
+    <h1 id="complete-title" tabindex="-1">Practice complete</h1>
+    <p>An account can save your progress across devices.</p>
+    <div class="actions">
+      <button class="primary" data-go="lesson">Keep practicing as a guest</button>
+      <button data-go="account">See the account option</button>
+    </div>
+  </section>
+  <section id="account" hidden aria-labelledby="account-title">
+    <h1 id="account-title" tabindex="-1">Save your progress</h1>
+    <p>This prototype leaves account creation to the live site.</p>
+    <button data-go="complete">Back</button>
+  </section>
+</main>
+<script>
+  const panels = document.querySelectorAll('main > section');
+  const feedback = document.getElementById('feedback');
+  const finish = document.getElementById('finish');
+  document.querySelectorAll('[data-go]').forEach(button => {
+    button.addEventListener('click', () => {
+      const target = button.dataset.go;
+      if (target === 'lesson') {
+        feedback.textContent = '';
+        finish.hidden = true;
+      }
+      panels.forEach(panel => { panel.hidden = panel.id !== target; });
+      document.getElementById(target + '-title').focus();
+    });
+  });
+  document.querySelectorAll('[data-answer]').forEach(button => {
+    button.addEventListener('click', () => {
+      const correct = button.dataset.answer === 'yes';
+      feedback.textContent = correct ? 'Correct. Shalom means peace.' : 'Try again.';
+      finish.hidden = !correct;
+    });
+  });
+</script>
+</html>
