@@ -1,6 +1,6 @@
 'use client'
 
-import { DndContext, PointerSensor, useDroppable, useSensor } from '@dnd-kit/core'
+import { DndContext, PointerSensor, pointerWithin, useDroppable, useSensor } from '@dnd-kit/core'
 import { Fragment, useEffect, useId, useMemo, useRef, useState } from 'react'
 
 import HebrewPracticeFilters, { useHebrewPracticeFilters } from '@/components/hebrew/hebrew-practice-filters'
@@ -197,6 +197,7 @@ export default function HebrewPossessiveSuffixes({ pool, initialRound }: {
 					<DndContext
 						id={dndId}
 						sensors={[pointer]}
+						collisionDetection={pointerWithin}
 						accessibility={{ screenReaderInstructions: {
 							draggable: 'Press Enter or Space to select this noun, then choose a cell in the chart.',
 						} }}
