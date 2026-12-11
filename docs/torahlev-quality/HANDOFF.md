@@ -25,3 +25,7 @@ Next executable milestone: run the same course flow in Chromium with a disposabl
 Use a read-only course export for production coverage. Join every enabled public course activity with its parent lesson, referenced video/music, and matching vocabulary set. Report missing rows, zero eligible items, duplicate or invalid order, disabled prerequisites, and counts by course and key. Export content IDs and aggregate counts only. The checked-out backup is empty.
 
 The build could not fetch Google Fonts. A repeatable browser run needs the font resources or an approved staging environment with them available. Cloud Chrome returned `ERR_TUNNEL_CONNECTION_FAILED` for production. The environment exposes no configured database or test-account secrets. Dependencies are available in the workspace. If pnpm tries to reinstall, run the script directly with `node --import tsx`. Do not use the repository reset or production scripts as staging setup.
+
+## Mobile learning project
+
+The mobile onboarding and low-bandwidth work has its own [project brief](../torahlev-mobile-ux/PROJECT.md) and [research findings](../torahlev-mobile-ux/RESEARCH.md). Its initial guest-first prototype is ready for review. The next milestone is the live baseline and approved first-lesson pilot. The course-access and persistence audit above remains open.

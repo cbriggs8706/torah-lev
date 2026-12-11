@@ -13,3 +13,9 @@
 - Read `docs/torahlev-quality/HANDOFF.md`, `BACKLOG.md`, and `QA-STANDARDS.md` before starting quality work. Update the durable records with evidence, open questions, and the next executable milestone.
 - Prioritize required activity access, progress integrity, and lesson progression. Preserve student data, legitimate access restrictions, and the Biblical Hebrew teaching methodology.
 - Use an isolated branch. Reproduce defects and run regression verification before closing them. Keep production deployment, merging, major redesigns, architectural changes, destructive migrations, and teaching-method changes subject to owner approval.
+
+## Mobile learning experience
+
+- Read `docs/torahlev-mobile-ux/PROJECT.md` before planning onboarding, learner navigation, or activity UX changes. Use its test matrix and keep evidence and the next executable milestone in the project records.
+- Preserve access rules, existing account and guest progress, and the approved Biblical Hebrew teaching sequence. Keep advanced activity controls discoverable. For changes to onboarding, catalog exposure, or guest persistence, follow the owner-approved decisions recorded in the project brief.
+- Verify learner-facing changes at narrow mobile widths and under slow or interrupted connectivity. Check keyboard and tap access, Hebrew direction and vowel marks, and whether feedback accurately reflects save state. Use section-level loading boundaries where they unblock useful content and record measured transfer sizes separately from source file sizes.
