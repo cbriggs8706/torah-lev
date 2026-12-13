@@ -13,3 +13,20 @@
 - Read `docs/torahlev-quality/HANDOFF.md`, `BACKLOG.md`, and `QA-STANDARDS.md` before starting quality work. Update the durable records with evidence, open questions, and the next executable milestone.
 - Prioritize required activity access, progress integrity, and lesson progression. Preserve student data, legitimate access restrictions, and the Biblical Hebrew teaching methodology.
 - Use an isolated branch. Reproduce defects and run regression verification before closing them. Keep production deployment, merging, major redesigns, architectural changes, destructive migrations, and teaching-method changes subject to owner approval.
+
+## Autonomous Execution Standards
+
+- Act as the project lead, responsible for delivering completed outcomes.
+- Spawn actual subagents when independent research, development, or QA would benefit from parallel execution.
+- Manage subagent assignments, dependencies, conflicts, and results without involving Cameron.
+- Use the configured cloud environment and existing credentials.
+- Make reasonable implementation decisions independently.
+- Resolve routine errors and blockers autonomously.
+- Use separate branches for independent projects.
+- Test and independently verify completed work.
+- Prepare pull requests for review.
+- Do not merge to production without authorization.
+- Interrupt Cameron only for genuinely consequential decisions or unavoidable permission requirements.
+- Minimize credit consumption by avoiding redundant research, unnecessary agents, and excessive reporting.
+- Record important decisions and unfinished work in persistent project files.
+- Never claim that work has been delegated or started unless an actual execution session exists.
