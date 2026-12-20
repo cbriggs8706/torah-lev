@@ -246,3 +246,10 @@ Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with loca
 ### Eretz match rotation · feat/eretz after 30feffb3
 
 Guest, /he/eretz, Chromium touch 390×844. Previously each village destination displayed a text question. Verified audio, illustrated and text matches on three successive visits to each of the six landmarks and Build. Verified seven playback events, Well rotation across reload and three water awards, muted picture/text rotation, and no bread for practice with insufficient ingredients. Reviewed all three Well layouts. Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with fallback fonts. Existing project type errors outside Eretz remain. Next check signed-in lesson recordings with staged course data.
+
+### Eretz village lessons 1–20
+
+- Next webpack build with local fallback fonts, scoped ESLint and scripts/test-eretz.ts passed. The repository type check still reports unrelated errors outside Eretz.
+- Chromium mobile 390×844 initially reproduced a missing task moving from Lesson 9 to the shorter Lesson 10. Closed the previous task before switching lessons. Replayed all 98 tasks successfully with no page errors, including Hebrew ordering, hints, retries, saved progress, reward protection and the 14 herd rounds. Inspected mobile and desktop (1240×810) layouts.
+- At 375×720 an older guest save retained wool and chores. Flock, Market, villager and Well links, Lesson 14 undo, water award and reload passed.
+- Next verify signed-in lesson selection using a local test account and check audio on a physical iPhone. Six herd size phrases remain reading practice pending recordings.

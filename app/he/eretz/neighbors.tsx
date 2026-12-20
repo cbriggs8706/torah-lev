@@ -176,6 +176,9 @@ function Walker({
 	)
 }
 export function Neighbors({
+	taskPlace,
+	taskNumber,
+	study,
 	lines,
 	play,
 	stop,
@@ -184,6 +187,9 @@ export function Neighbors({
 	open,
 	busy,
 }: {
+	taskPlace?: Place
+	taskNumber: number
+	study: () => void
 	lines: Record<number, Word>
 	play: (w: Word) => void
 	stop: () => void
@@ -267,6 +273,19 @@ export function Neighbors({
 							{person.name} · {person.role}
 						</h2>
 						<p>{person.context}</p>
+						{(taskPlace === person.work ||
+							(taskPlace === 'Market' && person.role === 'farmer') ||
+							(taskPlace === 'Home' && person.role === 'baker')) && (
+							<button
+								className="build"
+								onClick={() => {
+									modal.current?.close()
+									study()
+								}}
+							>
+								Lesson {taskNumber} · Help at {taskPlace} →
+							</button>
+						)}
 						{stage === 2 && (
 							<button
 								className="said"

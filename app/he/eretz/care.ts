@@ -33,6 +33,6 @@ export function tend(stock: Stock, index: number, kind: string, task: Task) {
 		...stock,
 		chores,
 		milk: stock.milk + Number(task === 'milk'),
-		wool: stock.wool + Number(task === 'shear'),
+		wool: stock.wool + Number(task === 'shear') * (stock.level >= 2 ? 2 : 1),
 	}
 }

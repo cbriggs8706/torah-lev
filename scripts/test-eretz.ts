@@ -1,3 +1,4 @@
+import { finished, tend, tasks } from '../app/he/eretz/care'
 import assert from 'node:assert/strict'
 import {
 	initial,
@@ -22,7 +23,10 @@ for (let i = 0; i < 80; i++) {
 		assert.equal(new Set(choices.map((w) => w.he)).size, 3)
 		assert(choices.includes(target))
 	}
-	const next = work(village, goal(village))
+	const next =
+		goal(village) === 'Flock'
+			? tasks('sheep').reduce((s, t) => tend(s, 1, 'sheep', t), village)
+			: work(village, goal(village))
 	assert.notEqual(next, village)
 	assert(Object.values(next).every((n) => n >= 0))
 	village = next
@@ -31,7 +35,14 @@ assert.equal(village.level, upgrades.length)
 assert.equal(work(village, 'Build'), village)
 assert.equal(work(village, 'Well').water, village.water + 2)
 assert.equal(work(village, 'Field').wheat, village.wheat + 2)
-assert.equal(work(village, 'Flock').wool, village.wool + 2)
+assert.equal(work(village, 'Flock'), village)
+assert.equal(
+	tasks('sheep').reduce((s, t) => tend(s, 1, 'sheep', t), {
+		...village,
+		chores: 0,
+	}).wool,
+	village.wool + 2,
+)
 console.log('Eretz progression passed')
 
 import { statSync } from 'node:fs'
@@ -48,7 +59,6 @@ for (const word of basics) {
 }
 console.log('Farm animals and recorded vocabulary passed')
 
-import { finished, tend, tasks } from '../app/he/eretz/care'
 let herd = initial
 for (const [i, a] of animals.entries()) {
 	assert.equal(tend(herd, i, a.kind, 'milk'), herd)
@@ -95,3 +105,48 @@ for (const place of places) {
 	}
 }
 console.log('Match rotation passed for all locations')
+
+import { lessons } from '../app/he/eretz/lessons'
+import { early } from '../app/he/eretz/early'
+import { later } from '../app/he/eretz/later'
+import { readJournal } from '../app/he/eretz/curriculum'
+import awb from '../lib/data/vocab/awbVocab.json'
+assert.equal(lessons.length, 20)
+const sources = [...early, ...later]
+let total = 0
+for (const [n, l] of lessons.entries()) {
+	assert.equal(l.number, n + 1)
+	assert(l.steps.length >= 3)
+	assert(new Set(l.steps.map((s) => s.place)).size >= 2)
+	for (const [i, step] of l.steps.entries()) {
+		total++
+		assert.equal(new Set(step.options.map((w) => w.he)).size, 3, step.scene)
+		for (const [j, word] of step.options.entries()) {
+			const entry = awb.find((v) => v.id === sources[n].steps[i].choices[j])
+			assert(
+				entry?.lessons.some((num) =>
+					j ? Number(num) <= l.number : num === String(l.number),
+				),
+				step.scene,
+			)
+			assert(
+				word.he &&
+					word.en &&
+					word.audio &&
+					statSync('public' + word.audio).size > 0,
+				step.scene,
+			)
+		}
+	}
+}
+assert.equal(readJournal(null, lessons, 12).lesson, 12)
+assert.equal(
+	readJournal({ lesson: 99, progress: { 1: 200, 2: 2 } }, lessons, 3)
+		.progress[1],
+	0,
+)
+assert.equal(
+	readJournal({ lesson: 1, progress: { 2: 2 } }, lessons, 1).progress[2],
+	2,
+)
+console.log('Verified ' + total + ' village tasks and lesson recordings')

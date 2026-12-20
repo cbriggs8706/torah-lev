@@ -36,7 +36,7 @@ export function goal(s: Stock): Place {
 	if (s.wood >= 2 && s.level < upgrades.length) return 'Build'
 	if (s.bread) return 'Home'
 	if (s.wheat) return s.water ? 'Oven' : 'Well'
-	if (s.meals % 2) return 'Field'
+	if (s.meals % 2 || s.chores & 32) return 'Field'
 	return s.wool ? 'Market' : 'Flock'
 }
 export function work(s: Stock, p: Place): Stock {
@@ -66,8 +66,7 @@ export function work(s: Stock, p: Place): Stock {
 			next.wheat += s.level >= 1 ? 2 : 1
 			break
 		case 'Flock':
-			next.wool += s.level >= 2 ? 2 : 1
-			break
+			return s // Pasture care is the sole shearing action.
 		case 'Build':
 			if (s.wood < 2 || s.level >= upgrades.length) return s
 			next.wood -= 2

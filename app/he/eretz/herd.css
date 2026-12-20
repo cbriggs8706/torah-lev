@@ -1,0 +1,93 @@
+.eretz .herd {
+	width: min(100%, 540px);
+	margin: auto;
+}
+.eretz .herd nav {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: 14px;
+}
+.eretz .herd article {
+	gap: 6px;
+	padding: 14px;
+}
+.eretz .herd article > b {
+	font:
+		bold 34px var(--font-cardo, serif),
+		serif;
+	line-height: 1.32;
+}
+.eretz .herd [role='status'] b {
+	font:
+		bold 24px var(--font-cardo, serif),
+		serif;
+}
+.eretz .herd .tools {
+	gap: 24px;
+}
+.eretz .herd-options {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+}
+.eretz .herd-options button {
+	aspect-ratio: 1.35;
+	position: relative;
+	background:
+		linear-gradient(#fff6cf15, #fed67b2e),
+		url(/eretz/pasture.webp) center 65%/180%;
+	border: 2px solid #956932;
+	border-radius: 14px;
+}
+.eretz .herd-options button[data-result='right'] {
+	border-color: #0c6448;
+	box-shadow: 0 0 0 2px #0c6448;
+}
+.eretz .herd-options button[data-result='retry'] {
+	border-color: #9f3c23;
+	box-shadow: 0 0 0 2px #9f3c23;
+}
+.eretz .herd-options span {
+	position: absolute;
+	width: 56%;
+	left: 2%;
+	top: 1%;
+	aspect-ratio: 160/122;
+}
+.eretz .herd-options span + span {
+	top: auto;
+	bottom: 1%;
+	left: auto;
+	right: 2%;
+	transform: scaleX(-1);
+}
+.eretz .herd-options button[data-form='one'] span {
+	width: 74%;
+	left: 13%;
+	top: 12%;
+}
+.eretz .herd-options button[data-form='small'] span {
+	width: 32%;
+	margin: 9%;
+}
+.eretz .herd-options button:disabled svg * {
+	animation-play-state: paused;
+}
+.eretz .herd-options .graze {
+	--lower: 49deg;
+}
+.eretz .herd .primary {
+	position: sticky;
+	bottom: 8px;
+}
+@media (max-height: 700px) {
+	.eretz .herd {
+		max-width: 390px;
+	}
+	.eretz .herd article {
+		padding: 8px;
+		gap: 3px;
+	}
+}

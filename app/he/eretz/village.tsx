@@ -33,6 +33,8 @@ import { tend, finished } from './care'
 import { Farm, type Animal } from './farm'
 import { Neighbors } from './neighbors'
 import { MatchArt } from './match-art'
+import { JourneyTask, JourneyCard } from './journey'
+import { gifts, readJournal, type Lesson } from './curriculum'
 import Loading from './loading'
 import './village.css'
 
@@ -46,7 +48,7 @@ const tasks: Record<Place, string> = {
 	Well: 'Draw a jar of water',
 	Oven: 'Bake with 1 wheat and 1 water',
 	Home: 'Bring 1 loaf home for 1 timber',
-	Flock: 'Shear the sheep for 1 wool',
+	Flock: 'Feed, water and shear the sheep for wool',
 	Field: 'Harvest 1 wheat and leave the edges',
 	Build: 'Build with 2 timber',
 }
@@ -79,18 +81,31 @@ const goods = [
 
 export default function Village({
 	storageKey,
+	lessons,
+	startingLesson,
 	lines,
 	words,
 	animals,
 	recordings,
 }: {
 	storageKey: string
+	lessons: Lesson[]
+	startingLesson: number
 	lines: Record<number, Word>
 	words: Word[]
 	animals: Animal[]
 	recordings: Record<string, string>
 }) {
 	const [s, set] = useState(initial)
+	const [book, write] = useState(() =>
+		readJournal(null, lessons, startingLesson),
+	)
+	const [review, revisiting] = useState(false)
+	const [index, study] = useState<number | null>(null)
+	const studyDialog = useRef<HTMLDialogElement>(null)
+	const lesson = lessons[book.lesson - 1]
+	const completed = book.progress[book.lesson]
+	const current = lesson.steps[completed]
 	const [ready, load] = useState(false)
 	const [saved, save] = useState(true)
 	const [sound, mute] = useState(true)
@@ -101,6 +116,7 @@ export default function Village({
 	const [hint, help] = useState(false)
 	const [confirmed, confirm] = useState(false)
 	const [summary, finish] = useState('')
+	const [farmMode, setFarmMode] = useState<Mode>('audio')
 	const [order, enter] = useState<number[]>([])
 	const [issue, report] = useState('')
 	const audio = useRef<HTMLAudioElement | null>(null)
@@ -114,7 +130,9 @@ export default function Village({
 	useEffect(() => {
 		try {
 			const data = JSON.parse(localStorage.getItem(storageKey) || 'null')
+			write(readJournal(data?.book, lessons, startingLesson))
 			if (data) {
+				delete data.book
 				data.milk ??= 0
 				data.chores ??= 0
 			}
@@ -137,16 +155,16 @@ export default function Village({
 				set((old) => ({ ...old, seconds: old.seconds + 1 }))
 		}, 1000)
 		return () => clearInterval(timer)
-	}, [storageKey])
+	}, [storageKey, lessons, startingLesson])
 	useEffect(() => {
 		if (!ready) return
 		try {
-			localStorage.setItem(storageKey, JSON.stringify(s))
+			localStorage.setItem(storageKey, JSON.stringify({ ...s, book }))
 			localStorage.setItem(storageKey + ':audio', sound ? 'on' : 'off')
 		} catch {
 			save(false)
 		}
-	}, [storageKey, s, ready, sound])
+	}, [storageKey, s, ready, sound, book])
 	if (!ready) return <Loading />
 	const day = 1 + Math.floor(s.seconds / 300)
 	const night = s.seconds % 300 >= 220
@@ -181,7 +199,28 @@ export default function Village({
 				report('Recording unavailable. Use the Hebrew text.')
 		})
 	}
+	function begin(i: number) {
+		stop()
+		revisiting(i < completed)
+		study(i)
+		studyDialog.current?.showModal()
+	}
+	function pick(n: number) {
+		// A shorter next lesson may not have the outgoing step. Clear it before rendering.
+		study(null)
+		stop()
+		write({ ...book, lesson: n })
+	}
+	function win() {
+		if (index === null || index !== completed) return
+		const key = gifts[lesson.steps[index].place]
+		set((old) => ({ ...old, [key]: old[key] + 1 }))
+		write({ ...book, progress: { ...book.progress, [book.lesson]: index + 1 } })
+	}
 	function startFarm() {
+		stop()
+		const mode = rotate('Flock')
+		setFarmMode(mode)
 		const ids = animals.map((_, i) => i)
 		for (let i = ids.length - 1; i > 0; i--) {
 			const j = Math.floor(Math.random() * (i + 1))
@@ -189,9 +228,9 @@ export default function Village({
 		}
 		enter(ids)
 		const next = ids.find((i) => !finished(s.chores, i, animals[i].kind))
-		if (next !== undefined) speak(animals[next])
+		if (next !== undefined && mode === 'audio') speak(animals[next])
 	}
-	function open(p: Place) {
+	function rotate(p: Place) {
 		const key = storageKey + ':match:' + p
 		let previous = history.current[p]
 		try {
@@ -207,6 +246,14 @@ export default function Village({
 		} catch {
 			/* Keep this visit in memory. */
 		}
+		return mode
+	}
+	function open(p: Place) {
+		if (p === 'Flock') {
+			startFarm()
+			return
+		}
+		const mode = rotate(p)
 		const round = match(p, s, words, mode)
 		change(round)
 		stop()
@@ -265,6 +312,13 @@ export default function Village({
 			</header>
 			{order.length > 0 ? (
 				<Farm
+					mode={farmMode}
+					lessonTask={
+						current?.place === 'Flock' ? () => begin(completed) : undefined
+					}
+					lessonNumber={book.lesson}
+					stop={stop}
+					doubleWool={s.level >= 2}
 					animals={animals}
 					order={order}
 					play={speak}
@@ -280,14 +334,17 @@ export default function Village({
 					}
 					reset={() => {
 						set((old) => ({ ...old, chores: 0 }))
-						speak(animals[order[0]])
+						if (farmMode === 'audio') speak(animals[order[0]])
 					}}
 				/>
 			) : (
 				<section className="valley">
 					<div className={'terrain' + (night ? ' night' : '')}>
 						<Neighbors
-							busy={!!place}
+							taskPlace={current?.place}
+							taskNumber={book.lesson}
+							study={() => begin(completed)}
+							busy={!!place || index !== null}
 							lines={lines}
 							play={speak}
 							stop={stop}
@@ -298,8 +355,11 @@ export default function Village({
 						{coords.map(([left, top], i) => (
 							<button
 								key={i}
+								aria-label={places[i]}
 								className={
-									next === places[i] ? 'landmark suggested' : 'landmark'
+									'landmark' +
+									(next === places[i] ? ' suggested' : '') +
+									(current?.place === places[i] ? ' studyMark' : '')
 								}
 								style={{ left: left + '%', top: top + '%' }}
 								onClick={() => open(places[i])}
@@ -320,10 +380,14 @@ export default function Village({
 						))}
 					</div>
 					<aside>
-						<small>Tap a villager to speak Hebrew</small>
-						<button className="farmLink" onClick={startFarm}>
-							Visit the farm · Lesson 1 →
-						</button>
+						<small>Talk to villagers or follow the gold star ✦</small>
+						<JourneyCard
+							lessons={lessons}
+							lesson={lesson}
+							progress={book.progress}
+							pick={pick}
+							visit={() => begin(current ? completed : 0)}
+						/>
 						<div className="stores">
 							{goods.map(([key, Icon]) => (
 								<div key={key}>
@@ -382,6 +446,17 @@ export default function Village({
 					<X />
 				</button>
 				<article key={action}>
+					{current?.place === action && !summary && !confirmed && (
+						<button
+							className="primary"
+							onClick={() => {
+								dialog.current?.close()
+								begin(completed)
+							}}
+						>
+							Lesson {book.lesson} · {lesson.title} →
+						</button>
+					)}
 					<small>
 						{place === 'Market' ? 'Grain merchant' : place} ·{' '}
 						{descriptions[action]}
@@ -501,6 +576,42 @@ export default function Village({
 						</>
 					)}
 				</article>
+			</dialog>
+			<dialog
+				ref={studyDialog}
+				aria-label="Village lesson activity"
+				onClose={() => {
+					stop()
+					study(null)
+				}}
+			>
+				{index !== null && (
+					<JourneyTask
+						key={book.lesson + '-' + index}
+						lesson={lesson}
+						index={index}
+						play={speak}
+						sound={sound}
+						issue={issue}
+						close={() => {
+							studyDialog.current?.close()
+							enter([])
+						}}
+						review={review}
+						win={win}
+						move={() => {
+							stop()
+							enter([])
+							if (index + 1 < lesson.steps.length) {
+								study(index + 1)
+								studyDialog.current?.scrollTo(0, 0)
+							} else {
+								studyDialog.current?.close()
+								pick(book.lesson + 1)
+							}
+						}}
+					/>
+				)}
 			</dialog>
 		</main>
 	)

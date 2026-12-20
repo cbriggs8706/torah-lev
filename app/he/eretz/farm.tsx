@@ -11,8 +11,9 @@ import {
 	Pause,
 	Play,
 } from 'lucide-react'
-import type { Word } from './game'
+import type { Mode, Word } from './game'
 import { care, finished, has, tasks, type Task } from './care'
+import { Herd } from './herd'
 import { Livestock } from './livestock'
 
 export type Animal = Word & { kind: string; audio: string }
@@ -27,6 +28,11 @@ const paths = [
 	[60, 78, 16, -5, 14],
 ]
 export function Farm({
+	mode,
+	lessonTask,
+	lessonNumber,
+	stop,
+	doubleWool,
 	animals,
 	order,
 	play,
@@ -37,6 +43,11 @@ export function Farm({
 	tend,
 	reset,
 }: {
+	mode: Mode
+	lessonTask?: () => void
+	lessonNumber: number
+	stop: () => void
+	doubleWool: boolean
 	animals: Animal[]
 	order: number[]
 	play: (word: Word) => void
@@ -47,6 +58,7 @@ export function Farm({
 	tend: (i: number, t: Task) => void
 	reset: () => void
 }) {
+	const [plural, practice] = useState(false)
 	const [selected, select] = useState<number>()
 	const [paused, pause] = useState(false)
 	const [hint, help] = useState(false)
@@ -55,6 +67,18 @@ export function Farm({
 	const next = animals[pending[0]]
 	const animal = selected === undefined ? undefined : animals[selected]
 	const done = !pending.length
+	if (plural)
+		return (
+			<Herd
+				play={play}
+				sound={sound}
+				issue={issue}
+				close={() => {
+					stop()
+					practice(false)
+				}}
+			/>
+		)
 	return (
 		<section className="farm">
 			<nav>
@@ -71,6 +95,22 @@ export function Farm({
 					{paused ? <Play /> : <Pause />}
 				</button>
 			</nav>
+			<div className="pastureActions">
+				{lessonTask && (
+					<button className="primary" onClick={lessonTask}>
+						Lesson {lessonNumber} task
+					</button>
+				)}
+				<button
+					className="build"
+					onClick={() => {
+						stop()
+						practice(true)
+					}}
+				>
+					Lesson 2 · One or many?
+				</button>
+			</div>
 			<div className={'meadow' + (paused || done ? ' still' : '')}>
 				{animals.map((a, i) => {
 					const [x, y, dx, dy, time] = paths[i]
@@ -117,7 +157,9 @@ export function Farm({
 				{done ? (
 					<>
 						<h2>The herd is settled</h2>
-						<p>Collected 2 milk and 1 wool for your village.</p>
+						<p>
+							Collected 2 milk and {doubleWool ? 2 : 1} wool for your village.
+						</p>
 						<button className="primary" onClick={leave}>
 							Return to village
 						</button>
@@ -143,7 +185,8 @@ export function Farm({
 								onClick={() => {
 									select(undefined)
 									help(false)
-									play(next)
+									if (mode === 'audio') play(next)
+									else stop()
 								}}
 							>
 								Find next →
@@ -168,7 +211,7 @@ export function Farm({
 												{
 													feed: 'Fed',
 													water: 'Watered',
-													shear: '+1 wool',
+													shear: doubleWool ? '+2 wool' : '+1 wool',
 													milk: '+1 milk',
 												}[t],
 											)
@@ -191,7 +234,14 @@ export function Farm({
 					<>
 						<h2>Morning at the farm</h2>
 						<p>
-							{sound && !issue ? (
+							{mode === 'picture' ? (
+								<>
+									Which animal is this?{' '}
+									<span className="clueArt">
+										<Livestock kind={next.kind} shorn={false} />
+									</span>
+								</>
+							) : mode === 'audio' && sound && !issue ? (
 								'Find the animal you hear, or tap any animal.'
 							) : (
 								<>
@@ -203,7 +253,7 @@ export function Farm({
 						<div className="tools">
 							{sound && (
 								<button onClick={() => play(next)}>
-									<Volume2 /> Listen again
+									<Volume2 /> Listen
 								</button>
 							)}
 							<button onClick={() => help(true)}>Show hint</button>

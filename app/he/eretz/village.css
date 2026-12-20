@@ -232,16 +232,6 @@
 		gap: 6px;
 	}
 }
-.eretz .farmLink {
-	border-radius: 14px;
-	background:
-		linear-gradient(100deg, #492909fa, #49290990),
-		url(/eretz/village.webp) center 90% / cover;
-	color: #fff4cd;
-	border: 1px solid var(--gold);
-	font: bold 19px Georgia;
-	min-height: 50px;
-}
 .eretz .farm {
 	width: min(100%, 570px, 64dvh);
 	margin: auto;
