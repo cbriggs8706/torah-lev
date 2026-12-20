@@ -88,11 +88,6 @@
 	border-radius: 12px;
 	padding: 8px;
 }
-.eretz .talk b {
-	font:
-		700 clamp(21px, 5.5vw, 27px)/1.48 var(--font-cardo),
-		serif;
-}
 .eretz .talk .tools {
 	flex-wrap: wrap;
 }

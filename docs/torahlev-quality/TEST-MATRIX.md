@@ -253,3 +253,7 @@ Guest, /he/eretz, Chromium touch 390×844. Previously each village destination d
 - Chromium mobile 390×844 initially reproduced a missing task moving from Lesson 9 to the shorter Lesson 10. Closed the previous task before switching lessons. Replayed all 98 tasks successfully with no page errors, including Hebrew ordering, hints, retries, saved progress, reward protection and the 14 herd rounds. Inspected mobile and desktop (1240×810) layouts.
 - At 375×720 an older guest save retained wool and chores. Flock, Market, villager and Well links, Lesson 14 undo, water award and reload passed.
 - Next verify signed-in lesson selection using a local test account and check audio on a physical iPhone. Six herd size phrases remain reading practice pending recordings.
+
+### Eretz Hebrew print
+
+Replaced inconsistent system fallbacks with locally served Tinos Hebrew including vowel marks. Webpack build, Eretz lint and 98-task data checks passed. Chromium verified font loading and no horizontal overflow in sampled Lessons 7, 14 and 20 at widths 320, 390 and 1200. Visually inspected Lesson 20 at 320. Next check vowel readability with beginning students on iPhone.

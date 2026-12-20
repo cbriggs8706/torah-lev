@@ -39,7 +39,7 @@
 	color: #ffdc92;
 }
 .eretz h1 span {
-	font: 24px var(--font-cardo);
+	--he-size: 28px;
 	color: var(--paper);
 }
 .eretz svg {
@@ -176,9 +176,7 @@
 	flex-wrap: wrap;
 }
 .eretz .answers button {
-	font:
-		bold 26px var(--font-cardo),
-		serif;
+	--he-size: 30px;
 	flex: 1;
 	overflow-wrap: anywhere;
 }
@@ -247,9 +245,6 @@
 .eretz .farm article {
 	padding: 8px 12px;
 	gap: 6px;
-}
-.eretz .farm b[lang='he'] {
-	font: bold 24px serif;
 }
 .eretz .farm .chores button {
 	background: var(--ink);
@@ -367,11 +362,6 @@
 	gap: 12px;
 	justify-items: center;
 }
-.eretz .matchPrompt b[lang='he'] {
-	font:
-		bold 38px/1.4 var(--font-cardo),
-		serif;
-}
 .eretz .matchPrompt button {
 	padding-inline: 22px;
 }
@@ -388,4 +378,27 @@
 }
 .eretz .pictures button:focus-visible {
 	outline: 3px solid var(--ink);
+}
+
+@font-face {
+	font-family: 'Eretz Tinos';
+	src: url('/eretz/tinos-hebrew.woff2') format('woff2');
+	font-weight: 700;
+	font-display: swap;
+}
+.eretz [lang='he'] {
+	font: 700 var(--he-size, 28px)/1.45 'Eretz Tinos', 'Times New Roman', serif;
+	letter-spacing: normal;
+}
+.eretz bdi[lang='he'] {
+	--he-size: max(24px, 1.15em);
+}
+.eretz h2[lang='he'] {
+	--he-size: 34px;
+}
+.eretz .matchPrompt b[lang='he'] {
+	--he-size: 42px;
+}
+.eretz .herd article > b[lang='he'] {
+	--he-size: 38px;
 }

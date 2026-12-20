@@ -73,13 +73,8 @@
 .eretz .mission h2 {
 	font-size: 22px;
 }
-.eretz .mission [lang='he'] {
-	font:
-		700 24px/1.45 var(--font-cardo),
-		serif;
-}
 .eretz .mission .letterSet button {
-	font-size: 36px;
+	--he-size: 40px;
 	flex: 1;
 }
 .eretz .mission .phraseSet {

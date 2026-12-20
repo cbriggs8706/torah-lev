@@ -1,4 +1,5 @@
 'use client'
+import { inlineHebrew } from './inline-hebrew'
 import { useEffect, useState, useRef } from 'react'
 import Link from 'next/link'
 import {
@@ -295,7 +296,7 @@ export default function Village({
 					<ArrowLeft />
 				</Link>
 				<h1>
-					Eretz <span>ארץ</span>
+					Eretz <span lang="he">ארץ</span>
 				</h1>
 				<small>
 					{night ? <Moon /> : <Sun />} Day {day}
@@ -463,7 +464,7 @@ export default function Village({
 					</small>
 					{summary ? (
 						<>
-							<h2>{summary}</h2>
+							<h2>{inlineHebrew(summary)}</h2>
 							<button
 								className="primary"
 								onClick={() => dialog.current?.close()}
@@ -511,9 +512,9 @@ export default function Village({
 								) : (
 									<>
 										<h2>
-											{action === 'Market' && words.length
+											{inlineHebrew(action === 'Market' && words.length
 												? 'שָׁלוֹם! Let’s practice before we trade.'
-												: prompts[action]}
+												: prompts[action])}
 										</h2>
 										<p>
 											Choose the Hebrew for <strong>{target.en}</strong>.
@@ -558,10 +559,10 @@ export default function Village({
 								))}
 							</div>
 							<p role="status">
-								{issue} {note}{' '}
+								{issue} {inlineHebrew(note)}{' '}
 								{hint && (
 									<b>
-										{target.he} · {target.en}
+										<bdi lang="he">{target.he}</bdi> · {target.en}
 									</b>
 								)}
 							</p>

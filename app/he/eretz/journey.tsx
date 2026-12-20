@@ -1,4 +1,5 @@
 'use client'
+import { inlineHebrew } from './inline-hebrew'
 import { useState } from 'react'
 import { Volume2, Check, X, Undo2 } from 'lucide-react'
 import {
@@ -112,7 +113,7 @@ export function JourneyTask({
 							for your household
 						</p>
 					)}
-					{end && <p>{lesson.focus}</p>}
+					{end && <p>{inlineHebrew(lesson.focus)}</p>}
 					{sound && target.audio && (
 						<button onClick={() => play(target)}>
 							<Volume2 /> Listen again
@@ -146,7 +147,7 @@ export function JourneyTask({
 					</div>
 					{hint && (
 						<p>
-							{lesson.focus}{' '}
+							{inlineHebrew(lesson.focus)}{' '}
 							<b lang="he" dir="rtl">
 								{target.he}
 							</b>
@@ -233,7 +234,7 @@ export function JourneyCard({
 					</option>
 				))}
 			</select>
-			<p>{lesson.focus}</p>
+			<p>{inlineHebrew(lesson.focus)}</p>
 			<div className="journeyActions">
 				<small>
 					{done && <Check />}
