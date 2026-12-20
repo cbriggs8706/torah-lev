@@ -40,3 +40,5 @@ The 98 errands use 204 distinct local recordings across the choices. The separat
 ## Maintenance
 
 The lesson specifications in early.ts and later.ts reference IDs in lib/data/vocab/awbVocab.json. The server resolves words and audio in lessons.ts. For alphabet lessons the glyph is in eng and the letter name is in hebNiqqud. Preserve step order when editing existing lessons because local progress stores completed counts. Run node_modules/.bin/tsx scripts/test-eretz.ts after editing. Verify that a new target belongs to the indicated lesson and that distractors were introduced by that lesson.
+
+See [Roads of Israel](ERETZ-TRAVEL.md) for proposed travel and [the itinerary](ERETZ-ITINERARY.md) for lesson coverage.
