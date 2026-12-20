@@ -98,3 +98,32 @@ export function question(p: Place, s: Stock, words: Word[]) {
 		choices: options.slice(offset).concat(options.slice(0, offset)),
 	}
 }
+
+export const modes = ['audio', 'picture', 'text'] as const
+export type Mode = (typeof modes)[number]
+export function nextMode(
+	place: Place,
+	previous: Mode | undefined,
+	sound: boolean,
+): Mode {
+	const start = previous
+		? modes.indexOf(previous) + 1
+		: places.indexOf(place) + 2
+	const mode = modes[start % modes.length]
+	return mode === 'audio' && !sound ? 'picture' : mode
+}
+export function match(place: Place, stock: Stock, words: Word[], mode: Mode) {
+	// Only the illustrated village nouns can be picture choices.
+	const pool =
+		mode === 'picture'
+			? []
+			: mode === 'audio'
+				? words.filter((w) => w.audio)
+				: words
+	const { target, choices } = question(place, stock, pool)
+	for (let i = choices.length - 1; i > 0; i--) {
+		const j = Math.floor(Math.random() * (i + 1))
+		;[choices[i], choices[j]] = [choices[j], choices[i]]
+	}
+	return { mode, target, choices }
+}

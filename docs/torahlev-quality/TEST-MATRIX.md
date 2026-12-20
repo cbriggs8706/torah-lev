@@ -242,3 +242,7 @@ Passed scripts/test-eretz.ts via tsx, scoped ESLint, and Next webpack build with
 Guest /he/eretz, compiled private preview. Replaced static inhabitants with four interactive workers. Chromium touch at 390×844 verified moving baker selection, pausing, all four Hebrew conversations, English toggle, incorrect and correct replies, follow-ups and linked activities. Nine distinct recording paths played. Walking resumed after opening all six landmarks. Reduced motion held positions fixed. Reviewed the 1200×800 village and repeated farm care through save and restore. Physical iPhone tap comfort and volume remain for owner feedback.
 
 Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with local font substitutes. Project type checks still report unrelated errors. No production changes.
+
+### Eretz match rotation · feat/eretz after 30feffb3
+
+Guest, /he/eretz, Chromium touch 390×844. Previously each village destination displayed a text question. Verified audio, illustrated and text matches on three successive visits to each of the six landmarks and Build. Verified seven playback events, Well rotation across reload and three water awards, muted picture/text rotation, and no bread for practice with insufficient ingredients. Reviewed all three Well layouts. Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with fallback fonts. Existing project type errors outside Eretz remain. Next check signed-in lesson recordings with staged course data.

@@ -21,7 +21,10 @@ import {
 	goal,
 	places,
 	work,
-	question,
+	match,
+	nextMode,
+	modes,
+	type Mode,
 	upgrades,
 	type Place,
 	type Word,
@@ -29,6 +32,7 @@ import {
 import { tend, finished } from './care'
 import { Farm, type Animal } from './farm'
 import { Neighbors } from './neighbors'
+import { MatchArt } from './match-art'
 import Loading from './loading'
 import './village.css'
 
@@ -90,6 +94,8 @@ export default function Village({
 	const [ready, load] = useState(false)
 	const [saved, save] = useState(true)
 	const [sound, mute] = useState(true)
+	const history = useRef<Partial<Record<Place, Mode>>>({})
+	const [challenge, change] = useState(() => match('Well', initial, [], 'text'))
 	const [place, visit] = useState<Place | null>(null)
 	const [note, say] = useState('')
 	const [hint, help] = useState(false)
@@ -152,7 +158,8 @@ export default function Village({
 		Field: s.level ? 'Harvest 2 wheat and leave the edges' : tasks.Field,
 	}
 	const action = place || next
-	const { target, choices } = question(action, s, words)
+	const { target, choices, mode } = challenge
+	const practice = work(s, action) === s
 	function stop() {
 		audio.current?.pause()
 		audio.current = null
@@ -185,6 +192,25 @@ export default function Village({
 		if (next !== undefined) speak(animals[next])
 	}
 	function open(p: Place) {
+		const key = storageKey + ':match:' + p
+		let previous = history.current[p]
+		try {
+			const stored = localStorage.getItem(key) as Mode
+			if (modes.includes(stored)) previous = stored
+		} catch {
+			/* In-memory history still works without device storage. */
+		}
+		const mode = nextMode(p, previous, sound)
+		history.current[p] = mode
+		try {
+			localStorage.setItem(key, mode)
+		} catch {
+			/* Keep this visit in memory. */
+		}
+		const round = match(p, s, words, mode)
+		change(round)
+		stop()
+		if (mode === 'audio') speak(round.target)
 		visit(p)
 		help(false)
 		confirm(false)
@@ -370,17 +396,6 @@ export default function Village({
 								Return to village
 							</button>
 						</>
-					) : work(s, action) === s ? (
-						<>
-							<h2>Gather supplies first</h2>
-							<p>{descriptions[next]}.</p>
-							<button
-								className="primary"
-								onClick={() => dialog.current?.close()}
-							>
-								Back to village
-							</button>
-						</>
 					) : confirmed ? (
 						<>
 							<h2 lang="he" dir="rtl">
@@ -397,31 +412,73 @@ export default function Village({
 						</>
 					) : (
 						<>
-							<h2>
-								{action === 'Market' && words.length
-									? 'שָׁלוֹם! Let’s practice a word from your lesson before we trade.'
-									: prompts[action]}
-							</h2>
-							<p>
-								Choose the Hebrew for <strong>{target.en}</strong>.
-							</p>
-							<div className="answers">
+							{practice && <small>Practice only · Gather supplies first</small>}
+							<div className="matchPrompt" data-mode={mode}>
+								{mode === 'picture' ? (
+									<>
+										<h2>Which picture matches?</h2>
+										<b lang="he" dir="rtl">
+											{target.he}
+										</b>
+									</>
+								) : mode === 'audio' ? (
+									<>
+										<h2>Which word did you hear?</h2>
+										<button className="primary" onClick={() => speak(target)}>
+											<Volume2 /> Listen again
+										</button>
+										{issue && (
+											<p>
+												Choose the Hebrew for <strong>{target.en}</strong>.
+											</p>
+										)}
+									</>
+								) : (
+									<>
+										<h2>
+											{action === 'Market' && words.length
+												? 'שָׁלוֹם! Let’s practice before we trade.'
+												: prompts[action]}
+										</h2>
+										<p>
+											Choose the Hebrew for <strong>{target.en}</strong>.
+										</p>
+									</>
+								)}
+							</div>
+							<div
+								className={mode === 'picture' ? 'answers pictures' : 'answers'}
+							>
 								{choices.map((w, i) => (
 									<button
 										key={i}
-										lang="he"
-										dir="rtl"
+										aria-label={mode === 'picture' ? w.en : undefined}
+										lang={mode === 'picture' ? 'en' : 'he'}
+										dir={mode === 'picture' ? 'ltr' : 'rtl'}
 										onClick={() => {
 											if (w !== target) {
 												say(w.he + ' means ' + w.en + '. Try again.')
 												help(true)
 												return
 											}
+											stop()
+											if (practice) {
+												finish(
+													'Correct! ' +
+														target.he +
+														' · ' +
+														target.en +
+														'. ' +
+														descriptions[next] +
+														'.',
+												)
+												return
+											}
 											if (action === 'Market') confirm(true)
 											else complete(action)
 										}}
 									>
-										{w.he}
+										{mode === 'picture' ? <MatchArt word={w.en} /> : w.he}
 									</button>
 								))}
 							</div>
@@ -435,7 +492,7 @@ export default function Village({
 							</p>
 							<div className="tools">
 								<button onClick={() => help(true)}>Show hint</button>
-								{sound && (
+								{sound && mode !== 'audio' && (
 									<button onClick={() => speak(target)}>
 										<Volume2 /> Listen
 									</button>

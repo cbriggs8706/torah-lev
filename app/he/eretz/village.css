@@ -372,3 +372,30 @@
 		grid-column: span 2;
 	}
 }
+.eretz .matchPrompt {
+	display: grid;
+	gap: 12px;
+	justify-items: center;
+}
+.eretz .matchPrompt b[lang='he'] {
+	font:
+		bold 38px/1.4 var(--font-cardo),
+		serif;
+}
+.eretz .matchPrompt button {
+	padding-inline: 22px;
+}
+.eretz .pictures button {
+	min-width: 0;
+	background: #fff6df;
+	border: 2px solid #b47d36;
+	aspect-ratio: 1;
+	padding: 4px;
+}
+.eretz .pictures button svg {
+	width: 100%;
+	height: 100%;
+}
+.eretz .pictures button:focus-visible {
+	outline: 3px solid var(--ink);
+}

@@ -70,3 +70,28 @@ for (const line of Object.values(lines)) {
 	assert(statSync('public' + line.audio).size > 0, line.en)
 }
 console.log('Village conversation recordings passed')
+
+import { match, modes, nextMode, type Mode } from '../app/he/eretz/game'
+for (const place of places) {
+	let last: Mode | undefined
+	const seen = new Set<Mode>()
+	for (let i = 0; i < 3; i++) {
+		const current = nextMode(place, last, true)
+		assert.notEqual(last, current)
+		seen.add(current)
+		last = current
+		const round = match(place, initial, words, current)
+		assert(round.choices.includes(round.target))
+		if (current === 'picture')
+			assert(round.choices.every((w) => basics.includes(w)))
+		if (current === 'audio')
+			assert(round.target.audio || basics.includes(round.target))
+	}
+	assert.equal(seen.size, modes.length)
+	for (const previous of modes) {
+		const muted = nextMode(place, previous, false)
+		assert.notEqual(previous, muted)
+		assert.notEqual(muted, 'audio')
+	}
+}
+console.log('Match rotation passed for all locations')

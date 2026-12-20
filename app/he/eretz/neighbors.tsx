@@ -248,7 +248,7 @@ export function Neighbors({
 				aria-label="Village conversation"
 				onClose={() => {
 					choose(undefined)
-					stop()
+					if (!document.querySelector('.eretz dialog[open]')) stop()
 				}}
 			>
 				{person && line && (
