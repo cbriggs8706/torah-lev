@@ -1,0 +1,29 @@
+import { getSession } from '@/lib/auth'
+import { getUserProgress } from '@/db/queries'
+import { getHebrewVocabByCourseId } from '@/lib/server/vocab'
+import Village from './village'
+import type { Word } from './game'
+
+export const metadata = { title: 'Eretz · TorahLev' }
+export default async function Eretz() {
+	const id = (await getSession())?.user?.id
+	let words: Word[] = []
+	if (id) {
+		const progress = await getUserProgress()
+		const course = progress?.activeCourseId
+		const lesson = progress?.activeLessonNumber
+		if (course && [6, 11, 14].includes(course) && lesson) {
+			const vocab = await getHebrewVocabByCourseId(course)
+			words = vocab
+				.filter(
+					(v) => v.lessons.includes(lesson) && v.eng && (v.hebNiqqud || v.heb),
+				)
+				.map((v) => ({
+					he: v.hebNiqqud || v.heb,
+					en: v.eng,
+					audio: v.hebAudio,
+				}))
+		}
+	}
+	return <Village storageKey={'eretz:v1:' + (id || 'guest')} words={words} />
+}

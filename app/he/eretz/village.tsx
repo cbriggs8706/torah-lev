@@ -1,0 +1,373 @@
+'use client'
+import { useEffect, useState, useRef } from 'react'
+import Link from 'next/link'
+import {
+	ArrowLeft,
+	Volume2,
+	VolumeX,
+	Wheat,
+	Droplet,
+	Croissant,
+	Logs,
+	Spool,
+	Sun,
+	Moon,
+	X,
+	Hammer,
+} from 'lucide-react'
+import {
+	initial,
+	goal,
+	places,
+	work,
+	question,
+	upgrades,
+	type Place,
+	type Word,
+} from './game'
+import Loading from './loading'
+import './village.css'
+
+const benefits = [
+	'Keep 2 wheat per harvest',
+	'Gather 2 wool per shearing',
+	'Draw 2 jars per visit',
+]
+const tasks: Record<Place, string> = {
+	Market: 'Trade 1 wool for 1 wheat',
+	Well: 'Draw a jar of water',
+	Oven: 'Bake with 1 wheat and 1 water',
+	Home: 'Bring 1 loaf home for 1 timber',
+	Flock: 'Shear the sheep for 1 wool',
+	Field: 'Harvest 1 wheat and leave the edges',
+	Build: 'Build with 2 timber',
+}
+const prompts: Record<Place, string> = {
+	Market: 'שָׁלוֹם! What would you like for your wool?',
+	Well: 'What will you carry back from the well?',
+	Oven: 'What shall we bake together?',
+	Home: 'Where will you take this loaf?',
+	Flock: 'What can we gather from our sheep?',
+	Field:
+		'Leave the edges for the poor and the stranger (Leviticus 19:9–10). Where are we harvesting?',
+	Build: 'What crop do we store after harvest?',
+}
+const coords = [
+	[19, 81],
+	[48, 55],
+	[81, 80],
+	[77, 31],
+	[49, 92],
+	[21, 31],
+]
+const goods = [
+	['wool', Spool],
+	['wheat', Wheat],
+	['water', Droplet],
+	['bread', Croissant],
+	['wood', Logs],
+] as const
+
+export default function Village({
+	storageKey,
+	words,
+}: {
+	storageKey: string
+	words: Word[]
+}) {
+	const [s, set] = useState(initial)
+	const [ready, load] = useState(false)
+	const [saved, save] = useState(true)
+	const [sound, mute] = useState(true)
+	const [place, visit] = useState<Place | null>(null)
+	const [note, say] = useState('')
+	const [hint, help] = useState(false)
+	const [confirmed, confirm] = useState(false)
+	const [summary, finish] = useState('')
+	const dialog = useRef<HTMLDialogElement>(null)
+	useEffect(() => {
+		try {
+			const data = JSON.parse(localStorage.getItem(storageKey) || 'null')
+			if (
+				data &&
+				Object.keys(initial).every(
+					(k) => Number.isSafeInteger(data[k]) && data[k] >= 0,
+				)
+			)
+				set(data)
+			mute(localStorage.getItem(storageKey + ':audio') !== 'off')
+		} catch {
+			save(false)
+		}
+		const portrait = new Image()
+		portrait.src = '/eretz/merchant.webp'
+		load(true)
+		const timer = setInterval(() => {
+			if (!document.hidden && !dialog.current?.open)
+				set((old) => ({ ...old, seconds: old.seconds + 1 }))
+		}, 1000)
+		return () => clearInterval(timer)
+	}, [storageKey])
+	useEffect(() => {
+		if (!ready) return
+		try {
+			localStorage.setItem(storageKey, JSON.stringify(s))
+			localStorage.setItem(storageKey + ':audio', sound ? 'on' : 'off')
+		} catch {
+			save(false)
+		}
+	}, [storageKey, s, ready, sound])
+	if (!ready) return <Loading />
+	const day = 1 + Math.floor(s.seconds / 300)
+	const night = s.seconds % 300 >= 220
+	const next = goal(s)
+	const descriptions = {
+		...tasks,
+		Build: 'Build with 2 timber. ' + (benefits[s.level] || ''),
+		Well: s.level >= 3 ? 'Draw two jars of water' : tasks.Well,
+		Field: s.level ? 'Harvest 2 wheat and leave the edges' : tasks.Field,
+	}
+	const action = place || next
+	const { target, choices } = question(action, s, words)
+	function speak(w: Word) {
+		if (!sound) return
+		function voice() {
+			if (!window.speechSynthesis) {
+				say('Audio unavailable. Follow the written Hebrew.')
+				return
+			}
+			const u = new SpeechSynthesisUtterance(w.he)
+			u.lang = 'he-IL'
+			u.onerror = () => say('Hebrew voice unavailable on this device.')
+			window.speechSynthesis.cancel()
+			window.speechSynthesis.speak(u)
+		}
+		if (w.audio) new Audio(w.audio).play().catch(voice)
+		else voice()
+	}
+	function open(p: Place) {
+		visit(p)
+		help(false)
+		confirm(false)
+		say('')
+		finish('')
+		dialog.current?.showModal()
+	}
+	function complete(p: Place) {
+		const updated = work(s, p)
+		if (updated === s) return
+		set(updated)
+		finish(
+			p === 'Build'
+				? upgrades[s.level] + ' built! ' + benefits[s.level]
+				: p === 'Home'
+					? 'Your household shared a loaf. The carpenter brought you 1 timber.'
+					: p === 'Market'
+						? 'Trade complete. You received 1 wheat.'
+						: p === 'Well'
+							? s.level >= 3
+								? 'You filled two jars.'
+								: 'You filled a water jar.'
+							: p === 'Oven'
+								? 'A fresh loaf is ready.'
+								: p === 'Flock'
+									? `You gathered ${updated.wool - s.wool} wool.`
+									: `You gathered ${updated.wheat - s.wheat} wheat and left grain for gleaners.`,
+		)
+	}
+	return (
+		<main className="eretz">
+			<header>
+				<Link href="/he/learn" aria-label="Return to TorahLev">
+					<ArrowLeft />
+				</Link>
+				<h1>
+					Eretz <span>ארץ</span>
+				</h1>
+				<small>
+					{night ? <Moon /> : <Sun />} Day {day}
+				</small>
+				<button
+					aria-label={sound ? 'Mute' : 'Enable sound'}
+					onClick={() => {
+						mute(!sound)
+						window.speechSynthesis?.cancel()
+					}}
+				>
+					{sound ? <Volume2 /> : <VolumeX />}
+				</button>
+			</header>
+			<section className="valley">
+				<div className={'terrain' + (night ? ' night' : '')}>
+					{coords.map(([left, top], i) => (
+						<button
+							key={i}
+							className={next === places[i] ? 'suggested' : ''}
+							style={{ left: left + '%', top: top + '%' }}
+							onClick={() => open(places[i])}
+						>
+							{places[i]}
+						</button>
+					))}
+					{upgrades.slice(0, s.level).map((name, i) => (
+						<span
+							key={name}
+							style={{
+								left: [69, 52, 32][i] + '%',
+								top: [64, 13, 43][i] + '%',
+							}}
+						>
+							{name}
+						</span>
+					))}
+				</div>
+				<aside>
+					<div className="stores">
+						{goods.map(([key, Icon]) => (
+							<div key={key}>
+								<Icon />
+								{s[key]}
+								<small>{key === 'wood' ? 'timber' : key}</small>
+							</div>
+						))}
+					</div>
+					<article>
+						<small>Judean hills · {s.meals} meals shared</small>
+						<h2>
+							{next === 'Build'
+								? upgrades[s.level]
+								: s.bread
+									? 'Bread for the family'
+									: 'The household table'}
+						</h2>
+						<p>{descriptions[next]}.</p>
+						<button className="primary" onClick={() => open(next)}>
+							{next === 'Build'
+								? 'Build ' + upgrades[s.level]
+								: 'Visit ' + next}{' '}
+							→
+						</button>
+					</article>
+					<button
+						className="build"
+						disabled={s.level >= 3}
+						onClick={() => open('Build')}
+					>
+						<Hammer /> {upgrades[s.level] || 'Village complete'} ·{' '}
+						{s.level < 3 ? s.wood + '/2 timber' : '3/3'}
+					</button>
+					<small>
+						{saved
+							? 'Saved on this device'
+							: 'Storage unavailable · session only'}
+					</small>
+				</aside>
+			</section>
+			<dialog
+				ref={dialog}
+				onClose={() => {
+					visit(null)
+					window.speechSynthesis?.cancel()
+				}}
+				className={place === 'Market' ? 'merchant' : ''}
+			>
+				<button
+					className="close"
+					aria-label="Back to village"
+					onClick={() => dialog.current?.close()}
+				>
+					<X />
+				</button>
+				<article key={action}>
+					<small>
+						{place === 'Market' ? 'Grain merchant' : place} ·{' '}
+						{descriptions[action]}
+					</small>
+					{summary ? (
+						<>
+							<h2>{summary}</h2>
+							<button
+								className="primary"
+								onClick={() => dialog.current?.close()}
+							>
+								Return to village
+							</button>
+						</>
+					) : work(s, action) === s ? (
+						<>
+							<h2>Gather supplies first</h2>
+							<p>{descriptions[next]}.</p>
+							<button
+								className="primary"
+								onClick={() => dialog.current?.close()}
+							>
+								Back to village
+							</button>
+						</>
+					) : confirmed ? (
+						<>
+							<h2 lang="he" dir="rtl">
+								מַה תְּבַקֵּשׁ?
+							</h2>
+							<p>What do you seek? Give 1 wool for 1 wheat?</p>
+							<p lang="he" dir="rtl" className="text-2xl">
+								חִטָּה אֲבַקֵּשׁ
+							</p>
+							<p>I seek wheat.</p>
+							<button className="primary" onClick={() => complete(action)}>
+								Confirm trade
+							</button>
+						</>
+					) : (
+						<>
+							<h2>
+								{action === 'Market' && words.length
+									? 'שָׁלוֹם! Let’s practice a word from your lesson before we trade.'
+									: prompts[action]}
+							</h2>
+							<p>
+								Choose the Hebrew for <strong>{target.en}</strong>.
+							</p>
+							<div className="answers">
+								{choices.map((w, i) => (
+									<button
+										key={i}
+										lang="he"
+										dir="rtl"
+										onClick={() => {
+											if (w !== target) {
+												say(w.he + ' means ' + w.en + '. Try again.')
+												help(true)
+												return
+											}
+											if (action === 'Market') confirm(true)
+											else complete(action)
+										}}
+									>
+										{w.he}
+									</button>
+								))}
+							</div>
+							<p role="status">
+								{note}{' '}
+								{hint && (
+									<b>
+										{target.he} · {target.en}
+									</b>
+								)}
+							</p>
+							<div className="tools">
+								<button onClick={() => help(true)}>Show hint</button>
+								{sound && (
+									<button onClick={() => speak(target)}>
+										<Volume2 /> Listen
+									</button>
+								)}
+							</div>
+						</>
+					)}
+				</article>
+			</dialog>
+		</main>
+	)
+}
