@@ -236,3 +236,9 @@ Passed node_modules/.bin/tsx scripts/test-eretz.ts, scoped ESLint and Next webpa
 Guest /he/eretz, Lesson 1. Replaced the static photo grid with six illustrated animals. Chromium at 390×844 verified changing positions, a moving cow touch, pause, disabled early milking, all 15 tasks and recorded playback events for the six names plus food, milk and water. Returned to the village and refreshed with 2 milk and 2 wool (1 starting wool). The completion screen waited for input. Reviewed the 1100×750 layout. Shearing repeats the sheep recording because no wool recording was found. Verify volume and tap comfort on a physical iPhone next.
 
 Passed scripts/test-eretz.ts via tsx, scoped ESLint, and Next webpack build with local fallback fonts. Existing repository type errors remain outside Eretz. Private preview only.
+
+### Eretz villagers · feat/eretz after 4df8eb8a
+
+Guest /he/eretz, compiled private preview. Replaced static inhabitants with four interactive workers. Chromium touch at 390×844 verified moving baker selection, pausing, all four Hebrew conversations, English toggle, incorrect and correct replies, follow-ups and linked activities. Nine distinct recording paths played. Walking resumed after opening all six landmarks. Reduced motion held positions fixed. Reviewed the 1200×800 village and repeated farm care through save and restore. Physical iPhone tap comfort and volume remain for owner feedback.
+
+Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with local font substitutes. Project type checks still report unrelated errors. No production changes.

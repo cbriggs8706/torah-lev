@@ -63,3 +63,10 @@ assert.equal(herd.milk, 2)
 assert.equal(herd.wool, initial.wool + 1)
 assert.equal(tend(herd, 4, 'bull', 'milk'), herd)
 console.log('Herd care and single harvest passed')
+
+import { lines } from '../app/he/eretz/recordings'
+for (const line of Object.values(lines)) {
+	assert(line.he && line.en)
+	assert(statSync('public' + line.audio).size > 0, line.en)
+}
+console.log('Village conversation recordings passed')

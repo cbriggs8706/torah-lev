@@ -29,3 +29,22 @@ export const recordings: Record<string, string> = {
 	חטה: hs.find((v) => v.id === 241)?.hebAudio || '',
 	כבש: animals[1].audio,
 }
+
+const translations: Record<number, string> = {
+	1912: 'Where is the big donkey?',
+	3266: 'The donkey is under the tree.',
+	1889: 'Where is the big cow?',
+	3265: 'The cow is under the tree.',
+	1916: 'Where is the little house?',
+	3270: 'The house is on the mountain.',
+	3376: 'There is no water in the jar.',
+	3387: 'I have a small jar.',
+	3381: 'There is water in the jar.',
+}
+export const lines = Object.fromEntries(
+	Object.entries(translations).map(([id, en]) => {
+		const entry = awb.find((v) => v.id === Number(id))
+		if (!entry?.hebAudio) throw Error('Missing dialogue ' + id)
+		return [id, { he: entry.hebNiqqud, en, audio: entry.hebAudio }]
+	}),
+)

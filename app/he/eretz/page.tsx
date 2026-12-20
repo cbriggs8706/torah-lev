@@ -1,4 +1,4 @@
-import { animals, recordings } from './recordings'
+import { animals, recordings, lines } from './recordings'
 import { getSession } from '@/lib/auth'
 import { getUserProgress } from '@/db/queries'
 import { getHebrewVocabByCourseId } from '@/lib/server/vocab'
@@ -28,6 +28,7 @@ export default async function Eretz() {
 	}
 	return (
 		<Village
+			lines={lines}
 			animals={animals}
 			recordings={recordings}
 			storageKey={'eretz:v1:' + (id || 'guest')}

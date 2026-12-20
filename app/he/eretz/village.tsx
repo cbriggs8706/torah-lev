@@ -28,6 +28,7 @@ import {
 } from './game'
 import { tend, finished } from './care'
 import { Farm, type Animal } from './farm'
+import { Neighbors } from './neighbors'
 import Loading from './loading'
 import './village.css'
 
@@ -56,12 +57,12 @@ const prompts: Record<Place, string> = {
 	Build: 'What crop do we store after harvest?',
 }
 const coords = [
-	[19, 81],
-	[48, 55],
-	[81, 80],
-	[77, 31],
-	[49, 92],
-	[21, 31],
+	[14, 55],
+	[50, 39],
+	[86, 53],
+	[86, 10],
+	[49, 93],
+	[12, 10],
 ]
 const goods = [
 	['wool', Spool],
@@ -74,11 +75,13 @@ const goods = [
 
 export default function Village({
 	storageKey,
+	lines,
 	words,
 	animals,
 	recordings,
 }: {
 	storageKey: string
+	lines: Record<number, Word>
 	words: Word[]
 	animals: Animal[]
 	recordings: Record<string, string>
@@ -124,7 +127,7 @@ export default function Village({
 		portrait.src = '/eretz/merchant.webp'
 		load(true)
 		const timer = setInterval(() => {
-			if (!document.hidden && !dialog.current?.open)
+			if (!document.hidden && !document.querySelector('.eretz dialog[open]'))
 				set((old) => ({ ...old, seconds: old.seconds + 1 }))
 		}, 1000)
 		return () => clearInterval(timer)
@@ -257,10 +260,21 @@ export default function Village({
 			) : (
 				<section className="valley">
 					<div className={'terrain' + (night ? ' night' : '')}>
+						<Neighbors
+							busy={!!place}
+							lines={lines}
+							play={speak}
+							stop={stop}
+							sound={sound}
+							issue={issue}
+							open={open}
+						/>
 						{coords.map(([left, top], i) => (
 							<button
 								key={i}
-								className={next === places[i] ? 'suggested' : ''}
+								className={
+									next === places[i] ? 'landmark suggested' : 'landmark'
+								}
 								style={{ left: left + '%', top: top + '%' }}
 								onClick={() => open(places[i])}
 							>
@@ -271,8 +285,8 @@ export default function Village({
 							<span
 								key={name}
 								style={{
-									left: [69, 52, 32][i] + '%',
-									top: [64, 13, 43][i] + '%',
+									left: [84, 52, 12][i] + '%',
+									top: [74, 7, 36][i] + '%',
 								}}
 							>
 								{name}
@@ -280,6 +294,7 @@ export default function Village({
 						))}
 					</div>
 					<aside>
+						<small>Tap a villager to speak Hebrew</small>
 						<button className="farmLink" onClick={startFarm}>
 							Visit the farm · Lesson 1 →
 						</button>

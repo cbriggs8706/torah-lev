@@ -1,0 +1,136 @@
+.eretz .terrain {
+	isolation: isolate;
+	container-type: inline-size;
+}
+.eretz .streets {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+.eretz .walker {
+	position: absolute;
+	pointer-events: auto;
+	translate: -50% -94%;
+	width: 12%;
+	height: 19%;
+	touch-action: manipulation;
+	min-width: 44px;
+	padding: 0;
+	filter: drop-shadow(1px 1px 1px #50250955);
+}
+.eretz .figure {
+	width: 100%;
+	height: 100%;
+	scale: var(--face) 1;
+}
+.eretz .walker .chatMark {
+	position: absolute;
+	top: 0;
+	right: -7%;
+	width: clamp(15px, 4cqw, 24px);
+	height: auto;
+	color: #053938;
+	fill: #fff3cf;
+	stroke-width: 1.5;
+}
+.eretz .walker:is(:focus-visible, :hover) .figure {
+	filter: drop-shadow(0 0 3px #ffec9d);
+}
+.eretz .quiet *,
+.eretz:has(dialog[open]) .streets * {
+	animation-play-state: paused !important;
+}
+.eretz .penSheep {
+	position: absolute;
+	top: 73%;
+	left: 39%;
+	width: 18%;
+}
+.eretz .pauseVillage {
+	position: absolute;
+	right: 1%;
+	bottom: 1%;
+	border-radius: 50%;
+	color: var(--paper);
+	background: #053938da;
+	border: 1px solid var(--gold);
+}
+.eretz .terrain .landmark {
+	min-height: clamp(32px, 7cqw, 43px);
+	font-size: clamp(13px, 3cqw, 17px);
+	padding: 0 10px;
+}
+.eretz .terrain > span {
+	pointer-events: none;
+}
+.eretz .terrain .talk {
+	width: min(96vw, 510px);
+	max-height: 96dvh;
+}
+.eretz .talk article {
+	padding: 14px;
+	gap: 9px;
+}
+.eretz .talk .portrait {
+	height: clamp(66px, 14dvh, 135px);
+	background:
+		linear-gradient(90deg, #ffe9c88c, transparent, #ffe9c88c),
+		url(/eretz/pasture.webp) center 26% / cover;
+	border-radius: 12px;
+}
+.eretz .talk h2 {
+	text-transform: capitalize;
+	font-size: 24px;
+}
+.eretz .theirLine,
+.eretz .said {
+	background: #efce96;
+	border-radius: 12px;
+	padding: 8px;
+}
+.eretz .talk b {
+	font:
+		700 clamp(21px, 5.5vw, 27px)/1.48 var(--font-cardo),
+		serif;
+}
+.eretz .talk .tools {
+	flex-wrap: wrap;
+}
+.eretz .talk .close {
+	top: 16px;
+	right: 16px;
+}
+@media (max-height: 690px) {
+	.eretz .talk article {
+		gap: 4px;
+		font-size: 14px;
+	}
+	.eretz .talk .portrait {
+		height: 55px;
+	}
+}
+.eretz .terrain .streets::before {
+	content: '';
+	position: absolute;
+	left: 82%;
+	top: 49%;
+	width: 7%;
+	height: 5%;
+	border-radius: 50%;
+	background: radial-gradient(ellipse, #ffda67ac, transparent 70%);
+	animation: oven-light 1.6s ease-in-out infinite alternate;
+}
+@keyframes oven-light {
+	to {
+		opacity: 0.48;
+		scale: 0.8;
+	}
+}
+.eretz .terrain .quiet::before {
+	animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+	.eretz .terrain .streets::before {
+		animation: none;
+	}
+}
