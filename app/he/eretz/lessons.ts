@@ -1,10 +1,15 @@
+import { roadIds } from './roads'
+import { south } from './south'
+import { hills } from './hills'
+import { ford, fordText } from './ford'
 import vocab from '@/lib/data/vocab/awbVocab.json'
 import { early } from './early'
 import { later } from './later'
 import { isAlphabet, type Lesson } from './curriculum'
 
 const entries = new Map(vocab.map((w) => [w.id, w]))
-export const lessons: Lesson[] = [...early, ...later].map(
+export const specs = [...early, ...later, ...south, ...hills, ...ford]
+export const lessons: Lesson[] = specs.map(
 	({ number, title, focus, steps }) => ({
 		number,
 		title,
@@ -15,13 +20,35 @@ export const lessons: Lesson[] = [...early, ...later].map(
 			options: choices.map((id, index) => {
 				const entry = entries.get(id)
 				if (!entry) throw Error('Missing Aleph with Beth entry ' + id)
-				const he = isAlphabet(number) ? entry.eng : entry.hebNiqqud
+				const he = isAlphabet(number)
+					? entry.eng
+					: id === 495
+						? 'אֶת־'
+						: fordText[id] || entry.hebNiqqud
 				return {
-					he: he.normalize('NFKC').trim(),
+					he: he.normalize('NFKC').trim().replace(/\s+/g, ' '),
 					en: gloss[index],
 					audio: entry.hebAudio || undefined,
 				}
 			}),
 		})),
+	}),
+)
+export const roadWords = Object.fromEntries(
+	roadIds.map((id) => {
+		const w = entries.get(id)!
+		return [
+			id,
+			{
+				he: w.hebNiqqud,
+				en: w.eng,
+				audio:
+					id === 21
+						? '/awb/awb1/peace hello shalom.mp3'
+						: id === 824
+							? '/awb/awb55/he crossed over avar.mp3'
+							: w.hebAudio,
+			},
+		]
 	}),
 )

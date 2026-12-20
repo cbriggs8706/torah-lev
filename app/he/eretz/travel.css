@@ -1,0 +1,91 @@
+.eretz .roads {
+	max-width: 520px;
+	margin: auto;
+	display: grid;
+	gap: 12px;
+	padding-bottom: 24px;
+}
+.eretz .roads article {
+	padding: 14px;
+	gap: 8px;
+}
+.eretz .roads article button {
+	width: 100%;
+}
+.eretz .roads button:disabled {
+	opacity: 0.65;
+}
+.eretz .roadNav,
+.eretz .roadChoices {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.eretz .roadNav button {
+	color: #ffe093;
+}
+.eretz .roadChoices button {
+	flex: 1 1 auto;
+}
+.eretz .pack {
+	text-align: center;
+	padding: 10px;
+	color: #ffebbf;
+	background: #043430;
+	border-radius: 15px;
+	line-height: 1.6;
+}
+.eretz .pack p {
+	font-size: 15px;
+}
+.eretz .panorama {
+	aspect-ratio: 5/3;
+	position: relative;
+	overflow: hidden;
+	border: 2px solid var(--gold);
+	border-radius: 16px;
+}
+.eretz .panorama > svg {
+	width: 100%;
+	height: 100%;
+}
+.eretz .roadHost {
+	position: absolute;
+	left: 22%;
+	bottom: 16%;
+	height: 49%;
+	width: 20%;
+}
+.eretz .roadLabel {
+	position: absolute;
+	bottom: 14%;
+	right: 6%;
+	max-width: 48%;
+	box-shadow: 0 3px 8px #321a1266;
+}
+.eretz .mission .panorama {
+	aspect-ratio: auto;
+	height: clamp(80px, 16dvh, 140px);
+}
+.eretz .roadLink {
+	background: #ffd68d;
+	color: #073d38;
+	border-radius: 14px;
+	font: bold 18px Georgia;
+	padding: 8px;
+}
+.eretz svg.improvements {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+.eretz .roads .atlas + .journal {
+	text-align: center;
+}
+.eretz .roadNav strong {
+	text-align: center;
+}

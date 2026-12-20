@@ -1,3 +1,4 @@
+import { travelStock } from './roads'
 export type Word = { he: string; en: string; audio?: string }
 export const basics: Word[] = [
 	{ he: 'חִטָּה', en: 'wheat' },
@@ -8,6 +9,7 @@ export const basics: Word[] = [
 	{ he: 'שָׂדֶה', en: 'field' },
 ]
 export const initial = {
+	...travelStock,
 	wool: 1,
 	milk: 0,
 	chores: 0,

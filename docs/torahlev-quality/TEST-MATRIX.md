@@ -257,3 +257,11 @@ Guest, /he/eretz, Chromium touch 390×844. Previously each village destination d
 ### Eretz Hebrew print
 
 Replaced inconsistent system fallbacks with locally served Tinos Hebrew including vowel marks. Webpack build, Eretz lint and 98-task data checks passed. Chromium verified font loading and no horizontal overflow in sampled Lessons 7, 14 and 20 at widths 320, 390 and 1200. Visually inspected Lesson 20 at 320. Next check vowel readability with beginning students on iPhone.
+
+### Eretz • road campaign through 55
+
+Feature branch feat/eretz, from f01814e7, guest /he/eretz. Webpack build with local font substitutes, scoped ESLint and both scripts/test-eretz.ts and scripts/test-eretz-roads.ts passed. Repository-wide TypeScript still reports unrelated failures, no Eretz diagnostic. All 254 numbered tasks (116 phrase builders) completed in 390×800 Chromium with retries and hints. The final task stayed on screen until dismissed. No page errors or failed audio requests. Lessons 43 and 44 have ten reading-only targets. Independent route tests caught and verified the fix for skipped Jericho on the way north from the Salt Sea. All 121 ordered stop pairs pass, including free return. Recorded audio paths for greeting and crossing were corrected locally.
+
+Next verify signed-in starting lessons and the 31 reconstructed captions against spoken audio with a Hebrew reviewer. Test a physical phone with an interrupted trade, verify map landmarks against a historical atlas, and review 12b counting against its video before publishing. No production progress writes.
+
+Final build guest checks passed on port 3000. At 320×800 an older save retained 17 water, a cancelled trade kept its wool, a journey resumed at Jericho and curing produced two shared meals. At 390×800 all 16 companion challenges supported retry and explicit dismissal without main progress, and trading produced the third slot, tent, lamp and cakes. Inspected the improved village at 390 and 1240. The old Well, Market, Flock and villager shortcuts passed at 375×720. Seed browser test saves before app initialization to avoid racing the running village timer.

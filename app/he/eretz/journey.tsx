@@ -1,4 +1,7 @@
 'use client'
+import { Companion } from './companion'
+import { destination, home } from './roads'
+import { Panorama } from './travel'
 import { inlineHebrew } from './inline-hebrew'
 import { useState } from 'react'
 import { Volume2, Check, X, Undo2 } from 'lucide-react'
@@ -64,7 +67,7 @@ export function JourneyTask({
 		if (!review) win()
 	}
 	function answer(word: Word) {
-		play(word)
+		if (word.audio) play(word)
 		if (word !== target) {
 			say(word.en + ' · Try again.')
 			return
@@ -80,23 +83,30 @@ export function JourneyTask({
 		say('')
 		if (sequence.length !== tokens.length) return
 		if (sequence.map((k) => tokens[k]).join(' ') === target.he) {
-			play(target)
+			if (target.audio) play(target)
 			finish()
 		} else
-			say('Listen again or reveal the phrase. Tap undo to change the order.')
+			say('Check the hint or reveal the phrase. Tap undo to change the order.')
 	}
 	return (
 		<article className="mission">
 			<button className="close" aria-label="Leave lesson" onClick={close}>
 				<X />
 			</button>
-			<div className={'missionView scene' + step.place}>
-				<Worker role={role} working />
-				{step.place === 'Flock' && <Livestock kind="sheep" shorn={false} />}
-			</div>
+			{destination(lesson.number) !== home ? (
+				<Panorama town={destination(lesson.number)} />
+			) : (
+				<div className={'missionView scene' + step.place}>
+					<Worker role={role} working />
+					{step.place === 'Flock' && <Livestock kind="sheep" shorn={false} />}
+				</div>
+			)}
 			<small>
-				Lesson {lesson.number} · {step.place} · {index + 1} /{' '}
-				{lesson.steps.length}
+				Lesson {lesson.number} ·{' '}
+				{destination(lesson.number) === home
+					? step.place
+					: destination(lesson.number)}{' '}
+				· {index + 1} / {lesson.steps.length}
 			</small>
 			{stage === 'done' ? (
 				<>
@@ -119,7 +129,7 @@ export function JourneyTask({
 							<Volume2 /> Listen again
 						</button>
 					)}
-					{(end ? lesson.number < 20 : true) && (
+					{(end ? lesson.number < 55 : true) && (
 						<button className="primary" onClick={move}>
 							{end
 								? 'Choose lesson ' + (lesson.number + 1)
@@ -127,15 +137,20 @@ export function JourneyTask({
 							→
 						</button>
 					)}
-					<button onClick={close}>Back to village</button>
+					<button onClick={close}>
+						{destination(lesson.number) === home
+							? 'Back to village'
+							: 'Back to ' + destination(lesson.number)}
+					</button>
 				</>
 			) : (
 				<>
 					<h2>
 						{name} · {lesson.title}
 					</h2>
-					<p>{step.scene}</p>
+					<p>{inlineHebrew(step.scene)}</p>
 					<div className="lessonTools">
+						{!target.audio && <small>Reading practice</small>}
 						{sound && target.audio && (
 							<button onClick={() => play(target)}>
 								<Volume2 /> Listen
@@ -241,12 +256,17 @@ export function JourneyCard({
 					{count}/{lesson.steps.length}
 				</small>
 				<button onClick={() => visit(current)}>
-					{done ? 'Review' : 'Task at'} {current.place} →
+					{done ? 'Review' : 'Task at'}{' '}
+					{destination(lesson.number) === home
+						? current.place
+						: destination(lesson.number)}{' '}
+					→
 				</button>
-				{done && lesson.number < 20 && (
+				{done && lesson.number < 55 && (
 					<button onClick={() => pick(lesson.number + 1)}>Next lesson</button>
 				)}
 			</div>
+			<Companion key={lesson.number} n={lesson.number} />
 		</div>
 	)
 }

@@ -2,7 +2,7 @@ import { animals, recordings, lines } from './recordings'
 import { getSession } from '@/lib/auth'
 import { getUserProgress } from '@/db/queries'
 import { getHebrewVocabByCourseId } from '@/lib/server/vocab'
-import { lessons } from './lessons'
+import { lessons, roadWords } from './lessons'
 import Village from './village'
 import type { Word } from './game'
 
@@ -32,6 +32,7 @@ export default async function Eretz() {
 	return (
 		<Village
 			lessons={lessons}
+			roadWords={roadWords}
 			startingLesson={startingLesson}
 			lines={lines}
 			animals={animals}

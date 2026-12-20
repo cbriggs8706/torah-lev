@@ -128,3 +128,16 @@
 .eretz .missionView svg.livestock {
 	width: auto;
 }
+.eretz .companion:not(:empty) {
+	border-top: 1px solid #ffdf9655;
+	text-align: center;
+}
+.eretz .companion button {
+	margin: auto;
+	color: #ffdf96;
+	width: 100%;
+}
+.eretz .companion .primary {
+	margin-top: 5px;
+	color: var(--paper);
+}

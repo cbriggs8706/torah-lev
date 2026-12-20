@@ -1,0 +1,127 @@
+.eretz .atlas {
+	width: min(100%, 520px);
+	margin-inline: auto;
+	container-type: inline-size;
+	border: 2px solid #e4b162;
+	border-radius: 14px;
+	overflow: hidden;
+	color: #492d13;
+	background: #ebd09d;
+}
+.eretz .atlasMap {
+	position: relative;
+	aspect-ratio: 320/468;
+	background:
+		radial-gradient(ellipse at 60% 24%, #efe7ae 2%, transparent 49%),
+		radial-gradient(ellipse at 75% 86%, #e4ab65, transparent 42%),
+		repeating-linear-gradient(20deg, #92561a08 0 1px, transparent 1px 4px),
+		#efd6a0;
+}
+.eretz .atlasArt {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	inset: 0;
+}
+.eretz .atlasMap::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	box-shadow: inset 0 0 18px #6d380747;
+	pointer-events: none;
+}
+.eretz .atlasMap button.atlasStop {
+	position: absolute;
+	width: max-content;
+	transform: translate(calc(-100% + 4.2cqw), -50%);
+	padding: 0;
+	margin: 0;
+	border: 0;
+	background: none;
+	z-index: 1;
+	touch-action: manipulation;
+	border-radius: 14px;
+	font:
+		bold clamp(12px, 4.1cqw, 18px)/1.2 Georgia,
+		serif;
+	letter-spacing: normal;
+}
+.eretz .atlasMap button.atlasEast {
+	transform: translate(-4.2cqw, -50%);
+}
+.eretz .atlasLabel {
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: center;
+	gap: 1.1cqw;
+	padding: 1.3cqw 1.1cqw 1.3cqw 2.2cqw;
+	border: 1px solid #8b5b29;
+	background: #fff3d0;
+	border-radius: 30px;
+	box-shadow: 0 2px 4px #62351142;
+	white-space: nowrap;
+	color: #442911;
+}
+.eretz .atlasEast .atlasLabel {
+	flex-direction: row;
+	padding-inline: 1.1cqw 2.2cqw;
+}
+.eretz .atlasDot {
+	display: grid;
+	place-items: center;
+	width: 5.8cqw;
+	height: 5.8cqw;
+	border-radius: 50%;
+	background: #f4d193;
+	color: #154c45;
+	border: 1px solid currentColor;
+}
+.eretz .atlasDot:empty::after {
+	content: '';
+	background: #764116;
+	width: 1.65cqw;
+	height: 1.65cqw;
+	border-radius: 50%;
+}
+.eretz .atlasDot svg {
+	width: 4.1cqw;
+	height: 4.1cqw;
+	stroke-width: 3;
+}
+.eretz .atlasHere .atlasLabel {
+	background: #064942;
+	color: #fff8dd;
+	border-color: #fada93;
+}
+.eretz .atlasGoal .atlasLabel {
+	background: #973709;
+	color: #fff6de;
+	border-color: #fff0b2;
+}
+.eretz .atlasGoal .atlasDot {
+	color: #7a2607;
+}
+.eretz .atlasMap button.atlasStop:focus-visible {
+	outline: 3px solid #143531;
+	outline-offset: 1px;
+}
+.eretz .atlasKey,
+.eretz .atlasKey span {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	gap: 4px;
+}
+.eretz .atlasKey {
+	padding: 7px 2px;
+	background: #fff0cc;
+	font-size: clamp(12px, 4cqw, 16px);
+}
+.eretz .atlasKey svg {
+	color: #064942;
+	width: 15px;
+	height: 15px;
+}
+.eretz .atlasKey span:nth-child(2) svg {
+	color: #973709;
+}

@@ -1,4 +1,6 @@
 'use client'
+import { Travel, Improvements } from './travel'
+import { towns, destination, travelStock, home, workshops } from './roads'
 import { inlineHebrew } from './inline-hebrew'
 import { useEffect, useState, useRef } from 'react'
 import Link from 'next/link'
@@ -82,6 +84,7 @@ const goods = [
 
 export default function Village({
 	storageKey,
+	roadWords,
 	lessons,
 	startingLesson,
 	lines,
@@ -90,6 +93,7 @@ export default function Village({
 	recordings,
 }: {
 	storageKey: string
+	roadWords: Record<number, Word>
 	lessons: Lesson[]
 	startingLesson: number
 	lines: Record<number, Word>
@@ -98,6 +102,8 @@ export default function Village({
 	recordings: Record<string, string>
 }) {
 	const [s, set] = useState(initial)
+	const [road, go] = useState<'map' | 'local' | null>(null)
+	const town = towns[s.town]
 	const [book, write] = useState(() =>
 		readJournal(null, lessons, startingLesson),
 	)
@@ -105,6 +111,13 @@ export default function Village({
 	const [index, study] = useState<number | null>(null)
 	const studyDialog = useRef<HTMLDialogElement>(null)
 	const lesson = lessons[book.lesson - 1]
+	const goalTown = destination(book.lesson)
+	function travel(view: 'map' | 'local') {
+		stop()
+		enter([])
+		go(view)
+		window.scrollTo(0, 0)
+	}
 	const completed = book.progress[book.lesson]
 	const current = lesson.steps[completed]
 	const [ready, load] = useState(false)
@@ -134,6 +147,9 @@ export default function Village({
 			write(readJournal(data?.book, lessons, startingLesson))
 			if (data) {
 				delete data.book
+				for (const [k, v] of Object.entries(travelStock)) data[k] ??= v
+				if (!towns[data.town]) data.town = 0
+				if (!towns[data.bound]) data.bound = 0
 				data.milk ??= 0
 				data.chores ??= 0
 			}
@@ -202,6 +218,14 @@ export default function Village({
 	}
 	function begin(i: number) {
 		stop()
+		if (town !== goalTown) {
+			if (goalTown === home) {
+				set((old) => ({ ...old, town: 0 }))
+				go(null)
+				window.scrollTo(0, 0)
+			} else travel('map')
+			return
+		}
 		revisiting(i < completed)
 		study(i)
 		studyDialog.current?.showModal()
@@ -289,6 +313,15 @@ export default function Village({
 									: `You gathered ${updated.wheat - s.wheat} wheat and left grain for gleaners.`,
 		)
 	}
+	const journal = (visit = () => begin(current ? completed : 0)) => (
+		<JourneyCard
+			lessons={lessons}
+			lesson={lesson}
+			progress={book.progress}
+			pick={pick}
+			visit={visit}
+		/>
+	)
 	return (
 		<main className="eretz">
 			<header>
@@ -311,7 +344,25 @@ export default function Village({
 					{sound ? <Volume2 /> : <VolumeX />}
 				</button>
 			</header>
-			{order.length > 0 ? (
+			{road || s.bound || town !== home ? (
+				<Travel
+					stock={s}
+					update={set}
+					n={book.lesson}
+					goal={goalTown}
+					words={roadWords}
+					play={speak}
+					stop={stop}
+					issue={issue}
+					sound={sound}
+					leave={() => go(null)}
+					study={() => begin(current ? completed : 0)}
+					journal={journal}
+					pick={pick}
+					startMap={road === 'map'}
+					key={road || 'away'}
+				/>
+			) : order.length > 0 ? (
 				<Farm
 					mode={farmMode}
 					lessonTask={
@@ -341,8 +392,9 @@ export default function Village({
 			) : (
 				<section className="valley">
 					<div className={'terrain' + (night ? ' night' : '')}>
+						<Improvements stock={s} />
 						<Neighbors
-							taskPlace={current?.place}
+							taskPlace={goalTown === home ? current?.place : undefined}
 							taskNumber={book.lesson}
 							study={() => begin(completed)}
 							busy={!!place || index !== null}
@@ -360,7 +412,9 @@ export default function Village({
 								className={
 									'landmark' +
 									(next === places[i] ? ' suggested' : '') +
-									(current?.place === places[i] ? ' studyMark' : '')
+									(goalTown === home && current?.place === places[i]
+										? ' studyMark'
+										: '')
 								}
 								style={{ left: left + '%', top: top + '%' }}
 								onClick={() => open(places[i])}
@@ -381,14 +435,17 @@ export default function Village({
 						))}
 					</div>
 					<aside>
-						<small>Talk to villagers or follow the gold star ✦</small>
-						<JourneyCard
-							lessons={lessons}
-							lesson={lesson}
-							progress={book.progress}
-							pick={pick}
-							visit={() => begin(current ? completed : 0)}
-						/>
+						<button className="roadLink" onClick={() => travel('map')}>
+							Explore Israel ·{' '}
+							{goalTown !== home ? '✦ ' + goalTown : 'Travel map'} →
+						</button>
+						{journal()}
+						{(workshops(s).length > 0 || s.rack || s.tent || s.lamps > 0) && (
+							<button className="build" onClick={() => travel('local')}>
+								Household workshops {s.rack ? '· Curing rack' : ''}{' '}
+								{s.tent ? '· Guest tent' : ''} {s.lamps ? '· Lamps lit' : ''}
+							</button>
+						)}
 						<div className="stores">
 							{goods.map(([key, Icon]) => (
 								<div key={key}>
@@ -512,9 +569,11 @@ export default function Village({
 								) : (
 									<>
 										<h2>
-											{inlineHebrew(action === 'Market' && words.length
-												? 'שָׁלוֹם! Let’s practice before we trade.'
-												: prompts[action])}
+											{inlineHebrew(
+												action === 'Market' && words.length
+													? 'שָׁלוֹם! Let’s practice before we trade.'
+													: prompts[action],
+											)}
 										</h2>
 										<p>
 											Choose the Hebrew for <strong>{target.en}</strong>.
