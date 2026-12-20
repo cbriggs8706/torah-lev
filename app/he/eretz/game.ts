@@ -9,6 +9,8 @@ export const basics: Word[] = [
 ]
 export const initial = {
 	wool: 1,
+	milk: 0,
+	chores: 0,
 	wheat: 0,
 	water: 0,
 	bread: 0,

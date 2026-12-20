@@ -1,11 +1,31 @@
 'use client'
 import { useState } from 'react'
-import Image from 'next/image'
-import { Volume2, Check, ArrowLeft } from 'lucide-react'
+import {
+	Volume2,
+	Check,
+	ArrowLeft,
+	Wheat,
+	Droplet,
+	Milk,
+	Scissors,
+	Pause,
+	Play,
+} from 'lucide-react'
 import type { Word } from './game'
+import { care, finished, has, tasks, type Task } from './care'
+import { Livestock } from './livestock'
 
-export type Animal = Word & { image: string; care: string; audio: string }
-
+export type Animal = Word & { kind: string; audio: string }
+const icons = { feed: Wheat, water: Droplet, milk: Milk, shear: Scissors }
+// Each animal has a strip of pasture to wander without obscuring another tap target.
+const paths = [
+	[17, 32, 17, -4, 13],
+	[64, 26, 17, 6, 17],
+	[58, 52, 22, -5, 15],
+	[16, 55, 19, -7, 18],
+	[17, 74, 21, 4, 16],
+	[60, 78, 16, -5, 14],
+]
 export function Farm({
 	animals,
 	order,
@@ -13,7 +33,9 @@ export function Farm({
 	sound,
 	issue,
 	leave,
-	reward,
+	chores,
+	tend,
+	reset,
 }: {
 	animals: Animal[]
 	order: number[]
@@ -21,111 +43,174 @@ export function Farm({
 	sound: boolean
 	issue: string
 	leave: () => void
-	reward: () => void
+	chores: number
+	tend: (i: number, t: Task) => void
+	reset: () => void
 }) {
-	const [step, advance] = useState(0)
-	const [found, select] = useState<Animal>()
+	const [selected, select] = useState<number>()
+	const [paused, pause] = useState(false)
 	const [hint, help] = useState(false)
-	const current = animals[order[step]]
-	const done = step === animals.length
-	const correct = current === found
+	const [last, show] = useState('')
+	const pending = order.filter((i) => !finished(chores, i, animals[i].kind))
+	const next = animals[pending[0]]
+	const animal = selected === undefined ? undefined : animals[selected]
+	const done = !pending.length
 	return (
 		<section className="farm">
-			<button className="back" onClick={leave}>
-				<ArrowLeft /> Village
-			</button>
-			<article>
-				<small>Aleph with Beth · Lesson 1</small>
-				<h2>{done ? 'The herd is settled' : 'Morning at the farm'}</h2>
+			<nav>
+				<button onClick={leave}>
+					<ArrowLeft /> Village
+				</button>
+				<span>
+					Lesson 1 · {animals.length - pending.length}/{animals.length}
+				</span>
+				<button
+					aria-label={paused ? 'Resume movement' : 'Pause movement'}
+					onClick={() => pause(!paused)}
+				>
+					{paused ? <Play /> : <Pause />}
+				</button>
+			</nav>
+			<div className={'meadow' + (paused || done ? ' still' : '')}>
+				{animals.map((a, i) => {
+					const [x, y, dx, dy, time] = paths[i]
+					const ready = finished(chores, i, a.kind)
+					return (
+						<button
+							key={a.kind}
+							aria-label={a.en}
+							aria-pressed={selected === i}
+							className={
+								'critter ' +
+								a.kind +
+								(paused || selected === i || done ? '' : ' walking')
+							}
+							style={
+								{
+									left: x + '%',
+									top: y + '%',
+									animationDuration: time + 's',
+									animationDelay: -i * 3.8 + 's',
+									'--dx': dx + 'cqw',
+									'--dy': dy + 'cqw',
+								} as React.CSSProperties
+							}
+							onClick={() => {
+								if (done) return
+								select(i)
+								show('')
+								play(a)
+							}}
+						>
+							<span className="body">
+								<Livestock
+									kind={a.kind}
+									shorn={a.kind === 'sheep' && has(chores, i, 'shear')}
+								/>
+							</span>
+							{ready && <Check className="badge" />}
+						</button>
+					)
+				})}
+			</div>
+			<article aria-live="polite">
 				{done ? (
 					<>
-						<p>
-							All six animals are cared for. You brought 1 wool and 1 wheat back
-							to the village.
-						</p>
+						<h2>The herd is settled</h2>
+						<p>Collected 2 milk and 1 wool for your village.</p>
 						<button className="primary" onClick={leave}>
 							Return to village
 						</button>
+						<button
+							onClick={() => {
+								reset()
+								select(undefined)
+								help(false)
+								show('')
+							}}
+						>
+							Start another round
+						</button>
+					</>
+				) : animal && selected !== undefined ? (
+					<>
+						<div className="animalTitle">
+							<button onClick={() => play(animal)}>
+								{sound && <Volume2 />}
+								<b lang="he">{animal.he}</b> · {animal.en}
+							</button>
+							<button
+								onClick={() => {
+									select(undefined)
+									help(false)
+									play(next)
+								}}
+							>
+								Find next →
+							</button>
+						</div>
+						<div className="chores">
+							{tasks(animal.kind).map((t) => {
+								const Icon = icons[t]
+								const complete = has(chores, selected, t)
+								const wait =
+									care[t].bit === 4 &&
+									(!has(chores, selected, 'feed') ||
+										!has(chores, selected, 'water'))
+								return (
+									<button
+										key={t}
+										disabled={complete || wait}
+										onClick={() => {
+											tend(selected, t)
+											play(t === 'shear' ? animal : care[t])
+											show(
+												{
+													feed: 'Fed',
+													water: 'Watered',
+													shear: '+1 wool',
+													milk: '+1 milk',
+												}[t],
+											)
+										}}
+									>
+										{complete ? <Check /> : <Icon />}
+										<b lang="he">{care[t].he}</b>
+										{care[t].en}
+									</button>
+								)
+							})}
+						</div>
+						<small>
+							{finished(chores, selected, animal.kind)
+								? last + ' · All cared for'
+								: last || 'Give food and water first.'}
+						</small>
 					</>
 				) : (
 					<>
+						<h2>Morning at the farm</h2>
 						<p>
-							{step} of {animals.length} cared for · Tap the animal{' '}
-							{sound ? 'you hear' : 'below'}.
+							{sound && !issue ? (
+								'Find the animal you hear, or tap any animal.'
+							) : (
+								<>
+									Find <b lang="he">{next.he}</b>
+								</>
+							)}{' '}
+							{hint && next.en}
 						</p>
 						<div className="tools">
 							{sound && (
-								<button onClick={() => play(current)}>
+								<button onClick={() => play(next)}>
 									<Volume2 /> Listen again
 								</button>
 							)}
 							<button onClick={() => help(true)}>Show hint</button>
 						</div>
-						<div role="status">
-							{issue && <small>{issue}</small>}
-							{(!sound || issue || hint) && (
-								<p>
-									Find{' '}
-									<b lang="he" dir="rtl">
-										{current.he}
-									</b>
-									{hint ? ' · ' + current.en : ''}
-								</p>
-							)}
-							{found && (
-								<p>
-									{correct ? 'Yes! ' : 'Try again. That’s '}
-									<b lang="he" dir="rtl">
-										{found.he}
-									</b>{' '}
-									· {found.en}
-								</p>
-							)}
-						</div>
-						<div className="pens">
-							{animals.map((a, i) => {
-								const cared = order.indexOf(i) < step
-								return (
-									<button
-										key={a.he}
-										disabled={cared || correct}
-										aria-label={a.en}
-										className={
-											cared || (a === current && correct) ? 'cared' : ''
-										}
-										onClick={() => {
-											select(a)
-											if (a !== current) play(a)
-										}}
-									>
-										<Image unoptimized src={a.image} fill alt="" />
-										{cared && <Check />}
-										{(cared || found === a) && (
-											<span lang="he" dir="rtl">
-												{a.he}
-											</span>
-										)}
-									</button>
-								)
-							})}
-						</div>
-						{correct && (
-							<button
-								className="primary"
-								onClick={() => {
-									const next = step + 1
-									advance(next)
-									select(undefined)
-									help(false)
-									if (next === animals.length) reward()
-									else play(animals[order[next]])
-								}}
-							>
-								{current.care} →
-							</button>
-						)}
 					</>
 				)}
+				{issue && <small>{issue}</small>}
 			</article>
 		</section>
 	)

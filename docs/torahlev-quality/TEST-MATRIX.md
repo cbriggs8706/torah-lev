@@ -230,3 +230,9 @@ Generated from tracked App Router page and handler entry points. Route groups ar
 Guest /he/eretz, Aleph with Beth Lesson 1, 390×844 touch Chromium. Previously the guest Listen control used speech synthesis. The farm now plays the six bundled recordings (IDs 15–20). Browser playback events matched all six MP3s on the compiled preview. Replay, wrong choice, hint, six care actions, return, reload with 2 wool and 1 wheat, and muted text mode passed. No database writes. The sheep recording replaces a prompt for wool, which lacked a matching recording.
 
 Passed node_modules/.bin/tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with local font substitutes. Existing project type errors remain outside Eretz. Next verify perceived volume on iPhone and signed-in lesson recordings with staged course data.
+
+### Eretz pasture · feat/eretz after 13fc2c51
+
+Guest /he/eretz, Lesson 1. Replaced the static photo grid with six illustrated animals. Chromium at 390×844 verified changing positions, a moving cow touch, pause, disabled early milking, all 15 tasks and recorded playback events for the six names plus food, milk and water. Returned to the village and refreshed with 2 milk and 2 wool (1 starting wool). The completion screen waited for input. Reviewed the 1100×750 layout. Shearing repeats the sheep recording because no wool recording was found. Verify volume and tap comfort on a physical iPhone next.
+
+Passed scripts/test-eretz.ts via tsx, scoped ESLint, and Next webpack build with local fallback fonts. Existing repository type errors remain outside Eretz. Private preview only.

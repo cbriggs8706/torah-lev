@@ -2,30 +2,28 @@
 import awb from '@/lib/data/vocab/awbVocab.json'
 import hs from '@/lib/data/vocab/hsVocab.json'
 
-function lessonAnimal(id: number, care: string) {
+function lessonAnimal(id: number, kind: string) {
 	const entry = awb.find((v) => v.id === id && v.lessons.includes('1'))
-	if (!entry?.hebAudio || !entry.images[0])
-		throw new Error('Missing Lesson 1 animal ' + id)
+	if (!entry?.hebAudio) throw new Error('Missing Lesson 1 animal ' + id)
 	return {
 		he: entry.hebNiqqud,
 		en: entry.eng,
-		image: entry.images[0],
+		kind,
 		audio: entry.hebAudio,
-		care,
 	}
 }
 export const animals = [
-	lessonAnimal(15, 'Remove the saddlebags'),
-	lessonAnimal(16, 'Comb the fleece'),
-	lessonAnimal(17, 'Brush the mane'),
-	lessonAnimal(18, 'Bring fresh leaves'),
-	lessonAnimal(19, 'Fill the hay rack'),
-	lessonAnimal(20, 'Fill the water trough'),
+	lessonAnimal(15, 'donkey'),
+	lessonAnimal(16, 'sheep'),
+	lessonAnimal(17, 'horse'),
+	lessonAnimal(18, 'goat'),
+	lessonAnimal(19, 'bull'),
+	lessonAnimal(20, 'cow'),
 ]
 export const recordings: Record<string, string> = {
 	...Object.fromEntries(
 		awb
-			.filter((v) => [45, 107, 196, 380].includes(v.id))
+			.filter((v) => [45, 107, 196, 380, 696, 697].includes(v.id))
 			.map((v) => [v.heb, v.hebAudio]),
 	),
 	חטה: hs.find((v) => v.id === 241)?.hebAudio || '',

@@ -14,6 +14,7 @@ import {
 	Moon,
 	X,
 	Hammer,
+	Milk,
 } from 'lucide-react'
 import {
 	initial,
@@ -25,6 +26,7 @@ import {
 	type Place,
 	type Word,
 } from './game'
+import { tend, finished } from './care'
 import { Farm, type Animal } from './farm'
 import Loading from './loading'
 import './village.css'
@@ -63,6 +65,7 @@ const coords = [
 ]
 const goods = [
 	['wool', Spool],
+	['milk', Milk],
 	['wheat', Wheat],
 	['water', Droplet],
 	['bread', Croissant],
@@ -102,6 +105,10 @@ export default function Village({
 	useEffect(() => {
 		try {
 			const data = JSON.parse(localStorage.getItem(storageKey) || 'null')
+			if (data) {
+				data.milk ??= 0
+				data.chores ??= 0
+			}
 			if (
 				data &&
 				Object.keys(initial).every(
@@ -171,7 +178,8 @@ export default function Village({
 			;[ids[i], ids[j]] = [ids[j], ids[i]]
 		}
 		enter(ids)
-		speak(animals[ids[0]])
+		const next = ids.find((i) => !finished(s.chores, i, animals[i].kind))
+		if (next !== undefined) speak(animals[next])
 	}
 	function open(p: Place) {
 		visit(p)
@@ -237,9 +245,13 @@ export default function Village({
 						stop()
 						enter([])
 					}}
-					reward={() => {
-						stop()
-						set((old) => ({ ...old, wool: old.wool + 1, wheat: old.wheat + 1 }))
+					chores={s.chores}
+					tend={(index, task) =>
+						set((old) => tend(old, index, animals[index].kind, task))
+					}
+					reset={() => {
+						set((old) => ({ ...old, chores: 0 }))
+						speak(animals[order[0]])
 					}}
 				/>
 			) : (

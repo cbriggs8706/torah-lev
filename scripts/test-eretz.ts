@@ -40,11 +40,26 @@ import { basics } from '../app/he/eretz/game'
 
 assert.equal(new Set(animals.map((a) => a.audio)).size, 6)
 for (const animal of animals) {
-	for (const path of [animal.audio, animal.image])
-		assert(statSync('public' + path).size > 0)
+	for (const path of [animal.audio]) assert(statSync('public' + path).size > 0)
 }
 for (const word of basics) {
 	const audio = recordings[word.he.normalize('NFKD').replace(/[^א-ת]/g, '')]
 	assert(audio && statSync('public' + audio).size > 0, word.he)
 }
-console.log('Farm photos and recorded vocabulary passed')
+console.log('Farm animals and recorded vocabulary passed')
+
+import { finished, tend, tasks } from '../app/he/eretz/care'
+let herd = initial
+for (const [i, a] of animals.entries()) {
+	assert.equal(tend(herd, i, a.kind, 'milk'), herd)
+	assert.equal(tend(herd, i, a.kind, 'shear'), herd)
+	for (const task of tasks(a.kind)) {
+		herd = tend(herd, i, a.kind, task)
+		assert.equal(tend(herd, i, a.kind, task), herd)
+	}
+	assert(finished(herd.chores, i, a.kind))
+}
+assert.equal(herd.milk, 2)
+assert.equal(herd.wool, initial.wool + 1)
+assert.equal(tend(herd, 4, 'bull', 'milk'), herd)
+console.log('Herd care and single harvest passed')
