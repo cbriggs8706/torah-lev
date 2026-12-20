@@ -4,7 +4,7 @@ export const basics: Word[] = [
 	{ he: 'מַיִם', en: 'water' },
 	{ he: 'לֶחֶם', en: 'bread' },
 	{ he: 'בַּיִת', en: 'house' },
-	{ he: 'צֶמֶר', en: 'wool' },
+	{ he: 'כֶּבֶשׂ', en: 'sheep' },
 	{ he: 'שָׂדֶה', en: 'field' },
 ]
 export const initial = {

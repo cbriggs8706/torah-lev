@@ -232,3 +232,68 @@
 		gap: 6px;
 	}
 }
+.eretz .farmLink {
+	border-radius: 14px;
+	background:
+		linear-gradient(100deg, #492909fa, #49290990),
+		url(/eretz/village.webp) center 90% / cover;
+	color: #fff4cd;
+	border: 1px solid var(--gold);
+	font: bold 19px Georgia;
+	min-height: 50px;
+}
+.eretz .farm {
+	width: min(100%, 590px);
+	margin: auto;
+}
+.eretz .farm article {
+	gap: 7px;
+	padding: 12px;
+}
+.eretz .pens {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 8px;
+}
+.eretz .pens button {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 1;
+	border-radius: 15px;
+	box-shadow: 0 2px 3px #44261166;
+}
+.eretz .pens img {
+	object-fit: cover;
+}
+.eretz .pens span,
+.eretz .pens svg {
+	position: absolute;
+	background: var(--ink);
+	color: white;
+	border-radius: 8px;
+	bottom: 3px;
+	padding: 0 6px;
+}
+.eretz .pens svg {
+	top: 3px;
+	right: 3px;
+	padding: 2px;
+}
+.eretz .farm [lang='he'] {
+	font: bold 24px serif;
+}
+.eretz .pens .cared {
+	outline: 3px solid #267651;
+}
+.eretz .farm .primary {
+	position: sticky;
+	bottom: 6px;
+}
+@media (max-width: 480px) {
+	.eretz .pens {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.eretz .pens button {
+		aspect-ratio: 1.44;
+	}
+}

@@ -1,3 +1,4 @@
+import { animals, recordings } from './recordings'
 import { getSession } from '@/lib/auth'
 import { getUserProgress } from '@/db/queries'
 import { getHebrewVocabByCourseId } from '@/lib/server/vocab'
@@ -25,5 +26,12 @@ export default async function Eretz() {
 				}))
 		}
 	}
-	return <Village storageKey={'eretz:v1:' + (id || 'guest')} words={words} />
+	return (
+		<Village
+			animals={animals}
+			recordings={recordings}
+			storageKey={'eretz:v1:' + (id || 'guest')}
+			words={words}
+		/>
+	)
 }

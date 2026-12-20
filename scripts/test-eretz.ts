@@ -33,3 +33,18 @@ assert.equal(work(village, 'Well').water, village.water + 2)
 assert.equal(work(village, 'Field').wheat, village.wheat + 2)
 assert.equal(work(village, 'Flock').wool, village.wool + 2)
 console.log('Eretz progression passed')
+
+import { statSync } from 'node:fs'
+import { animals, recordings } from '../app/he/eretz/recordings'
+import { basics } from '../app/he/eretz/game'
+
+assert.equal(new Set(animals.map((a) => a.audio)).size, 6)
+for (const animal of animals) {
+	for (const path of [animal.audio, animal.image])
+		assert(statSync('public' + path).size > 0)
+}
+for (const word of basics) {
+	const audio = recordings[word.he.normalize('NFKD').replace(/[^א-ת]/g, '')]
+	assert(audio && statSync('public' + audio).size > 0, word.he)
+}
+console.log('Farm photos and recorded vocabulary passed')

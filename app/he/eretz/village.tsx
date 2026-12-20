@@ -25,6 +25,7 @@ import {
 	type Place,
 	type Word,
 } from './game'
+import { Farm, type Animal } from './farm'
 import Loading from './loading'
 import './village.css'
 
@@ -47,7 +48,7 @@ const prompts: Record<Place, string> = {
 	Well: 'What will you carry back from the well?',
 	Oven: 'What shall we bake together?',
 	Home: 'Where will you take this loaf?',
-	Flock: 'What can we gather from our sheep?',
+	Flock: 'Which animal shall we shear for wool?',
 	Field:
 		'Leave the edges for the poor and the stranger (Leviticus 19:9–10). Where are we harvesting?',
 	Build: 'What crop do we store after harvest?',
@@ -71,9 +72,13 @@ const goods = [
 export default function Village({
 	storageKey,
 	words,
+	animals,
+	recordings,
 }: {
 	storageKey: string
 	words: Word[]
+	animals: Animal[]
+	recordings: Record<string, string>
 }) {
 	const [s, set] = useState(initial)
 	const [ready, load] = useState(false)
@@ -84,6 +89,15 @@ export default function Village({
 	const [hint, help] = useState(false)
 	const [confirmed, confirm] = useState(false)
 	const [summary, finish] = useState('')
+	const [order, enter] = useState<number[]>([])
+	const [issue, report] = useState('')
+	const audio = useRef<HTMLAudioElement | null>(null)
+	useEffect(
+		() => () => {
+			audio.current?.pause()
+		},
+		[],
+	)
 	const dialog = useRef<HTMLDialogElement>(null)
 	useEffect(() => {
 		try {
@@ -129,21 +143,35 @@ export default function Village({
 	}
 	const action = place || next
 	const { target, choices } = question(action, s, words)
+	function stop() {
+		audio.current?.pause()
+		audio.current = null
+		report('')
+	}
 	function speak(w: Word) {
+		stop()
 		if (!sound) return
-		function voice() {
-			if (!window.speechSynthesis) {
-				say('Audio unavailable. Follow the written Hebrew.')
-				return
-			}
-			const u = new SpeechSynthesisUtterance(w.he)
-			u.lang = 'he-IL'
-			u.onerror = () => say('Hebrew voice unavailable on this device.')
-			window.speechSynthesis.cancel()
-			window.speechSynthesis.speak(u)
+		const src =
+			w.audio || recordings[w.he.normalize('NFKD').replace(/[^א-ת]/g, '')]
+		if (!src) {
+			report('No recording for this word.')
+			return
 		}
-		if (w.audio) new Audio(w.audio).play().catch(voice)
-		else voice()
+		const clip = new Audio(src)
+		audio.current = clip
+		clip.play().catch(() => {
+			if (audio.current === clip)
+				report('Recording unavailable. Use the Hebrew text.')
+		})
+	}
+	function startFarm() {
+		const ids = animals.map((_, i) => i)
+		for (let i = ids.length - 1; i > 0; i--) {
+			const j = Math.floor(Math.random() * (i + 1))
+			;[ids[i], ids[j]] = [ids[j], ids[i]]
+		}
+		enter(ids)
+		speak(animals[ids[0]])
 	}
 	function open(p: Place) {
 		visit(p)
@@ -154,6 +182,7 @@ export default function Village({
 		dialog.current?.showModal()
 	}
 	function complete(p: Place) {
+		stop()
 		const updated = work(s, p)
 		if (updated === s) return
 		set(updated)
@@ -191,83 +220,104 @@ export default function Village({
 					aria-label={sound ? 'Mute' : 'Enable sound'}
 					onClick={() => {
 						mute(!sound)
-						window.speechSynthesis?.cancel()
+						stop()
 					}}
 				>
 					{sound ? <Volume2 /> : <VolumeX />}
 				</button>
 			</header>
-			<section className="valley">
-				<div className={'terrain' + (night ? ' night' : '')}>
-					{coords.map(([left, top], i) => (
-						<button
-							key={i}
-							className={next === places[i] ? 'suggested' : ''}
-							style={{ left: left + '%', top: top + '%' }}
-							onClick={() => open(places[i])}
-						>
-							{places[i]}
-						</button>
-					))}
-					{upgrades.slice(0, s.level).map((name, i) => (
-						<span
-							key={name}
-							style={{
-								left: [69, 52, 32][i] + '%',
-								top: [64, 13, 43][i] + '%',
-							}}
-						>
-							{name}
-						</span>
-					))}
-				</div>
-				<aside>
-					<div className="stores">
-						{goods.map(([key, Icon]) => (
-							<div key={key}>
-								<Icon />
-								{s[key]}
-								<small>{key === 'wood' ? 'timber' : key}</small>
-							</div>
+			{order.length > 0 ? (
+				<Farm
+					animals={animals}
+					order={order}
+					play={speak}
+					sound={sound}
+					issue={issue}
+					leave={() => {
+						stop()
+						enter([])
+					}}
+					reward={() => {
+						stop()
+						set((old) => ({ ...old, wool: old.wool + 1, wheat: old.wheat + 1 }))
+					}}
+				/>
+			) : (
+				<section className="valley">
+					<div className={'terrain' + (night ? ' night' : '')}>
+						{coords.map(([left, top], i) => (
+							<button
+								key={i}
+								className={next === places[i] ? 'suggested' : ''}
+								style={{ left: left + '%', top: top + '%' }}
+								onClick={() => open(places[i])}
+							>
+								{places[i]}
+							</button>
+						))}
+						{upgrades.slice(0, s.level).map((name, i) => (
+							<span
+								key={name}
+								style={{
+									left: [69, 52, 32][i] + '%',
+									top: [64, 13, 43][i] + '%',
+								}}
+							>
+								{name}
+							</span>
 						))}
 					</div>
-					<article>
-						<small>Judean hills · {s.meals} meals shared</small>
-						<h2>
-							{next === 'Build'
-								? upgrades[s.level]
-								: s.bread
-									? 'Bread for the family'
-									: 'The household table'}
-						</h2>
-						<p>{descriptions[next]}.</p>
-						<button className="primary" onClick={() => open(next)}>
-							{next === 'Build'
-								? 'Build ' + upgrades[s.level]
-								: 'Visit ' + next}{' '}
-							→
+					<aside>
+						<button className="farmLink" onClick={startFarm}>
+							Visit the farm · Lesson 1 →
 						</button>
-					</article>
-					<button
-						className="build"
-						disabled={s.level >= 3}
-						onClick={() => open('Build')}
-					>
-						<Hammer /> {upgrades[s.level] || 'Village complete'} ·{' '}
-						{s.level < 3 ? s.wood + '/2 timber' : '3/3'}
-					</button>
-					<small>
-						{saved
-							? 'Saved on this device'
-							: 'Storage unavailable · session only'}
-					</small>
-				</aside>
-			</section>
+						<div className="stores">
+							{goods.map(([key, Icon]) => (
+								<div key={key}>
+									<Icon />
+									{s[key]}
+									<small>{key === 'wood' ? 'timber' : key}</small>
+								</div>
+							))}
+						</div>
+						<article>
+							<small>Judean hills · {s.meals} meals shared</small>
+							<h2>
+								{next === 'Build'
+									? upgrades[s.level]
+									: s.bread
+										? 'Bread for the family'
+										: 'The household table'}
+							</h2>
+							<p>{descriptions[next]}.</p>
+							<button className="primary" onClick={() => open(next)}>
+								{next === 'Build'
+									? 'Build ' + upgrades[s.level]
+									: 'Visit ' + next}{' '}
+								→
+							</button>
+						</article>
+						<button
+							className="build"
+							disabled={s.level >= 3}
+							onClick={() => open('Build')}
+						>
+							<Hammer /> {upgrades[s.level] || 'Village complete'} ·{' '}
+							{s.level < 3 ? s.wood + '/2 timber' : '3/3'}
+						</button>
+						<small>
+							{saved
+								? 'Saved on this device'
+								: 'Storage unavailable · session only'}
+						</small>
+					</aside>
+				</section>
+			)}
 			<dialog
 				ref={dialog}
 				onClose={() => {
 					visit(null)
-					window.speechSynthesis?.cancel()
+					stop()
 				}}
 				className={place === 'Market' ? 'merchant' : ''}
 			>
@@ -349,7 +399,7 @@ export default function Village({
 								))}
 							</div>
 							<p role="status">
-								{note}{' '}
+								{issue} {note}{' '}
 								{hint && (
 									<b>
 										{target.he} · {target.en}

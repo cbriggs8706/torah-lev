@@ -224,3 +224,9 @@ Generated from tracked App Router page and handler entry points. Route groups ar
 - `/api/vocab-entries/[id]`
 - `/api/vocab-media-upload`
 - `/api/vocab-relations`
+
+### Eretz farm · feat/eretz after d91b2571
+
+Guest /he/eretz, Aleph with Beth Lesson 1, 390×844 touch Chromium. Previously the guest Listen control used speech synthesis. The farm now plays the six bundled recordings (IDs 15–20). Browser playback events matched all six MP3s on the compiled preview. Replay, wrong choice, hint, six care actions, return, reload with 2 wool and 1 wheat, and muted text mode passed. No database writes. The sheep recording replaces a prompt for wool, which lacked a matching recording.
+
+Passed node_modules/.bin/tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with local font substitutes. Existing project type errors remain outside Eretz. Next verify perceived volume on iPhone and signed-in lesson recordings with staged course data.
