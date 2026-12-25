@@ -117,7 +117,7 @@ export default async function RootLayout({
 					<Analytics />
 				</head>
 				<body
-					className={`${font.className} ${frank.variable}  ${tinos.variable} ${cardo.variable} ${rashi.variable} ${suez.variable} ${garamond.variable} ${eczar.variable} ${manslava.variable} ${alegreya.variable} ${montecarlo.variable} ${maguntia.variable} ${reeniebeanie.variable}`}
+					className={`${font.variable} font-nunito ${frank.variable}  ${tinos.variable} ${cardo.variable} ${rashi.variable} ${suez.variable} ${garamond.variable} ${eczar.variable} ${manslava.variable} ${alegreya.variable} ${montecarlo.variable} ${maguntia.variable} ${reeniebeanie.variable}`}
 				>
 					<Toaster />
 					<ExitModal />

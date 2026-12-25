@@ -119,6 +119,15 @@ body,
 	}
 }
 
+/* Only Hebrew glyphs use Tinos, including in mixed-language labels. */
+@font-face {
+	font-family: 'Eretz Tinos';
+	src: url('/eretz/tinos-hebrew-regular.woff2') format('woff2');
+	font-weight: 400;
+	font-display: swap;
+	unicode-range: U+0590-05FF, U+FB1D-FB4F;
+}
+
 @font-face {
 	font-family: 'Eretz Tinos';
 	src: url('/eretz/tinos-hebrew.woff2') format('woff2');

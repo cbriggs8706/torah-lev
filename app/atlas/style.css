@@ -73,7 +73,7 @@
 .atlas small {
 	display: block;
 	font:
-		600 13px/1.5 var(--font-nunito),
+		600 13px/1.5 'Eretz Tinos', var(--font-nunito),
 		sans-serif;
 	color: #627475;
 }
@@ -610,7 +610,7 @@
 	font-weight: bold;
 }
 .atlas:has(.journey-key) .featured i {
-	font: 700 12px/19px sans-serif;
+	font: 700 12px/19px 'Eretz Tinos', sans-serif;
 	border-radius: 50%;
 	width: 19px;
 	background: #8e3019;
@@ -667,7 +667,7 @@
 	margin: 8px 0;
 }
 .atlas .pesukim sup {
-	font: 600 12px sans-serif;
+	font: 600 12px 'Eretz Tinos', sans-serif;
 	color: #835f27;
 }
 .atlas .journey-key bdi {
@@ -723,7 +723,7 @@
 }
 .atlas .readings select {
 	font:
-		600 14px var(--font-nunito),
+		600 14px 'Eretz Tinos', var(--font-nunito),
 		sans-serif;
 	min-width: 0;
 	background: #fffdf7;

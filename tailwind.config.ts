@@ -1,4 +1,5 @@
 import type { Config } from 'tailwindcss'
+import defaultTheme from 'tailwindcss/defaultTheme'
 
 const config = {
 	darkMode: ['class'],
@@ -29,11 +30,13 @@ const config = {
 				eczar: ['var(--font-eczar)', 'serif'],
 				manslava: ['var(--font-manslava)', 'serif'],
 				alegreya: ['var(--font-alegreya)', 'serif'],
-				nunito: ['var(--font-nunito)', 'serif'],
+				nunito: ["'Eretz Tinos'", 'var(--font-nunito)', 'sans-serif'],
+				sans: ["'Eretz Tinos'", ...defaultTheme.fontFamily.sans],
+				mono: ["'Eretz Tinos'", ...defaultTheme.fontFamily.mono],
 				montecarlo: ['var(--font-montecarlo)', 'serif'],
 				maguntia: ['var(--font-maguntia)', 'serif'],
 				reeniebeanie: ['var(--font-reeniebeanie)', 'serif'],
-				arial: ['Arial', 'sans-serif'],
+				arial: ["'Eretz Tinos'", 'Arial', 'sans-serif'],
 				times: ['"Times New Roman"', 'serif'],
 			},
 			colors: {

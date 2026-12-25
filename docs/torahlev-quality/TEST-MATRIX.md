@@ -279,3 +279,7 @@ Replaced the game’s explicit north-up English override with the atlas defaults
 ### Eretz • regional conversations
 
 Chromium at 390px visited all ten destinations with local guest fixtures. Tapped all 30 moving residents, replayed prompts, retried incorrect replies, completed both turns and confirmed each offer. Verified the inventory change at each stop. Also passed Jericho at 320px and Hebron at desktop width, plus a beginner handoff, lesson switch and missing-wool block. The build, scoped lint, 121 routes and 254 lesson tasks passed. Repository type checking still reports unrelated errors outside Eretz. Next verify recorded speech and moving targets on physical iOS.
+
+### TorahLev typography • Eretz preview
+
+Guest /he/eretz at da80dd33 rendered mixed English and pointed Hebrew in Liberation Serif because the preview substituted a shared font. Rebuilt with actual font files from Fontsource after clearing the preview webpack cache. Chromium at 390×800 and 1366×800 reported Nunito for default Latin and Tinos for Hebrew in default, Nunito, sans and Arial mixed labels. Inspected the desktop sidebar and mobile header. Build, layout/config lint, 14 atlas tests and 121 travel route pairs passed. Next verify pointed Hebrew on physical iOS. Keep local previews on real font files.
