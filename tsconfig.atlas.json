@@ -4,6 +4,7 @@
 	"include": [
 		"./app/atlas/**/*.ts*",
 		"./scripts/atlas/test.ts",
+		"./types/next-auth.d.ts",
 		"./next-env.d.ts"
 	]
 }

@@ -68,6 +68,16 @@ export const last = stages.length - 1
 export function featured(i: number) {
 	return (stages[i][5] ?? []).map((name) => sites.find((e) => e.name === name)!)
 }
+export function periodDate(i: number) {
+	return (
+		stages[i][4] ??
+		(i === migration
+			? 'Judges era'
+			: i === canaan
+				? '2488 AM'
+				: 'c. 2495–2502 AM')
+	)
+}
 export const chronologies = [{ id: 'narrative', stages }]
 export function year(n: number) {
 	if (!Number.isInteger(n) || !n) throw RangeError()

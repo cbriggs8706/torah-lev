@@ -183,3 +183,21 @@ test('timeline locations resolve and later periods hide inheritances', () => {
 		assert.ok(groups.every((e) => !visible(e, i, true, [])))
 	}
 })
+test('journeys advance cumulatively and reset between stories', () => {
+	for (const [name, first, lastStop, count] of [
+		['Avraham', 'Ur', 'Bethel', 4],
+		['Yetziat Mitzraim', 'Rameses', 'Jericho', 13],
+	] as const) {
+		const steps = stages.filter((s) => s[6] === name)
+		let previous: string[] = []
+		for (const stage of steps) {
+			const names = stage[5]!
+			assert.deepEqual(names.slice(0, previous.length), previous)
+			assert.equal(names[0], first)
+			assert.ok(stage[4])
+			previous = names
+		}
+		assert.equal(previous.length, count)
+		assert.equal(previous.at(-1), lastStop)
+	}
+})

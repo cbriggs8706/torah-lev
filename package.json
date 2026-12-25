@@ -94,6 +94,7 @@
 	"devDependencies": {
 		"@types/leaflet": "^1.9.23",
 		"@types/node": "^25.6.0",
+		"@types/pg": "^8.23.1",
 		"@types/react": "19.2.14",
 		"@types/react-dom": "19.2.3",
 		"@types/suncalc": "^1.9.2",

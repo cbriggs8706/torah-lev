@@ -3,7 +3,7 @@
 	--gold: #f0c77c;
 	--paper: #fffdf6;
 	--serif: var(--font-garamond), Georgia, serif;
-	position: fixed;
+	position: absolute;
 	inset: 0;
 	display: flex;
 	flex-direction: column;
@@ -16,7 +16,6 @@
 	:is(
 		button,
 		label,
-		.brand,
 		.lookup,
 		.controls,
 		.actions,
@@ -69,12 +68,7 @@
 	z-index: 2;
 	box-shadow: 0 1px 8px #29281821;
 }
-.atlas .brand {
-	font: bold 23px/1 var(--serif);
-	white-space: nowrap;
-	gap: 11px;
-	margin-right: auto;
-}
+
 .atlas small {
 	display: block;
 	font:
@@ -82,7 +76,6 @@
 		sans-serif;
 	color: #627475;
 }
-.atlas .brand small,
 .atlas .period small {
 	font-size: 11px;
 	letter-spacing: 2px;
@@ -416,7 +409,6 @@
 .atlas .track button[aria-current='true'] {
 	color: var(--gold);
 }
-.atlas.wide header .brand,
 .atlas.wide .credit {
 	display: none;
 }
@@ -437,9 +429,7 @@
 		gap: 5px;
 		padding: 9px;
 	}
-	.atlas .track button:nth-child(even) {
-		color: transparent;
-	}
+
 	.atlas .period select {
 		font-size: 19px;
 	}
@@ -457,9 +447,7 @@
 	.atlas header label:focus-within {
 		outline: 2px solid orange;
 	}
-	.atlas .brand span {
-		display: none;
-	}
+
 	.atlas .lookup {
 		width: auto;
 		flex: 1;
@@ -589,10 +577,56 @@
 	white-space: nowrap;
 }
 @media (max-width: 960px) {
-	.atlas .track button:not(:nth-child(6n + 1)) span {
-		display: none;
-	}
 	.atlas .period small {
 		letter-spacing: 0;
+	}
+}
+.atlas .track > div {
+	position: relative;
+	height: 22px;
+}
+.atlas .track button {
+	position: absolute;
+	white-space: nowrap;
+}
+.atlas .journey-key {
+	position: absolute;
+	z-index: 2;
+	left: 50%;
+	transform: translateX(-50%);
+	bottom: 22px;
+	font-size: 13px;
+	white-space: nowrap;
+	padding: 4px 12px;
+}
+.atlas .arrival {
+	background: #903817;
+	color: white;
+}
+.atlas .place.featured i {
+	font-weight: bold;
+}
+.atlas:has(.journey-key) .featured i {
+	font: 700 12px/19px sans-serif;
+	border-radius: 50%;
+	width: 19px;
+	background: #8e3019;
+	color: white;
+	text-shadow: none;
+	border: 1px solid white;
+}
+@media (max-width: 1023px) {
+	.atlas button.atlas-menu {
+		display: none;
+	}
+}
+@media (max-width: 1200px) {
+	.atlas .controls span {
+		display: none;
+	}
+}
+@media (max-width: 760px) {
+	.atlas .track button:nth-child(even) {
+		display: none;
 	}
 }

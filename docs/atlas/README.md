@@ -8,7 +8,9 @@ Choose **Layers → Biblical World** to see Egypt, the Nile, Canaan, Haran and A
 
 ## Reading the map
 
-The 25 stops run from Abraham’s family through Nehemiah. Choose a period to frame the featured locations in gold. Use the information button beside the period for scripture and a tappable list, including places too close to label separately. Dates are approximate conventional historical anchors. The earliest narratives are undated. Narrative themes overlap, especially during the Babylonian exile. The Persian period follows the Babylonian deportations. Regional anchors show geographic context only.
+The 40 stages run from Abraham’s family through Nehemiah. Choose a period to frame the featured locations in gold. Use the information button beside the period for scripture and a tappable list, including places too close to label separately. Dates are approximate conventional historical anchors. The early stages use traditional Jewish years from creation (AM, Seder Olam chronology), with broad periods for uncertain intervals. Later BC dates use conventional historical dating. These systems do not form one continuous scale. Playback advances by narrative stage.
+
+Start at Avraham in Ur or Leaving Egypt. Numbered stops accumulate as the story advances. The dark marker shows the current stop. Dashed segments connect selected textual locations in order, with no claim about the road, sea crossing, or exact encampments. Use the journey button for references and the ordered list. Mount Nebo represents the final Moab episode and Jericho marks the vicinity of the crossing. The atlas uses Torah Lev’s shared sidebar and mobile menu. Narrative themes overlap, especially during the Babylonian exile. The Persian period follows the Babylonian deportations. Regional anchors show geographic context only.
 
 [Slavery in Egypt](slavery.png) · [Persian rule](persia.png)
 
@@ -33,7 +35,8 @@ The public Next route lazy-loads Leaflet on the client. Map panes separate fallb
 The URL holds period, language, center and zoom, selected place or tribe, hidden IDs and seven layer flags in the order declared in model.ts. Ordinary visits and refreshes always start on Israel with pointed Hebrew. Tap a label to see English. Only links created by Share view carry the share=1 flag to restore another view on the first visit. Narrative stage indexes are zero-based, inclusive from the first displayed stage. The calendar model supports separately sourced inclusive intervals and signed civil years with no zero. No disputed calendar is selected or exposed. A future chronology needs a source and explicit mappings. Suggested next milestone is a reviewed boundary and language edition with higher resolution local relief before adding dated kingdoms.
 
 Run `pnpm test:atlas`, `pnpm exec tsc -p tsconfig.atlas.json`, and `pnpm exec eslint app/atlas scripts/atlas`. For browser checks run the app with a local test environment, install Playwright in a temporary prefix and run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/browser.js` with Chromium installed. Set ATLAS_URL to change the local origin. Run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/world-browser.js
-node scripts/atlas/periods-browser.js` for the regional preset, search and detail checks. The scripts capture the following views.
+node scripts/atlas/periods-browser.js
+node scripts/atlas/journeys-browser.js` for the regional preset, search and detail checks. The scripts capture the following views.
 
 [Zoomed desktop](zoom-desktop.png) · [Zoomed mobile](zoom-mobile.png) · [East-up desktop](east-desktop.png) · [East-up mobile](east-mobile.png) · [North-up desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
 

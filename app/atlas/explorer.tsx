@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
-import Link from 'next/link'
+import { SidebarTrigger } from '@/components/ui/sidebar'
 import L from 'leaflet'
 import {
-	Compass,
 	Search,
 	Layers,
 	Maximize,
@@ -40,6 +39,7 @@ import {
 	confidence,
 	stages,
 	featured,
+	periodDate,
 	migration,
 	last,
 	defaultStage,
@@ -234,19 +234,15 @@ export default function Explorer() {
 		open('')
 	}
 	return (
-		<main
+		<section
+			aria-label="Biblical atlas"
 			ref={root}
 			className={
 				'atlas ' + (full ? 'wide ' : '') + (measuring ? 'measuring' : '')
 			}
 		>
 			<header>
-				<Link className="brand" href="/" title="TorahLev home">
-					<Compass size={34} />
-					<span>
-						<small>TORAHLEV</small>Biblical Atlas
-					</span>
-				</Link>
+				<SidebarTrigger className="atlas-menu" />
 				<div className="lookup">
 					<Search size={18} />
 					<input
@@ -288,11 +284,12 @@ export default function Explorer() {
 				</button>
 			</header>
 			<section className="stage">
-				<div
-					className="ground"
-					ref={el}
-					aria-label="Map of the southern Levant"
-				/>
+				{stage[6] && (
+					<button className="journey-key paper" onClick={() => toggle('info')}>
+						{stage[6]} · Stop {featured(i).length} · Schematic
+					</button>
+				)}
+				<div className="ground" ref={el} aria-label="Biblical map" />
 				<div className="tools paper">
 					<button
 						title={east ? 'Switch to north up' : 'Switch to east up'}
@@ -507,22 +504,33 @@ export default function Explorer() {
 							<>
 								<h3>{stage[1]}</h3>
 								<small>
-									{stage[4]} {stage[2]}
+									{periodDate(i)} · {stage[2]}
 								</small>
 								<p>{stage[3]}</p>
-								{featured(i).map((site) => (
+								{stage[6] && (
+									<p>
+										{stage[6]} · Selected stops in biblical order. Dashed lines
+										are schematic. Locations and travel paths are uncertain.
+									</p>
+								)}
+
+								{featured(i).map((site, index) => (
 									<button
 										key={site.id}
 										className="linked-site"
 										onClick={() => reveal(site)}
 									>
+										{stage[6] && index + 1 + ' · '}
 										{label(site, lang, i)}
 									</button>
 								))}
 								<p>
-									Read in biblical sequence. Colored areas sketch inheritances,
-									not dated political borders or settlement. Towns provide
-									context across periods. Dan is labeled Laish before Judges 18.
+									AM dates follow traditional Jewish chronology (Seder Olam). BC
+									dates use conventional historical estimates. The slider
+									follows the narrative and intervals vary. Colored areas sketch
+									inheritances, not dated political borders or settlement. Towns
+									provide context across periods. Dan is labeled Laish before
+									Judges 18.
 								</p>
 								<p>
 									Sites adapted from{' '}
@@ -676,7 +684,7 @@ export default function Explorer() {
 					</button>
 					<div className="period">
 						<small>
-							{stage[4] ?? 'BIBLICAL SEQUENCE'} · {i + 1} / {stages.length}
+							{periodDate(i)} · {i + 1} / {stages.length}
 						</small>
 						<select
 							aria-label="Period"
@@ -732,36 +740,36 @@ export default function Explorer() {
 							onChange={(ev) => go(+ev.target.value)}
 						/>
 						<div>
-							{stages.map((s, j) => (
-								<button
-									title={stages[j][3]}
-									aria-current={i === j}
-									key={s[0]}
-									onClick={() => go(j)}
-								>
-									<span>
-										{
-											(
-												{
-													abraham: 'Abraham',
-													exodus: 'Exodus',
-													east: 'Jordan',
-													lots: 'Shiloh',
-													levi: 'Levi',
-													divided: 'Kingdoms',
-													fall: 'Fall',
-													persia: 'Persia',
-													nehemiah: 'Nehemiah',
-												} as Record<string, string>
-											)[s[0]]
-										}
-									</span>
-								</button>
-							))}
+							{stages.map((s, j) => {
+								const caption = (
+									{
+										ur: 'Avraham',
+										exodus: 'Exodus',
+										sinai: 'Sinai',
+										canaan: 'Canaan',
+										migration: 'Dan',
+										fall: 'Fall',
+										nehemiah: 'Nehemiah',
+									} as Record<string, string>
+								)[s[0]]
+								return (
+									caption && (
+										<button
+											style={{ left: (100 * j) / last + '%' }}
+											key={s[0]}
+											title={s[1]}
+											aria-current={i === j}
+											onClick={() => go(j)}
+										>
+											{caption}
+										</button>
+									)
+								)
+							})}
 						</div>
 					</div>
 				)}
 			</footer>
-		</main>
+		</section>
 	)
 }

@@ -8,6 +8,7 @@ import water from './water.json'
 import {
 	visible,
 	featured,
+	stages,
 	migration,
 	canaan,
 	groups,
@@ -141,7 +142,11 @@ export function createMap(
 		const points = featured(i).map((e) => coord(e.xy))
 		if (!points.length) return reset()
 		map.fitBounds(L.latLngBounds(points), {
-			padding: [54, 48],
+			paddingTopLeft: [52, Math.min(60, map.getSize().y / 5)],
+			paddingBottomRight: [
+				stages[i][6] ? 108 : 68,
+				Math.min(83, map.getSize().y / 4),
+			],
 			maxZoom: 10.5,
 			animate: false,
 		})
@@ -247,7 +252,7 @@ export function createMap(
 				node,
 				dot,
 				title,
-				priority: style.includes('chosen'),
+				priority: style.includes('chosen') || style.includes('arrival'),
 			})
 		}
 
@@ -259,7 +264,15 @@ export function createMap(
 				h: c.node.offsetHeight + 4,
 			}))
 			sample.remove()
+			const tools = el.parentElement?.querySelector<HTMLElement>('.tools')
 			const occupied: number[][] = []
+			if (stages[i][6] && tools)
+				occupied.push([
+					tools.offsetLeft + tools.offsetWidth / 2,
+					tools.offsetTop + tools.offsetHeight / 2,
+					tools.offsetWidth + 8,
+					tools.offsetHeight + 8,
+				])
 			// Give selections and tribal names first choice, then fit cities around them.
 			measured.sort((a, b) => Number(b.priority) - Number(a.priority))
 			for (const { e, xy, p, node, dot, title, priority, w, h } of measured) {
@@ -347,9 +360,33 @@ export function createMap(
 				selected.kind === 'Region' ? '' : '●',
 			)
 		const highlights = featured(i)
+		const journey = stages[i][6]
+		if (journey && highlights.length > 1) {
+			const points = highlights.map((e) => coord(e.xy))
+			const options = { pane: 'water', interactive: false }
+			L.polyline(points, {
+				...options,
+				color: '#fff9e7',
+				opacity: 0.9,
+				weight: 6,
+			}).addTo(labels)
+			L.polyline(points, {
+				...options,
+				className: 'journey-line',
+				color: '#9c391d',
+				weight: 3,
+				dashArray: '7 6',
+			}).addTo(labels)
+		}
+		if (journey) highlights.reverse()
 		for (const e of highlights)
 			if (e !== selected && on(e.kind === 'City' ? 1 : 2))
-				mark(e, e.xy, 'featured', '●')
+				mark(
+					e,
+					e.xy,
+					journey && e === highlights[0] ? 'featured arrival' : 'featured',
+					journey ? String(highlights.length - highlights.indexOf(e)) : '●',
+				)
 		const context = sites.filter(
 			(e) => e !== selected && !highlights.includes(e),
 		)
