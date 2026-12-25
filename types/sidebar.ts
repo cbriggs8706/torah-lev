@@ -44,6 +44,7 @@ export type SidebarTranslationKey =
 	| 'nav.tanakhBooks'
 	| 'nav.stories'
 	| 'nav.scripture'
+	| 'nav.atlas'
 	| 'nav.verbs'
 	| 'nav.speedQuiz'
 	| 'nav.scramble'

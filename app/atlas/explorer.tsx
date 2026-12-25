@@ -1,0 +1,705 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import Image from 'next/image'
+import Link from 'next/link'
+import L from 'leaflet'
+import {
+	Compass,
+	Search,
+	Layers,
+	Maximize,
+	Minimize,
+	X,
+	ChevronDown,
+	ChevronUp,
+	Plus,
+	Minus,
+	LocateFixed,
+	Ruler,
+	Play,
+	Pause,
+	SkipBack,
+	SkipForward,
+	RotateCcw,
+	Languages,
+	BookOpen,
+	Map as MapIcon,
+	Check,
+	Share2,
+} from 'lucide-react'
+import { createMap } from './map'
+import {
+	neighbors,
+	initial,
+	groups,
+	sites,
+	associated,
+	related,
+	levi,
+	refuge,
+	confidence,
+	stages,
+	next,
+	languages,
+	layers,
+	search,
+	vocabulary,
+	type Entry,
+} from './model'
+import 'leaflet/dist/leaflet.css'
+import './style.css'
+
+function defaults(n: number) {
+	return '1111' + (n >= 7 ? '1' : '0') + (n >= 6 ? '1' : '0') + '0'
+}
+type Panel = 'search' | 'legend' | 'layers' | 'info' | 'entry' | ''
+function Badge({ e }: { e: Entry }) {
+	return (
+		<Image src={'/tribes/' + e.id + '.svg'} width={25} height={25} alt="" />
+	)
+}
+export default function Explorer() {
+	const [start] = useState(() => {
+		try {
+			return initial(
+				location.search,
+				localStorage.getItem('atlas.language') || '',
+			)
+		} catch {
+			return initial(location.search)
+		}
+	})
+	const [i, period] = useState(start.i),
+		[lang, language] = useState(start.lang),
+		[selected, pick] = useState(start.selected)
+	const [hidden, hide] = useState(start.hidden),
+		[bits, setBits] = useState(() =>
+			new URLSearchParams(location.search).has('layers')
+				? start.bits
+				: defaults(start.i),
+		)
+	const [query, type] = useState(''),
+		[panel, open] = useState<Panel>(
+			selected ? 'entry' : window.innerWidth > 960 ? 'legend' : '',
+		)
+	const [collapsed, collapse] = useState(false),
+		[playing, play] = useState(false),
+		[speed, rate] = useState(1),
+		[full, expand] = useState(false)
+	const [measuring, measure] = useState(false),
+		[distance, read] = useState(''),
+		[shared, share] = useState('')
+	const root = useRef<HTMLElement>(null),
+		el = useRef<HTMLDivElement>(null),
+		engine = useRef<ReturnType<typeof createMap> | null>(null)
+	const [view, move] = useState('')
+
+	function choose(e: Entry) {
+		pick(e)
+		open('entry')
+		measure(false)
+	}
+	const go = useCallback((n: number) => {
+		period(n)
+		setBits((b) => b.slice(0, 4) + defaults(n).slice(4, 6) + b[6])
+		if (n === 8) play(false)
+	}, [])
+	function toggle(p: Panel) {
+		open(panel === p ? '' : p)
+	}
+	function layer(n: number, on: boolean) {
+		setBits((b) => b.slice(0, n) + Number(on) + b.slice(n + 1))
+	}
+	function reveal(e: Entry) {
+		if (e.kind === 'Tribe') {
+			hide((h) => h.filter((k) => !related(e.id, k)))
+			layer(e.id === 'levi' ? 4 : 0, true)
+		}
+		choose(e)
+		if (e.from <= i) engine.current?.focus(e)
+	}
+	useEffect(() => {
+		const api = createMap(el.current!, choose)
+		engine.current = api
+		const { map } = api
+		const update = () => {
+			const { lat, lng } = map.getCenter()
+			move([lat.toFixed(5), lng.toFixed(5), map.getZoom().toFixed(1)].join(','))
+		}
+		map.on('moveend resize', update)
+		if (start.view) map.setView([start.view.lat, start.view.lng], start.view.z)
+		else {
+			api.reset()
+			if (start.selected && start.selected.from <= start.i)
+				api.focus(start.selected)
+		}
+		const resize = new ResizeObserver(() => map.invalidateSize())
+		resize.observe(el.current!)
+		function fullscreen() {
+			expand(!!document.fullscreenElement)
+		}
+		function key(e: KeyboardEvent) {
+			if (e.key === 'Escape') {
+				open('')
+				pick(undefined)
+				measure(false)
+				expand(false)
+			}
+		}
+		document.addEventListener('fullscreenchange', fullscreen)
+		document.addEventListener('keydown', key)
+		return () => {
+			resize.disconnect()
+			map.remove()
+			engine.current = null
+			document.removeEventListener('fullscreenchange', fullscreen)
+			document.removeEventListener('keydown', key)
+		}
+	}, [start])
+	useEffect(() => {
+		if (!view) return
+		engine.current?.draw(i, lang, bits, hidden, selected)
+		const q = new URLSearchParams({
+			period: stages[i][0],
+			lang,
+			view,
+			layers: bits,
+		})
+		if (selected)
+			q.set(selected.kind === 'Tribe' ? 'tribe' : 'place', selected.id)
+		if (hidden.length) q.set('hide', hidden.join(','))
+		history.replaceState(history.state, '', '?' + q)
+		try {
+			localStorage.setItem('atlas.language', lang)
+		} catch {}
+	}, [view, i, lang, bits, selected, hidden])
+	useEffect(() => {
+		if (!playing) return
+		const timer = setTimeout(() => go(next(i)), 3000 / speed)
+		return () => clearTimeout(timer)
+	}, [playing, i, speed, go])
+	useEffect(() => {
+		if (!measuring) return
+		const map = engine.current!.map
+		const line = L.polyline([], {
+			color: '#173f40',
+			pane: 'water',
+			interactive: false,
+		}).addTo(map)
+		let last: L.LatLng | undefined,
+			total = 0
+		function add(e: L.LeafletMouseEvent) {
+			if (last) total += last.distanceTo(e.latlng)
+			last = e.latlng
+			line.addLatLng(last)
+			read((total / 1000).toFixed(1) + ' km')
+		}
+		read('Tap two or more points')
+		map.on('click', add)
+		return () => {
+			map.off('click', add)
+			line.remove()
+		}
+	}, [measuring])
+	async function fullscreen() {
+		if (document.fullscreenElement) await document.exitFullscreen()
+		else if (full) expand(false)
+		else
+			try {
+				await root.current!.requestFullscreen()
+			} catch {
+				expand(true)
+			}
+	}
+	const stage = stages[i],
+		e = selected
+	const art = e?.kind === 'Tribe'
+	const matches = search(query)
+	const close = () => {
+		if (panel === 'entry') pick(undefined)
+		open('')
+	}
+	return (
+		<main
+			ref={root}
+			className={
+				'atlas ' + (full ? 'wide ' : '') + (measuring ? 'measuring' : '')
+			}
+		>
+			<header>
+				<Link className="brand" href="/" title="TorahLev home">
+					<Compass size={34} />
+					<span>
+						<small>TORAHLEV</small>Biblical Atlas
+					</span>
+				</Link>
+				<div className="lookup">
+					<Search size={18} />
+					<input
+						aria-label="Search atlas"
+						placeholder="Search places and tribes"
+						dir="auto"
+						value={query}
+						onFocus={() => open('search')}
+						onClick={() => open('search')}
+						onChange={(ev) => {
+							type(ev.target.value)
+							open('search')
+						}}
+						onKeyDown={(ev) => {
+							if (ev.key === 'Enter' && matches.length) reveal(matches[0])
+						}}
+					/>
+				</div>
+				<label title="Label language">
+					<Languages size={19} />
+					<select
+						aria-label="Label language"
+						value={lang}
+						onChange={(ev) => language(ev.target.value)}
+					>
+						{Object.entries(languages).map(([id, text]) => (
+							<option key={id} value={id}>
+								{text}
+							</option>
+						))}
+					</select>
+				</label>
+				<button title="Layers" onClick={() => toggle('layers')}>
+					<Layers size={19} />
+					<span>Layers</span>
+				</button>
+				<button title="Full screen" onClick={fullscreen}>
+					{full ? <Minimize /> : <Maximize />}
+				</button>
+			</header>
+			<section className="stage">
+				<div
+					className="ground"
+					ref={el}
+					aria-label="Map of the southern Levant"
+				/>
+				<div className="tools paper">
+					<button title="Zoom in" onClick={() => engine.current?.map.zoomIn(1)}>
+						<Plus />
+					</button>
+					<button
+						title="Zoom out"
+						onClick={() => engine.current?.map.zoomOut(1)}
+					>
+						<Minus />
+					</button>
+					<button
+						title="Reset view · north up"
+						onClick={() => engine.current?.reset()}
+					>
+						<LocateFixed />
+					</button>
+					<button
+						title="Measure distance"
+						aria-pressed={measuring}
+						onClick={() => measure(!measuring)}
+					>
+						<Ruler />
+					</button>
+					<button
+						title="Share view"
+						onClick={async () => {
+							try {
+								await navigator.clipboard.writeText(location.href)
+								share('Link copied')
+							} catch {
+								share('Copy the address bar link')
+							}
+							setTimeout(() => share(''), 2200)
+						}}
+					>
+						<Share2 />
+					</button>
+					<button
+						title="Atlas guide and sources"
+						onClick={() => toggle('info')}
+					>
+						<BookOpen />
+					</button>
+				</div>
+				{(measuring || shared) && (
+					<output className="paper">{shared || distance}</output>
+				)}
+				{panel !== 'legend' && (
+					<button
+						className="legendBtn paper"
+						title="Tribal legend"
+						onClick={() => toggle('legend')}
+					>
+						<MapIcon size={18} />
+						Tribes
+					</button>
+				)}
+				{selected && panel !== 'entry' && (
+					<button className="clear paper" onClick={() => pick(undefined)}>
+						Clear selection <X size={16} />
+					</button>
+				)}
+				{panel && (
+					<aside key={panel + selected?.id} className={'paper ' + panel}>
+						<div className="heading">
+							<h2>
+								{
+									{
+										entry: art ? 'Tribe' : 'Gazetteer',
+										search: 'Search results',
+										legend: 'Tribal allotments',
+										info: 'Atlas guide',
+										layers: 'Map layers',
+									}[panel]
+								}
+							</h2>
+							<button title="Close" onClick={close}>
+								<X size={18} />
+							</button>
+						</div>
+						{panel === 'legend' && (
+							<>
+								<small>Joshua 13–21 · Approximate</small>
+								<div className="actions">
+									<button
+										onClick={() => {
+											hide([])
+											layer(0, true)
+											layer(4, true)
+										}}
+									>
+										Show all
+									</button>
+									<button
+										onClick={() => {
+											hide(groups.map((t) => t.id))
+											layer(4, false)
+										}}
+									>
+										Hide all
+									</button>
+								</div>
+								{groups.map((t) => (
+									<div className="row" key={t.id}>
+										<button
+											onClick={() => {
+												choose(t)
+												if (t.from <= i) {
+													hide(hidden.filter((k) => !related(t.id, k)))
+													layer(t.id === 'levi' ? 4 : 0, true)
+												}
+											}}
+										>
+											<Badge e={t} />
+											{t.name}
+											<bdi>{t.he}</bdi>
+										</button>
+										{t.id !== 'joseph' && (
+											<button
+												title={'Toggle ' + t.name}
+												aria-pressed={
+													!hidden.includes(t.id) &&
+													bits[t.id === 'levi' ? 4 : 0] === '1'
+												}
+												onClick={() => {
+													const show =
+														hidden.includes(t.id) ||
+														bits[t.id === 'levi' ? 4 : 0] === '0'
+													if (show) layer(t.id === 'levi' ? 4 : 0, true)
+													hide(
+														show
+															? hidden.filter((k) => k !== t.id)
+															: [...hidden, t.id],
+													)
+												}}
+											>
+												<span style={{ background: t.color }}>
+													{!hidden.includes(t.id) &&
+														bits[t.id === 'levi' ? 4 : 0] === '1' && (
+															<Check size={14} />
+														)}
+												</span>
+											</button>
+										)}
+									</div>
+								))}
+							</>
+						)}
+						{panel === 'layers' && (
+							<>
+								{layers.map((title, n) => (
+									<label key={title}>
+										<input
+											type="checkbox"
+											checked={bits[n] === '1'}
+											onChange={(ev) => layer(n, ev.target.checked)}
+										/>
+										{title}
+									</label>
+								))}
+								<p>✦ Levitical town · ◆ Refuge · ? Disputed city</p>
+								<button onClick={() => engine.current?.reset()}>
+									Promised Land
+								</button>
+								<button
+									onClick={() =>
+										engine.current?.map.setView(
+											[32, 35],
+											window.innerWidth < 900 ? 6 : 7.4,
+										)
+									}
+								>
+									Wider Levant
+								</button>
+							</>
+						)}
+						{panel === 'search' && (
+							<>
+								{!matches.length && <p>No matching places or tribes.</p>}
+								{matches.map((t) => (
+									<button
+										className="result"
+										key={t.kind + t.id}
+										onClick={() => reveal(t)}
+									>
+										<span>
+											{t.name}
+											<small>{t.kind}</small>
+										</span>
+										<bdi>{t.he}</bdi>
+									</button>
+								))}
+							</>
+						)}
+						{panel === 'info' && (
+							<>
+								<h3>{stage[1]}</h3>
+								<p>{stage[3]}</p>
+								<p>
+									Read in biblical sequence. Colored areas sketch inheritances,
+									not dated political borders or settlement. Towns provide
+									context across periods. Dan is labeled Laish before Judges 18.
+								</p>
+								<p>
+									Sites adapted from{' '}
+									<a href="https://www.openbible.info/geo/">OpenBible.info</a>{' '}
+									(CC BY 4.0). Natural Earth coast and shaded relief. Modern
+									terrain, generalized waterways. Names and boundaries await
+									review.
+								</p>
+								<h3>Map vocabulary</h3>
+								{vocabulary.map((v) => (
+									<p key={v}>
+										<bdi>{v.split(' ')[0]}</bdi> · {v.split(' ')[1]}
+									</p>
+								))}
+							</>
+						)}
+						{panel === 'entry' && e && (
+							<>
+								{art && <Badge e={e} />}
+								<h1 dir="rtl">{e.he}</h1>
+								<h3>{e.name}</h3>
+								<small>
+									{e.latin} · {e.kind}
+									{e.alias ? ' · ' + e.alias : ''}
+								</small>
+								{e.from > i && (
+									<button
+										className="primary"
+										onClick={() => {
+											go(e.from)
+											reveal(e)
+											engine.current?.focus(e)
+										}}
+									>
+										Available from {stages[e.from][1]} →
+									</button>
+								)}
+								<p>{e.note}</p>
+								{art && neighbors[e.id] && (
+									<small>Neighbors · {neighbors[e.id]}</small>
+								)}
+								{e.sites && (
+									<>
+										<p>
+											{e.name === 'Dan'
+												? 'Judges recounts how migrants from Dan renamed Laish. '
+												: ''}
+											{refuge.includes(e.name)
+												? 'One of six cities of refuge. '
+												: ''}
+											{levi.includes(e.name) ? 'A town assigned to Levi. ' : ''}
+											{e.name === 'Shiloh'
+												? 'The congregation gathered here to allot the remaining land. '
+												: ''}
+											{e.name === 'Jerusalem'
+												? 'The boundary between Judah and Benjamin passes the Jebusite city. '
+												: ''}
+											{e.name === 'Shechem'
+												? 'The town lies between Mount Ebal and Mount Gerizim. '
+												: ''}
+											The leading proposal places {e.name} at {e.sites[0].site},{' '}
+											{e.xy[1].toFixed(3)}° N, {e.xy[0].toFixed(3)}° E.
+										</p>
+										<strong>{confidence(e)} identification</strong>
+										{e.sites.slice(1).map((s) => (
+											<button
+												key={s.site}
+												onClick={() =>
+													engine.current?.focus({ ...e, xy: s.xy })
+												}
+											>
+												Alternative · {s.site} ↗
+											</button>
+										))}
+									</>
+								)}
+								<p>{e.refs.join(' · ')}</p>
+								{e.source && (
+									<a href={'https://www.openbible.info/geo/' + e.source}>
+										OpenBible.info ↗
+									</a>
+								)}
+								<div className="actions">
+									<button onClick={() => engine.current?.focus(e)}>
+										Zoom to {art ? 'area' : 'site'}
+									</button>
+									{art && (
+										<button
+											onClick={() => {
+												hide(
+													groups
+														.filter((t) => !related(e.id, t.id))
+														.map((t) => t.id),
+												)
+												layer(0, true)
+												layer(4, e.id === 'levi')
+											}}
+										>
+											Isolate
+										</button>
+									)}
+								</div>
+								<div className="links">
+									{(art
+										? sites.filter((s) => associated(e.id, s))
+										: groups.filter(
+												(t) => associated(t.id, e) && t.id !== 'joseph',
+											)
+									).map((t) => (
+										<button key={t.id} onClick={() => reveal(t)}>
+											{t.name}
+										</button>
+									))}
+								</div>
+							</>
+						)}
+					</aside>
+				)}
+				<div className="credit">Natural Earth · OpenBible.info CC BY 4.0</div>
+			</section>
+			<footer>
+				<div className="controls">
+					<button
+						title="Previous stage"
+						disabled={!i}
+						onClick={() => go(i - 1)}
+					>
+						<SkipBack />
+					</button>
+					<button
+						className="play"
+						title={playing ? 'Pause' : 'Play'}
+						disabled={i === 8}
+						onClick={() => play(!playing)}
+					>
+						{playing ? <Pause /> : <Play />}
+					</button>
+					<button
+						title="Next stage"
+						disabled={i === 8}
+						onClick={() => go(next(i))}
+					>
+						<SkipForward />
+					</button>
+					<div className="period">
+						<small>BIBLICAL SEQUENCE · {i + 1} / 9</small>
+						<select
+							aria-label="Period"
+							title={stage[3]}
+							value={i}
+							onChange={(ev) => go(+ev.target.value)}
+						>
+							{stages.map((s, j) => (
+								<option value={j} key={s[0]}>
+									{s[1]}
+								</option>
+							))}
+						</select>
+					</div>
+					<span>{stage[2]} · Approximate reconstruction</span>
+					<select
+						title="Playback speed"
+						value={speed}
+						onChange={(ev) => rate(+ev.target.value)}
+					>
+						{[0.5, 1, 2, 4].map((n) => (
+							<option key={n} value={n}>
+								{n}×
+							</option>
+						))}
+					</select>
+					<button
+						title="Reset period"
+						onClick={() => {
+							go(5)
+							play(false)
+						}}
+					>
+						<RotateCcw />
+					</button>
+					<button title="Toggle timeline" onClick={() => collapse(!collapsed)}>
+						{collapsed ? <ChevronUp /> : <ChevronDown />}
+					</button>
+				</div>
+				{!collapsed && (
+					<div className="track">
+						<input
+							aria-label="Biblical sequence"
+							aria-valuetext={stage[1]}
+							type="range"
+							min="0"
+							max="8"
+							value={i}
+							onChange={(ev) => go(+ev.target.value)}
+						/>
+						<div>
+							{[
+								'Canaan',
+								'Transjordan',
+								'Judah',
+								'Joseph',
+								'Shiloh',
+								'Allotments',
+								'Refuge',
+								'Levi',
+								'Migration',
+							].map((s, j) => (
+								<button
+									title={stages[j][3]}
+									aria-current={i === j}
+									key={s}
+									onClick={() => go(j)}
+								>
+									{s}
+								</button>
+							))}
+						</div>
+					</div>
+				)}
+			</footer>
+		</main>
+	)
+}

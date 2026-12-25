@@ -1,5 +1,8 @@
 import {
 	BookAudio,
+	BookOpen,
+	BookDashed,
+	Map as MapIcon,
 	Brain,
 	HeartHandshake,
 	Library,
@@ -245,6 +248,14 @@ export function buildSidebarSections({
 			},
 		)
 	}
+
+	toolItems.push({
+		key: 'atlas',
+		label: localize(resolvedLocale, 'nav.atlas'),
+		href: '/atlas',
+		iconSrc: '/world-map-svgrepo-com.svg',
+		icon: MapIcon,
+	})
 
 	return [
 		studyItems.length

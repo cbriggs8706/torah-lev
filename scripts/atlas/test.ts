@@ -1,0 +1,132 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import {
+	atYear,
+	normalize,
+	search,
+	sites,
+	groups,
+	entries,
+	visible,
+	related,
+	associated,
+	initial,
+	stages,
+	next,
+	year,
+	label,
+	refuge,
+	levi,
+} from '../../app/atlas/model'
+import borders from '../../app/atlas/borders.json'
+test('Hebrew marks, Latin names, aliases and mixed search', () => {
+	assert.equal(normalize('שְׁכֶ֑ם'), 'שכם')
+	for (const q of [
+		'ירושלים',
+		'יְרוּשָׁלַיִם',
+		'Jerusalem',
+		'Yerushalayim',
+		'Judah',
+		'יהודה',
+		'Shechem',
+		'שכם',
+		'Laish',
+		'Dan',
+	])
+		assert.ok(search(q).length, q)
+	assert.equal(search('Laish')[0].id, 'dan')
+})
+test('stable ids and data integrity', () => {
+	assert.equal(new Set(entries.map((e) => e.kind + e.id)).size, entries.length)
+	for (const e of entries) {
+		assert.ok(
+			e.he !== normalize(e.he) &&
+				e.refs.length &&
+				e.from >= 0 &&
+				e.from < stages.length,
+			e.id,
+		)
+		for (const t of e.tribes) assert.ok(groups.some((g) => g.id === t))
+		for (const site of e.sites || []) {
+			const [x, y] = site.xy
+			assert.ok(x >= 26 && x <= 45 && y >= 24 && y <= 40, e.id)
+			assert.ok(e.source)
+		}
+	}
+	for (const f of borders.features) {
+		const ring = f.geometry.coordinates[0]
+		assert.deepEqual(ring[0], ring.at(-1))
+		assert.ok(ring.every(([x, y]) => x > 34 && x < 37 && y > 30 && y < 34))
+		assert.ok(groups.some((g) => g.id === f.properties.id))
+	}
+})
+test('selection and inheritance sequence', () => {
+	const m = groups.find((t) => t.id === 'manasseh')!
+	assert.equal(borders.features.length, 13)
+	assert.equal(
+		borders.features.filter((f) => f.properties.id === m.id).length,
+		2,
+	)
+	assert.ok(
+		!visible(m, 0, true, []) &&
+			visible(m, 1, true, []) &&
+			!visible(m, 2, true, [], true) &&
+			visible(m, 3, true, [], true),
+	)
+	assert.ok(!visible(m, 5, false, []) && !visible(m, 5, true, [m.id]))
+	assert.ok(related('joseph', m.id) && related('joseph', 'ephraim'))
+	assert.ok(
+		associated(
+			'judah',
+			sites.find((e) => e.id === 'beersheba')!,
+		),
+	)
+	assert.equal(refuge.length, 6)
+	for (const name of levi)
+		assert.ok(
+			sites.some((s) => s.name === name),
+			name,
+		)
+	assert.ok(refuge.every((n) => levi.includes(n)))
+})
+test('language modes and later Dan', () => {
+	const d = search('Laish')[0]
+	assert.deepEqual(
+		['hebrew', 'plain', 'both', 'en', 'latin'].map((l) => label(d, l, 8)),
+		['דָּן', 'דן', 'דָּן\nDan', 'Dan', 'Dan'],
+	)
+	assert.equal(label(d, 'en', 7), 'Laish')
+})
+test('calendar notation and playback stop', () => {
+	assert.throws(() => year(0))
+	assert.equal(year(-1), '1 BC')
+	assert.equal(year(1), '1 AD')
+	assert.equal(next(7), 8)
+	assert.equal(next(8), 8)
+})
+test('shared state and bad values', () => {
+	const good = initial(
+		'?tribe=judah&lang=both&period=east&view=32,35,8&hide=gad',
+	)
+	assert.equal(good.i, 1)
+	assert.equal(good.selected?.name, 'Judah')
+	assert.equal(good.lang, 'both')
+	assert.equal(good.view?.z, 8)
+	assert.deepEqual(good.hidden, ['gad'])
+	assert.equal(initial('?place=shechem').selected?.name, 'Shechem')
+	assert.deepEqual(
+		initial('?view=1,2,3&period=bad&lang=constructor&layers=123&tribe=nope'),
+		initial(''),
+	)
+})
+test('calendar endpoints are inclusive and gaps stay empty', () => {
+	const calendar = {
+		id: 'test',
+		source: 'fixture',
+		intervals: [{ first: -2, last: 1, stage: 'test' }],
+	}
+	assert.equal(atYear(calendar, -2), 'test')
+	assert.equal(atYear(calendar, 1), 'test')
+	assert.equal(atYear(calendar, 2), undefined)
+	assert.throws(() => atYear(calendar, 0))
+})

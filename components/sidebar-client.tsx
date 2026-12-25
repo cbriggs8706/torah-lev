@@ -474,12 +474,7 @@ export default function SidebarClient({
 							)}
 						</>
 					)}
-					{/* <SidebarItem
-					label="Dev Roadmap"
-					href="/dev-roadmap"
-					iconSrc="/world-map-svgrepo-com.svg"
-					onClick={onItemClick}
-				/> */}
+					<SidebarItem label="Atlas" href="/atlas" iconSrc="/world-map-svgrepo-com.svg" onClick={onItemClick} />
 				</div>
 				<div className="p-4">
 					{isLoading && (

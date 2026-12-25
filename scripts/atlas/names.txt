@@ -1,0 +1,106 @@
+Jerusalem|יְרוּשָׁלַיִם|Yerushalayim|Benjamin Judah|Jebus
+Hebron|חֶבְרוֹן|Hevron|Judah|Kiriath-arba
+Shechem|שְׁכֶם|Shekhem|Ephraim
+Beersheba|בְּאֵר שֶׁבַע|Beer Sheva|Simeon Judah
+Jericho 1|יְרִיחוֹ|Yeriho|Benjamin
+Hazor 1|חָצוֹר|Hatsor|Naphtali
+Megiddo|מְגִדּוֹ|Megiddo|Manasseh
+Gaza|עַזָּה|Azzah|Judah
+Heshbon|חֶשְׁבּוֹן|Heshbon|Reuben Gad
+Tyre|צֹר|Tsor|Asher
+Joppa|יָפוֹ|Yafo|Dan
+Dan|דָּן|Dan|Dan|Laish
+Sidon|צִידוֹן|Tsidon|Asher
+Rabbah 1|רַבָּה|Rabbah
+Shiloh|שִׁלֹה|Shiloh|Ephraim
+Beth-shan|בֵּית שְׁאָן|Bet Shean|Manasseh
+Bethlehem 1|בֵּית לֶחֶם|Bet Lehem|Judah|Ephrath
+Bethel 1|בֵּית אֵל|Bet El|Benjamin Ephraim|Luz
+Ai 1|הָעַי|HaAy|Benjamin
+Gilgal 1|גִּלְגָּל|Gilgal|Benjamin
+Gibeon|גִּבְעוֹן|Givon|Benjamin
+Ramah 1|רָמָה|Ramah|Benjamin
+Mizpah 3|מִצְפָּה|Mitspah|Benjamin
+Gezer|גֶּזֶר|Gezer|Ephraim
+Lachish|לָכִישׁ|Lakhish|Judah
+Debir 1|דְּבִיר|Devir|Judah|Kiriath-sepher
+Libnah 1|לִבְנָה|Livnah|Judah
+Kiriath-jearim|קִרְיַת יְעָרִים|Kiryat Yearim|Judah
+Beth-shemesh 1|בֵּית שֶׁמֶשׁ|Bet Shemesh|Judah
+Ashkelon|אַשְׁקְלוֹן|Ashkelon|Judah
+Ashdod|אַשְׁדּוֹד|Ashdod|Judah
+Ekron|עֶקְרוֹן|Ekron|Dan Judah
+Gath 1|גַּת|Gat
+Dor|דֹּאר|Dor|Manasseh
+Taanach|תַּעְנַךְ|Taanakh|Manasseh
+Jezreel 2|יִזְרְעֶאל|Yizreel|Issachar
+Kedesh 1|קֶדֶשׁ|Kedesh|Naphtali
+Mahanaim|מַחֲנַיִם|Mahanayim|Gad
+Penuel|פְּנוּאֵל|Penuel|Gad|Peniel
+Ramoth-gilead|רָמֹת גִּלְעָד|Ramot Gilad|Gad
+Dibon 1|דִּיבוֹן|Divon|Reuben
+Aroer 1|עֲרוֹעֵר|Aroer|Reuben
+Bezer|בֶּצֶר|Betser|Reuben
+Golan|גּוֹלָן|Golan|Manasseh
+Mount Hermon|הַר חֶרְמוֹן|Har Hermon
+Mount Carmel|הַר הַכַּרְמֶל|Har HaKarmel
+Mount Ebal|הַר עֵיבָל|Har Eval
+Mount Gerizim|הַר גְּרִזִּים|Har Gerizzim
+Mount Tabor|הַר תָּבוֹר|Har Tavor
+Mount Gilboa|הַר הַגִּלְבֹּעַ|Har HaGilboa
+Mount Nebo|הַר נְבוֹ|Har Nevo
+Acco|עַכּוֹ|Akko|Asher|Acre
+Achzib 2|אַכְזִיב|Akhziv|Asher
+Aphek 2|אֲפֵק|Afek
+Arad|עֲרָד|Arad|Judah
+Engedi|עֵין גֶּדִי|En Gedi|Judah
+Ziklag|צִקְלַג|Tsiklag|Simeon Judah
+Hormah|חָרְמָה|Hormah|Simeon Judah
+Adullam|עֲדֻלָּם|Adullam|Judah
+Azekah|עֲזֵקָה|Azekah|Judah
+Mareshah|מָרֵשָׁה|Mareshah|Judah
+Socoh|שׂוֹכֹה|Sokho|Judah
+Tekoa|תְּקוֹעַ|Tekoa|Judah
+Ziph|זִיף|Zif|Judah
+Carmel|כַּרְמֶל|Karmel|Judah
+Maon|מָעוֹן|Maon|Judah
+Juttah|יֻטָּה|Yuttah|Judah
+Eshtemoa|אֶשְׁתְּמֹעַ|Eshtemoa|Judah
+Anathoth|עֲנָתוֹת|Anatot|Benjamin
+Geba|גֶּבַע|Geva|Benjamin
+Michmash|מִכְמָשׂ|Mikhmas|Benjamin
+Gibeah|גִּבְעָה|Givah|Benjamin
+Zorah|צָרְעָה|Tsorah|Dan
+Eshtaol|אֶשְׁתָּאוֹל|Eshtaol|Dan
+Aijalon|אַיָּלוֹן|Ayyalon|Dan
+Lod|לֹד|Lod|Benjamin
+Ono|אוֹנוֹ|Ono|Benjamin
+Timnah|תִּמְנָה|Timnah|Dan
+Upper Beth-horon|בֵּית חוֹרוֹן עֶלְיוֹן|Bet Horon Elyon|Ephraim
+Lower Beth-horon|בֵּית חוֹרוֹן תַּחְתּוֹן|Bet Horon Tahton|Ephraim
+Samaria|שֹׁמְרוֹן|Shomron|Manasseh
+Tirzah|תִּרְצָה|Tirtsah|Manasseh
+Dothan|דֹּתָן|Dotan|Manasseh
+Ibleam|יִבְלְעָם|Yivleam|Manasseh
+En-gannim 2|עֵין גַּנִּים|En Gannim|Issachar
+Shunem|שׁוּנֵם|Shunem|Issachar
+En-dor|עֵין דֹּר|En Dor|Manasseh
+Daberath|דָּבְרַת|Daverat|Issachar
+Kishion|קִשְׁיוֹן|Kishyon|Issachar
+Jokneam|יָקְנְעָם|Yokneam|Zebulun
+Gath-hepher|גַּת הַחֵפֶר|Gat HaHefer|Zebulun
+Hannathon|חַנָּתֹן|Hannaton|Zebulun
+Shimron|שִׁמְרוֹן|Shimron|Zebulun
+Chinnereth|כִּנֶּרֶת|Kinneret|Naphtali
+Abel-beth-maacah|אָבֵל בֵּית מַעֲכָה|Avel Bet Maakhah|Naphtali
+Rehob 3|רְחֹב|Rehov|Asher
+Medeba|מֵידְבָא|Medeva|Reuben
+Baal-meon|בַּעַל מְעוֹן|Baal Meon|Reuben
+Jahaz|יַהַץ|Yahats|Reuben
+Jazer|יַעְזֵר|Yazer|Gad
+Succoth|סֻכּוֹת|Sukkot|Gad
+Jabesh-gilead|יָבֵשׁ גִּלְעָד|Yavesh Gilad
+Edrei|אֶדְרֶעִי|Edrei|Manasseh
+Ashtaroth|עַשְׁתָּרוֹת|Ashtarot|Manasseh
+Salecah|סַלְכָה|Salkhah|Manasseh
+Damascus|דַּמֶּשֶׂק|Dammesek
