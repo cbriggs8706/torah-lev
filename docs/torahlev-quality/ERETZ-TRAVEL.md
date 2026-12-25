@@ -82,3 +82,9 @@ The precise road choices, supplier contracts, recipes, prices, settlement layout
 4. **Release checks.** Verify period and textual sources, pointed Hebrew and audio rights for every scored item. Test phone widths 320 and 390 plus desktop, interrupted journeys, Shabbat transitions, free return, tribe neutrality, and no effect on TorahLev access, hearts or lesson progress. Start with local saves. Keep shared projects playable solo until multiplayer is separately authorized.
 
 **Next executable milestone** • Prototype the two-seas journey with an existing Lesson 20 save. Check whether a student can distinguish the two waters, explain the barter and feed the household without an English walkthrough.
+
+### Regional residents
+
+Each of the ten stops outside Bethlehem has three fictional residents. Tap a moving figure or the matching name beneath the scene. Each offers two practice turns drawn from recorded Aleph with Beth vocabulary. The English help opens automatically for material beyond the selected lesson. The first resident handles the local offer and the other two can introduce them. Practice is optional and never changes inventory. The existing Hebrew trade challenge and explicit confirmation still govern each exchange. Shepherd camp retains its one-time pack upgrade.
+
+Next check with a beginning student whether they can find the supplier and complete the two-seas journey using the recordings and optional hints. Review the contextual prompts with a Hebrew teacher before release.

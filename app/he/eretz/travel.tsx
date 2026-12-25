@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Map as MapIcon, ArrowLeft, Volume2 } from 'lucide-react'
 
 import { Landscape } from './landscape'
-import { Worker } from './worker'
+import { Market, TradeButton } from './market'
 import { shuffled } from './curriculum'
 import type { Stock, Word } from './game'
 import {
@@ -38,40 +38,10 @@ const local: Record<string, string> = {
 	'Jordan ford': 'Help the travelers find the crossing.',
 	Beersheba: 'Earn wool by helping the herders at the well.',
 }
-const roles: Record<string, string> = {
-	'Shepherd camp': 'shepherd',
-	Beersheba: 'shepherd',
-	Jericho: 'potter',
-	Shiloh: 'potter',
-	Bethlehem: 'baker',
-	Shechem: 'baker',
-}
-export function Panorama({
-	town,
-	act,
-	label,
-}: {
-	town: string
-	act?: () => void
-	label?: string
-}) {
+export function Panorama({ town }: { town: string }) {
 	return (
 		<div className="panorama">
 			<Landscape town={town} />
-			{act && (
-				<>
-					<button
-						className="roadHost"
-						aria-label={'Speak to the guide at ' + town}
-						onClick={act}
-					>
-						<Worker role={roles[town] || 'farmer'} working />
-					</button>
-					<button className="roadLabel primary" onClick={act}>
-						{label} →
-					</button>
-				</>
-			)}
 		</div>
 	)
 }
@@ -195,10 +165,10 @@ export function Travel({
 		arrive(home)
 		leave()
 	}
-	function localTask() {
-		if (town === goal) study()
-		else if (deal && exchange(s, deal) !== s) trade(deal)
-		else choose(goal)
+	function startTrade(o: Offer) {
+		stop()
+		trade(o)
+		document.querySelector('.eretzScroll')?.scrollTo(0, 0)
 	}
 	const scene = next || town
 	const question = job?.question || (next ? crossing(next, n) : null)
@@ -233,17 +203,24 @@ export function Travel({
 					Map
 				</button>
 			</div>
-			<Panorama
-				town={scene}
-				act={question || receipt ? undefined : localTask}
-				label={
-					town === goal
-						? 'Lesson ' + n
-						: deal && exchange(s, deal) !== s
-							? 'Help here'
-							: 'To ' + goal
-				}
-			/>
+			{!question && !receipt && town !== home ? (
+				<Market
+					key={town}
+					town={town}
+					n={n}
+					words={words}
+					play={play}
+					stop={stop}
+					issue={issue}
+					sound={sound}
+					s={s}
+					deal={deal}
+					trade={startTrade}
+					pick={pick}
+				/>
+			) : (
+				<Panorama town={scene} />
+			)}
 			{question ? (
 				<article>
 					<small>{job ? 'Local exchange' : [town, ...path].join(' → ')}</small>
@@ -293,47 +270,15 @@ export function Travel({
 				<>
 					<article>
 						<h2>{town}</h2>
-						<p>
-							{local[town]}
-							{!deal &&
-								town !== home &&
-								town !== 'Shepherd camp' &&
-								town !== 'Shiloh' &&
-								town !== 'Hebron' &&
-								' Select a later lesson to trade here.'}
-						</p>
-						{jobs.map((o) => {
-							const valid = exchange(s, o) !== s
-							const missing = Object.entries(o.cost).find(
-								([k, value]) => s[k as keyof Stock] < value,
-							)
-							return (
-								<div key={o.label}>
-									<button
-										className="primary"
-										disabled={!valid}
-										onClick={() => trade(o)}
-									>
-										{o.label}
-									</button>
-									{!valid && (
-										<small>
-											{missing
-												? 'Bring ' +
-													missing[1] +
-													' ' +
-													missing[0] +
-													(missing[0] === 'wool'
-														? ' from Flock or Beersheba'
-														: missing[0] === 'salt'
-															? ' from the Salt Sea'
-															: '')
-												: 'Unload goods at home first.'}
-										</small>
-									)}
-								</div>
-							)
-						})}
+						<p>{local[town]}</p>
+						{goal === town && (
+							<button className="primary" onClick={study}>
+								✦ Lesson {n} · {town} →
+							</button>
+						)}
+						{jobs.map((o) => (
+							<TradeButton key={o.label} s={s} o={o} trade={startTrade} />
+						))}
 						{goal !== town && (
 							<button onClick={() => choose(goal)}>
 								✦ Lesson {n} · Go to {goal} →

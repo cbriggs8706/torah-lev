@@ -51,20 +51,6 @@
 	width: 100%;
 	height: 100%;
 }
-.eretz .roadHost {
-	position: absolute;
-	left: 22%;
-	bottom: 16%;
-	height: 49%;
-	width: 20%;
-}
-.eretz .roadLabel {
-	position: absolute;
-	bottom: 14%;
-	right: 6%;
-	max-width: 48%;
-	box-shadow: 0 3px 8px #321a1266;
-}
 .eretz .mission .panorama {
 	aspect-ratio: auto;
 	height: clamp(80px, 16dvh, 140px);
@@ -88,4 +74,41 @@
 }
 .eretz .roadNav strong {
 	text-align: center;
+}
+.eretz .residentRow {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 5px;
+}
+.eretz .residentRow button {
+	display: grid;
+	background: #073c38;
+	border: 1px solid #dbb774;
+	color: #ffe093;
+	border-radius: 12px;
+	padding: 6px 2px;
+}
+.eretz .residentRow small {
+	color: #fff4dc;
+	line-height: 1.25;
+}
+.eretz .localChat article .roadNav button {
+	color: var(--ink);
+	text-decoration: underline;
+	width: auto;
+}
+.eretz .localChat article button {
+	white-space: normal;
+	min-height: 44px;
+}
+.eretz .localChat article b[lang='he'] {
+	font-size: 1.65rem;
+	line-height: 1.35;
+}
+.eretz .localChat .response {
+	display: grid;
+	gap: 4px;
+}
+.eretz .localChat article > button:disabled {
+	opacity: 1;
 }

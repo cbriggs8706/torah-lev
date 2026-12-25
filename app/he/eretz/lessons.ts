@@ -1,3 +1,4 @@
+import { locals, glosses } from './locals'
 import { roadIds } from './roads'
 import { south } from './south'
 import { hills } from './hills'
@@ -35,13 +36,21 @@ export const lessons: Lesson[] = specs.map(
 	}),
 )
 export const roadWords = Object.fromEntries(
-	roadIds.map((id) => {
+	[
+		...new Set([
+			...roadIds,
+			...Object.values(locals).flatMap((people) =>
+				people.flatMap((person) => person.turns.flat()),
+			),
+		]),
+	].map((id) => {
 		const w = entries.get(id)!
 		return [
 			id,
 			{
-				he: w.hebNiqqud,
-				en: w.eng,
+				he: w.hebNiqqud.normalize('NFKC').trim(),
+				lesson: Math.min(...w.lessons.map(Number).filter(Number.isFinite)),
+				en: glosses[id] || w.eng,
 				audio:
 					id === 21
 						? '/awb/awb1/peace hello shalom.mp3'

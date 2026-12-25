@@ -275,3 +275,7 @@ Before merge check a signed-in learner on iOS Safari with the sidebar in both lo
 ### Eretz • east-up Hebrew map
 
 Replaced the game’s explicit north-up English override with the atlas defaults. The game compass is fixed east-up. Guest Chromium at 320×720, 390×844 and 1366×820 verified Kinneret to the left of Beersheba (north is screen left), Hebrew serif markers and route names, the destination list, language switching, reopening, Hebron search and departure. The standalone atlas retained rotation. Webpack build, scoped lint, 14 atlas tests, 121 route pairs and 254 lesson task checks passed. Next verify the native Hebrew destination picker on iOS.
+
+### Eretz • regional conversations
+
+Chromium at 390px visited all ten destinations with local guest fixtures. Tapped all 30 moving residents, replayed prompts, retried incorrect replies, completed both turns and confirmed each offer. Verified the inventory change at each stop. Also passed Jericho at 320px and Hebron at desktop width, plus a beginner handoff, lesson switch and missing-wool block. The build, scoped lint, 121 routes and 254 lesson tasks passed. Repository type checking still reports unrelated errors outside Eretz. Next verify recorded speech and moving targets on physical iOS.

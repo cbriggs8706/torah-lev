@@ -1,5 +1,5 @@
 import { travelStock } from './roads'
-export type Word = { he: string; en: string; audio?: string }
+export type Word = { lesson?: number; he: string; en: string; audio?: string }
 export const basics: Word[] = [
 	{ he: 'חִטָּה', en: 'wheat' },
 	{ he: 'מַיִם', en: 'water' },

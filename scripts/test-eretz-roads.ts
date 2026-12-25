@@ -15,6 +15,7 @@ import {
 	workshops,
 	type Offer,
 } from '../app/he/eretz/roads'
+import { locals } from '../app/he/eretz/locals'
 import { roadWords } from '../app/he/eretz/lessons'
 import vocab from '../lib/data/vocab/awbVocab.json'
 
@@ -187,7 +188,23 @@ for (const from of towns) {
 		}
 	}
 }
-for (const id of roadIds) {
+const recorded = new Set(roadIds)
+for (const town of towns.filter((name) => name !== home)) {
+	const people = locals[town]
+	assert.equal(people.length, 3, town)
+	assert.equal(new Set(people.map((person) => person.name)).size, 3)
+	for (const person of people) {
+		assert(person.context && person.role && person.turns.length >= 2)
+		for (const [prompt, right, other] of person.turns) {
+			assert.notEqual(roadWords[right].he, roadWords[other].he)
+			for (const id of [prompt, right, other]) {
+				assert(roadWords[id].en.trim(), String(id))
+				recorded.add(id)
+			}
+		}
+	}
+}
+for (const id of recorded) {
 	const word = roadWords[id]
 	assert(word?.he.trim() && word.audio, String(id))
 	assert(statSync('public' + word.audio).size > 0)

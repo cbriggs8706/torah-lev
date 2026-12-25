@@ -159,18 +159,20 @@ export type Offer = {
 	gain: Goods
 	question: Question
 }
+export const opens: Record<string, number> = {
+	'Salt Sea': 22,
+	Kinneret: 27,
+	Shechem: 27,
+	'Jordan ford': 27,
+	Jericho: 14,
+	Bethel: 6,
+	'Shepherd camp': 1,
+	Beersheba: 2,
+	Shiloh: 36,
+	Hebron: 47,
+}
 export function offer(s: Stock, n: number): Offer | undefined {
 	const town = towns[s.town]
-	const opens: Record<string, number> = {
-		'Salt Sea': 22,
-		Kinneret: 27,
-		Shechem: 27,
-		'Jordan ford': 27,
-		Jericho: 14,
-		Bethel: 6,
-		'Shepherd camp': 1,
-		Beersheba: 2,
-	}
 	if (n < (opens[town] || 1)) return undefined
 	const make = (
 		label: string,
@@ -197,25 +199,21 @@ export function offer(s: Stock, n: number): Offer | undefined {
 				[189, 283, 196],
 			)
 		case 'Shiloh':
-			return n >= 36
-				? make(
-						'1 wheat → 1 oil',
-						{ wheat: 1 },
-						{ oil: 1 },
-						'Which jar holds oil?',
-						[525, 196, 283],
-					)
-				: undefined
+			return make(
+				'1 wheat → 1 oil',
+				{ wheat: 1 },
+				{ oil: 1 },
+				'Which jar holds oil?',
+				[525, 196, 283],
+			)
 		case 'Hebron':
-			return n >= 47
-				? make(
-						'1 water → 2 grapes',
-						{ water: 1 },
-						{ grapes: 2 },
-						'Which fruit will you dry for the journey?',
-						[691, 525, 380],
-					)
-				: undefined
+			return make(
+				'1 water → 2 grapes',
+				{ water: 1 },
+				{ grapes: 2 },
+				'Which fruit will you dry for the journey?',
+				[691, 525, 380],
+			)
 		case 'Shechem':
 			return make(
 				'1 wool → 1 cloth',
