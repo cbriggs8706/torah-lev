@@ -380,12 +380,6 @@
 	outline: 3px solid var(--ink);
 }
 
-@font-face {
-	font-family: 'Eretz Tinos';
-	src: url('/eretz/tinos-hebrew.woff2') format('woff2');
-	font-weight: 700;
-	font-display: swap;
-}
 .eretz [lang='he'] {
 	font:
 		700 var(--he-size, 28px)/1.45 'Eretz Tinos',

@@ -1,4 +1,5 @@
 .atlas {
+	font-family: 'Eretz Tinos', var(--font-nunito, sans-serif);
 	--ink: #173c3e;
 	--gold: #f0c77c;
 	--paper: #fffdf6;
@@ -223,7 +224,8 @@
 .atlas bdi,
 .atlas h1 {
 	font:
-		500 24px/1.3 var(--font-frank),
+		500 24px/1.3 'Eretz Tinos',
+		'Times New Roman',
 		serif;
 	margin-left: auto;
 }
@@ -286,7 +288,8 @@
 .atlas .place bdi {
 	display: block;
 	font:
-		600 1em/1.22 var(--font-frank),
+		600 1em/1.22 'Eretz Tinos',
+		'Times New Roman',
 		var(--serif);
 }
 .atlas .point.left {
@@ -657,7 +660,8 @@
 }
 .atlas .pesukim p[lang='he'] {
 	font:
-		normal 24px/1.65 var(--font-frank),
+		normal 24px/1.65 'Eretz Tinos',
+		'Times New Roman',
 		serif;
 	color: #253333;
 	margin: 8px 0;
@@ -739,4 +743,20 @@
 .atlas .readings a {
 	font-weight: 700;
 	color: #145b60;
+}
+
+.atlas .eastCompass {
+	display: grid;
+	place-items: center;
+	height: 40px;
+	font-weight: bold;
+}
+.atlas .ground .place bdi,
+.atlas .pesukim p[lang='he'] {
+	line-height: 1.45;
+}
+.atlas .readings select,
+.atlas .lookup input,
+.atlas .links button {
+	font-family: 'Eretz Tinos', var(--font-nunito, sans-serif);
 }

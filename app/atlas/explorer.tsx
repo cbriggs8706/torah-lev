@@ -70,9 +70,9 @@ function Badge({ e }: { e: Entry }) {
 	)
 }
 type Navigation = MapRoute & {
-	footer: React.ReactNode
+	footer: (lang: string) => React.ReactNode
 	select: (entry: Entry) => void
-	action: (entry: Entry) => React.ReactNode
+	action: (entry: Entry, lang: string) => React.ReactNode
 }
 export default function Explorer({ navigation }: { navigation?: Navigation }) {
 	const embedded = !!navigation
@@ -80,9 +80,7 @@ export default function Explorer({ navigation }: { navigation?: Navigation }) {
 	useEffect(() => {
 		nav.current = navigation
 	}, [navigation])
-	const [start] = useState(() =>
-		initial(embedded ? '?share=1&up=north&lang=en' : location.search),
-	)
+	const [start] = useState(() => initial(embedded ? '' : location.search))
 	const [i, period] = useState(start.i),
 		[lang, language] = useState(start.lang),
 		[selected, pick] = useState(start.selected)
@@ -353,12 +351,18 @@ export default function Explorer({ navigation }: { navigation?: Navigation }) {
 				)}
 				<div className="ground" ref={el} aria-label="Biblical map" />
 				<div className="tools paper">
-					<button
-						title={east ? 'Switch to north up' : 'Switch to east up'}
-						onClick={rotate}
-					>
-						{east ? 'E' : 'N'}↑
-					</button>
+					{embedded ? (
+						<span className="eastCompass" aria-label="East up" title="East up">
+							E↑
+						</span>
+					) : (
+						<button
+							title={east ? 'Switch to north up' : 'Switch to east up'}
+							onClick={rotate}
+						>
+							{east ? 'E' : 'N'}↑
+						</button>
+					)}
 					<button title="Zoom in" onClick={() => engine.current?.map.zoomIn(1)}>
 						<Plus />
 					</button>
@@ -640,7 +644,7 @@ export default function Explorer({ navigation }: { navigation?: Navigation }) {
 								{art && <Badge e={e} />}
 								<h1 dir="rtl">{label(e, 'hebrew', i)}</h1>
 								<h3>{label(e, 'en', i)}</h3>
-								{navigation?.action(e)}
+								{navigation?.action(e, lang)}
 								{camp && (
 									<div className="pesukim">
 										<div className="row">
@@ -792,7 +796,7 @@ export default function Explorer({ navigation }: { navigation?: Navigation }) {
 				<div className="credit">Natural Earth · OpenBible.info CC BY 4.0</div>
 			</section>
 			{navigation ? (
-				navigation.footer
+				navigation.footer(lang)
 			) : (
 				<footer>
 					<div className="controls">

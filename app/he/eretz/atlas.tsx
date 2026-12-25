@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Explorer from '@/app/atlas/explorer'
-import { sites, type Entry } from '@/app/atlas/model'
+import { sites, label, defaultStage, type Entry } from '@/app/atlas/model'
 import { towns, home, route } from './roads'
 import './atlas.css'
 
@@ -30,6 +30,8 @@ const stops = towns.map((t) => {
 	return sites.find((e) => e.id === (aliases[t] || t.toLowerCase()))!
 })
 const site = (town: string) => stops[towns.indexOf(town)]
+const placeName = (town: string, lang: string) =>
+	label(site(town), lang, defaultStage)
 const townFor = (e: Entry) => towns[stops.indexOf(e)]
 export default function TravelAtlas({
 	town,
@@ -64,26 +66,28 @@ export default function TravelAtlas({
 				path: path.map(site),
 				visited: stops.filter((_, i) => visited & (1 << i)).map((e) => e.id),
 				select: (e) => setTo(townFor(e)),
-				action: (e) =>
+				action: (e, lang) =>
 					stops.includes(e) ? (
 						<button className="depart" onClick={() => choose(townFor(e))}>
-							{townFor(e) === town ? 'Return to' : 'Travel to'} {townFor(e)} →
+							{townFor(e) === town ? 'Return to' : 'Travel to'}{' '}
+							<bdi>{placeName(townFor(e), lang)}</bdi> →
 						</button>
 					) : null,
-				footer: (
+				footer: (lang) => (
 					<footer className="eretzAtlas">
 						<div className="tripLine">
 							<button onClick={close}>← Eretz</button>
 							<select
 								aria-label="Travel destination"
+								dir={lang === 'hebrew' || lang === 'plain' ? 'rtl' : 'ltr'}
 								value={to}
 								onChange={(e) => setTo(e.target.value)}
 							>
 								{towns.map((name, i) => (
 									<option key={name} value={name}>
 										{name === goal ? '✦ ' : ''}
-										{name}
-										{aliases[name] ? ' · ' + site(name).name : ''}
+										{placeName(name, lang)}
+										{lang === 'en' && aliases[name] ? ' · ' + name : ''}
 										{name === town ? ' (here)' : visited & (1 << i) ? ' ✓' : ''}
 									</option>
 								))}
@@ -93,7 +97,14 @@ export default function TravelAtlas({
 							</button>
 						</div>
 						<div className="tripLine infoLine">
-							<span aria-live="polite">{path.join(' → ')}</span>
+							<span dir="ltr" aria-live="polite">
+								{path.map((t, index) => (
+									<span key={t}>
+										{index > 0 ? ' → ' : ''}
+										<bdi>{placeName(t, lang)}</bdi>
+									</span>
+								))}
+							</span>
 							{shortcut ? (
 								<button
 									onClick={() =>
@@ -102,12 +113,12 @@ export default function TravelAtlas({
 								>
 									{shortcut === 'Salt Sea'
 										? 'Start the salt trade · Lesson 22'
-										: 'Take salt to Kinneret · Lesson 27'}{' '}
+										: 'Trade for fish · Lesson 27'}{' '}
 									→
 								</button>
 							) : (
 								<button onClick={() => setTo(goal)}>
-									✦ Lesson {lesson} · {goal}
+									✦ Lesson {lesson} · <bdi>{placeName(goal, lang)}</bdi>
 								</button>
 							)}
 						</div>

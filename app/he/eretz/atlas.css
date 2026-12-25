@@ -53,7 +53,7 @@
 	flex-wrap: wrap;
 	gap: 0;
 }
-.atlas .infoLine span {
+.atlas .infoLine > span {
 	padding: 5px 8px;
 }
 .atlas .infoLine button {
@@ -67,8 +67,18 @@
 	.atlas .infoLine {
 		justify-content: center;
 	}
-	.atlas .infoLine span {
+	.atlas .infoLine > span {
 		padding: 4px 0;
 		font-size: 13px;
 	}
+}
+
+.atlas .eretzAtlas bdi,
+.atlas .depart bdi,
+.atlas .tripLine select[dir='rtl'] {
+	font:
+		700 20px/1.4 'Eretz Tinos',
+		'Times New Roman',
+		serif;
+	margin: 0;
 }

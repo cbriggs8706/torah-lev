@@ -19,7 +19,7 @@ Use original recordings for the available words (AwB IDs 105, 110, 269, 283–28
 
 ## Roads and local economies
 
-Each row describes a distinct environment. A road segment represents a decision or encounter, with travel time compressed. Trace the player’s position on a north-up map. Show both seas and the Jordan between them. Draw routes around water and identify crossings. Display terrain, the next stop and an accessible list of destinations.
+Each row describes a distinct environment. A road segment represents a decision or encounter, with travel time compressed. Trace the player’s position on an east-up map with pointed Hebrew place names. Show both seas and the Jordan between them. Draw routes around water and identify crossings. Display terrain, the next stop and an accessible list of destinations.
 
 | Road from a known junction | What the player sees and does | Why the village sends you |
 | --- | --- | --- |

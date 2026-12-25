@@ -271,3 +271,7 @@ Final build guest checks passed on port 3000. At 320×800 an older save retained
 On feat/eretz after integrating main 5793f2a3, guest Chromium at 320×720, 390×844, 1024×768 and 1366×820 verified the sidebar toggle, zoom, Hebrew labels, search, Hebron gazetteer entry and travel, Salt Sea route via Jericho, return and standalone /atlas timeline. /he/eretz retained its URL and /atlas showed no game markers. A 375px playthrough verified cancellation, the earlier guest save, reload at Jericho, cargo and curing. Verified served SVG, ICO and all PNG sizes against the new assets. Webpack with local fallback fonts, 13 atlas tests and Eretz task and route checks passed.
 
 Before merge check a signed-in learner on iOS Safari with the sidebar in both locales, the add-to-home-screen icon and pinch zoom. Game-only points are illustrative. Keep the gazetteer authoritative for shared names and coordinates.
+
+### Eretz • east-up Hebrew map
+
+Replaced the game’s explicit north-up English override with the atlas defaults. The game compass is fixed east-up. Guest Chromium at 320×720, 390×844 and 1366×820 verified Kinneret to the left of Beersheba (north is screen left), Hebrew serif markers and route names, the destination list, language switching, reopening, Hebron search and departure. The standalone atlas retained rotation. Webpack build, scoped lint, 14 atlas tests, 121 route pairs and 254 lesson task checks passed. Next verify the native Hebrew destination picker on iOS.
