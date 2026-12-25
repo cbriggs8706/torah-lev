@@ -250,7 +250,7 @@ export default function Explorer() {
 					<Search size={18} />
 					<input
 						aria-label="Search atlas"
-						placeholder="Search places and tribes"
+						placeholder="Places and tribes"
 						dir="auto"
 						value={query}
 						onFocus={() => open('search')}

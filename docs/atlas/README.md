@@ -19,13 +19,13 @@ Retrieved 2026-12-24 in the development environment. Regenerate from repository 
 
 ## Architecture and verification
 
-The public Next route lazy-loads Leaflet on the client. Map panes separate fallback land, relief, territory polygons, water and browser-shaped labels. The application ships local files and uses no external tile key. Panning, language and sequence changes reuse the map. Label culling uses viewport, priority, zoom and estimated text boxes. Dense clusters and close zoom still warrant inspection. The roughly 700 KiB relief downloads once per uncached visit. No historical scrubbing fetch is needed.
+The public Next route lazy-loads Leaflet on the client. Map panes separate fallback land, relief, territory polygons, water and browser-shaped labels. The application ships local files and uses no external tile key. Panning, language and sequence changes reuse the map. Label placement uses measured browser text boxes. Dark plaques identify tribes. Tribal labels grow from 24 to 39 pixels and site labels from 20 to 32.5 pixels as you zoom. In dense areas some labels wait until there is room. Dense clusters and close zoom still warrant inspection. The roughly 700 KiB relief downloads once per uncached visit. No historical scrubbing fetch is needed.
 
 The URL holds period, language, center and zoom, selected place or tribe, hidden IDs and seven layer flags in the order declared in model.ts. Local storage supplies the language when absent. Narrative stage indexes are zero-based, inclusive from the first displayed stage. The calendar model supports separately sourced inclusive intervals and signed civil years with no zero. No disputed calendar is selected or exposed. A future chronology needs a source and explicit mappings. Suggested next milestone is a reviewed boundary and language edition with higher resolution local relief before adding dated kingdoms.
 
 Run `pnpm test:atlas`, `pnpm exec tsc -p tsconfig.atlas.json`, and `pnpm exec eslint app/atlas scripts/atlas`. For browser checks run the app with a local test environment, install Playwright in a temporary prefix and run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/browser.js` with Chromium installed. Set ATLAS_URL to change the local origin. The script captures the following views.
 
-[East-up desktop](east-desktop.png) · [East-up mobile](east-mobile.png) · [North-up desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Bilingual](bilingual.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
+[Zoomed desktop](zoom-desktop.png) · [Zoomed mobile](zoom-mobile.png) · [East-up desktop](east-desktop.png) · [East-up mobile](east-mobile.png) · [North-up desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Bilingual](bilingual.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
 
 ## Review evidence
 

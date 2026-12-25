@@ -9,7 +9,7 @@
 	flex-direction: column;
 	background: var(--paper);
 	color: var(--ink);
-	font-size: 14px;
+	font-size: 16px;
 	isolation: isolate;
 }
 .atlas
@@ -78,13 +78,13 @@
 .atlas small {
 	display: block;
 	font:
-		600 12px/1.5 var(--font-nunito),
+		600 13px/1.5 var(--font-nunito),
 		sans-serif;
 	color: #627475;
 }
 .atlas .brand small,
 .atlas .period small {
-	font-size: 10px;
+	font-size: 11px;
 	letter-spacing: 2px;
 	color: #987239;
 	font-weight: 900;
@@ -181,7 +181,7 @@
 	scrollbar-width: thin;
 }
 .atlas .legend {
-	width: 250px;
+	width: 278px;
 }
 .atlas .heading {
 	justify-content: space-between;
@@ -204,7 +204,7 @@
 .atlas .primary {
 	flex: auto;
 	background: #e9eee5;
-	font-size: 13px;
+	font-size: 14px;
 	min-height: 29px;
 }
 .atlas .row {
@@ -230,15 +230,15 @@
 .atlas bdi,
 .atlas h1 {
 	font:
-		500 20px/1.3 var(--font-frank),
+		500 24px/1.3 var(--font-frank),
 		serif;
 	margin-left: auto;
 }
 .atlas .row bdi {
-	font-size: 18px;
+	font-size: 22px;
 }
 .atlas h1 {
-	font-size: 39px;
+	font-size: 44px;
 	text-align: left;
 }
 .atlas .entry img {
@@ -293,14 +293,34 @@
 .atlas .place bdi {
 	display: block;
 	font:
-		600 17px/1.12 var(--font-frank),
+		600 1em/1.22 var(--font-frank),
 		var(--serif);
 }
 .atlas .place bdi + bdi {
-	font: 700 13px/1.1 var(--serif);
+	font: 700 0.76em/1.12 var(--serif);
+}
+.atlas .point.left {
+	transform: translate(calc(-100% - 8px), -50%);
+}
+.atlas .point.left i {
+	left: calc(100% + 8px);
+}
+.atlas .place.territory {
+	background: #173c3eeb;
+	border: 1px solid #fff3d6;
+	box-shadow: 0 2px 4px #30291f40;
+	padding: 1px 7px 3px;
+	border-radius: 6px;
+	color: #fffdf5;
+	text-shadow: none;
+}
+.atlas .place.territory:is(:hover, .chosen) {
+	color: #143638;
+	background: #ffe2a0;
+	border-color: #173c3e;
+	padding: 1px 7px 3px;
 }
 .atlas .territory bdi:first-child {
-	font-size: 21px;
 	font-weight: 800;
 }
 .atlas .nature {
@@ -311,7 +331,7 @@
 	left: -8px;
 	top: 50%;
 	transform: translate(-50%, -50%);
-	font: normal 20px/1 Georgia;
+	font: normal 24px/1 Georgia;
 }
 .atlas .nature i {
 	font-size: 11px;
@@ -324,7 +344,7 @@
 	border-radius: 5px;
 	text-shadow: none;
 	color: white;
-	padding: 4px 6px;
+	padding: 0;
 }
 .atlas .chosen i {
 	color: #aa351e;
@@ -360,7 +380,7 @@
 }
 .atlas .controls span {
 	color: #d1ddd7;
-	font-size: 13px;
+	font-size: 14px;
 	margin-right: 20px;
 }
 .atlas .track {
@@ -380,7 +400,7 @@
 }
 .atlas .track button {
 	width: 0;
-	font-size: 12px;
+	font-size: 14px;
 	padding: 0;
 	min-height: 22px;
 	color: #c6d6d4;
@@ -504,20 +524,17 @@
 		font-size: 16px;
 	}
 	.atlas .period small {
-		font-size: 9px;
+		font-size: 10px;
 		letter-spacing: 1px;
 	}
 	.atlas .track {
 		margin: 4px 6% 0;
 	}
 	.atlas .track button {
-		font-size: 10px;
-	}
-	.atlas .territory bdi:first-child {
-		font-size: 17px;
+		font-size: 11px;
 	}
 	.atlas .credit {
-		font-size: 9px;
+		font-size: 10px;
 	}
 	.atlas.wide .stage {
 		margin-top: 54px;

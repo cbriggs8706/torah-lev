@@ -167,54 +167,123 @@ export function createMap(
 		labels.clearLayers()
 		const size = map.getSize(),
 			z = map.getZoom()
-		const occupied: number[][] = []
-		function mark(
-			e: Entry,
-			xy: number[],
-			style: string,
-			dot: string,
-			force = false,
-		) {
+		// Measure shaped text in one batch. Niqqud add code points but little width.
+		const growth = Math.max(0, z - 7)
+		const candidates: {
+			e: Entry
+			xy: number[]
+			p: L.Point
+			node: HTMLElement
+			dot: string
+			title: boolean
+			priority: boolean
+		}[] = []
+		const sample = document.createElement('div')
+		sample.style.cssText =
+			'position:absolute;visibility:hidden;pointer-events:none'
+		function mark(e: Entry, xy: number[], style: string, dot: string) {
 			const p = map.latLngToContainerPoint(coord(xy))
 			if (p.x < 0 || p.y < 0 || p.x > size.x || p.y > size.y) return
-			const lines = label(e, lang, i).split('\n')
 			const title = style.includes('territory')
-			const w = Math.max(...lines.map((s) => s.length)) * (title ? 10 : 8) + 10
-			const h = lines.length * 21 + (title ? 3 : 0)
-			const x = p.x + (dot ? w / 2 + 7 : 0),
-				y = p.y
-			const collide = occupied.some(
-				([a, b, c, d]) =>
-					Math.abs(a - x) < (c + w) / 2 && Math.abs(y - b) < (h + d) / 2,
-			)
-			if (collide && !force && !dot) return
-			if (!collide || force) occupied.push([x, y, w, h])
 			const node = document.createElement('span')
 			node.className = 'place ' + style + (dot ? ' point' : '')
+			node.style.fontSize = (title ? 24 + growth * 3 : 20 + growth * 2.5) + 'px'
 			if (dot) {
 				const pin = document.createElement('i')
 				pin.innerText = dot
 				node.append(pin)
 			}
-			if (!collide || force)
-				for (const line of lines) {
-					const b = document.createElement('bdi')
-					b.textContent = line
-					node.append(b)
-				}
-			L.marker(coord(xy), {
-				icon: L.divIcon({
-					className: 'atlas-label',
-					html: node,
-					iconSize: [0, 0],
-				}),
-				keyboard: false,
-				title: e.name,
-				zIndexOffset: force ? 1500 : title ? 600 : 0,
-				bubblingMouseEvents: false,
+			for (const line of label(e, lang, i).split('\n')) {
+				const b = document.createElement('bdi')
+				b.textContent = line
+				node.append(b)
+			}
+			sample.append(node)
+			candidates.push({
+				e,
+				xy,
+				p,
+				node,
+				dot,
+				title,
+				priority: style.includes('chosen'),
 			})
-				.on('click', () => select(e))
-				.addTo(labels)
+		}
+
+		function placeLabels() {
+			el.append(sample)
+			const measured = candidates.map((c) => ({
+				...c,
+				w: c.node.offsetWidth + 6,
+				h: c.node.offsetHeight + 4,
+			}))
+			sample.remove()
+			const occupied: number[][] = []
+			// Give selections and tribal names first choice, then fit cities around them.
+			measured.sort((a, b) => Number(b.priority) - Number(a.priority))
+			for (const { e, xy, p, node, dot, title, priority, w, h } of measured) {
+				const free = (x: number, y: number, width: number, height: number) =>
+					!occupied.some(
+						([a, b, c, d]) =>
+							Math.abs(a - x) < (c + width) / 2 &&
+							Math.abs(b - y) < (d + height) / 2,
+					)
+				const offset = dot ? w / 2 + 8 : 0
+				// Allow a modest shift for area labels. City pins stay at their coordinates.
+				const positions = dot
+					? [
+							[offset, 0],
+							[-offset, 0],
+						]
+					: [[0, 0]]
+				if (title) {
+					for (const d of [6, 12, 18])
+						positions.push(
+							[0, d],
+							[0, -d],
+							[d, 0],
+							[-d, 0],
+							[d, d],
+							[-d, -d],
+							[d, -d],
+							[-d, d],
+						)
+				}
+				const fit = positions.find(
+					([dx, dy]) =>
+						p.x + dx >= w / 2 &&
+						p.x + dx <= size.x - w / 2 &&
+						p.y + dy >= h / 2 &&
+						p.y + dy <= size.y - h / 2 &&
+						free(p.x + dx, p.y + dy, w, h),
+				)
+				if (!fit && !priority) {
+					if (!dot || !free(p.x, p.y, 12, 12)) continue
+					node.querySelectorAll('bdi').forEach((line) => line.remove())
+				} else {
+					const [dx, dy] = fit ?? [offset, 0]
+					if (dot && dx < 0) node.classList.add('left')
+					if (title) {
+						node.style.left = dx + 'px'
+						node.style.top = dy + 'px'
+					}
+					occupied.push([p.x + dx, p.y + dy, w, h])
+				}
+				if (dot) occupied.push([p.x, p.y, 12, 12])
+				L.marker(coord(xy), {
+					icon: L.divIcon({
+						className: 'atlas-label',
+						html: node,
+						iconSize: [0, 0],
+					}),
+					keyboard: false,
+					title: e.name,
+					zIndexOffset: priority ? 1500 : title ? 600 : 0,
+					bubblingMouseEvents: false,
+				})
+					.on('click', () => select(e))
+					.addTo(labels)
+			}
 		}
 		if (i === 8)
 			L.polyline(
@@ -230,13 +299,12 @@ export function createMap(
 				},
 			).addTo(labels)
 		if (selected && selected.kind !== 'Tribe')
-			mark(selected, selected.xy, 'chosen', '●', true)
+			mark(selected, selected.xy, 'chosen', '●')
 		for (const t of groups)
 			if (visible(t, i, on(0), hidden) && t.xy[0]) {
 				const style = 'territory ' + (related(active, t.id) ? 'chosen' : '')
-				if (visible(t, i, on(0), hidden, true))
-					mark(t, t.xy, style, '', z >= 7.4)
-				if (t.id === 'manasseh') mark(t, [36.08, 32.82], style, '', true)
+				if (visible(t, i, on(0), hidden, true)) mark(t, t.xy, style, '')
+				if (t.id === 'manasseh') mark(t, [36.08, 32.82], style, '')
 			}
 		const special = (s: Entry) =>
 			refuge.includes(s.name) && on(5)
@@ -260,7 +328,7 @@ export function createMap(
 			}
 		if (on(1))
 			cities.forEach((e, j) => {
-				if (!special(e) && (j < 14 || (z >= 8.6 && j < 45) || z >= 9.4))
+				if (!special(e) && (j < 14 || (z >= 9.2 && j < 45) || z >= 10))
 					mark(
 						e,
 						e.xy,
@@ -268,6 +336,7 @@ export function createMap(
 						on(6) && confidence(e) === 'Disputed' ? '?' : '•',
 					)
 			})
+		placeLabels()
 	}
 	return { map, draw, focus, reset }
 }

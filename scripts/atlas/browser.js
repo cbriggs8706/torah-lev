@@ -59,6 +59,34 @@ const { chromium } = require('playwright')
 				const reuben = await position('Reuben')
 				const judah = await position('Judah')
 				assert.ok(reuben.y < judah.y)
+				const tribeSize = () =>
+					page
+						.locator('.territory bdi')
+						.first()
+						.evaluate((el) => parseFloat(getComputedStyle(el).fontSize))
+				const overview = await tribeSize()
+				assert.ok(overview >= 24)
+				await page.getByTitle('Zoom in').click()
+				await page.waitForFunction(
+					(size) =>
+						parseFloat(
+							getComputedStyle(document.querySelector('.territory bdi'))
+								.fontSize,
+						) > size,
+					overview,
+				)
+				await page.getByTitle('Zoom in').click()
+				await page.waitForFunction(
+					(size) =>
+						parseFloat(
+							getComputedStyle(document.querySelector('.territory bdi'))
+								.fontSize,
+						) >
+						size + 4,
+					overview,
+				)
+				await shot(width === 1440 ? 'zoom-desktop' : 'zoom-mobile')
+				await page.getByTitle('Reset view').click()
 				await page.getByTitle('Switch to north up').click()
 				await page.getByTitle('Reset view').click()
 				assert.equal(bearing(), 'north')
