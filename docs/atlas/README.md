@@ -18,6 +18,14 @@ The nine central stops follow Joshua 12–21 and Judges 18. The order is Canaan,
 
 **Editorial review pending for all data.** Prioritize the northern limits, towns outside main polygons, proposed Transjordan sites, competing interpretations of Dan, spelling variants, vowels, construct forms and transliterations. Hebrew names and English glosses are editorial, including later names where indicated. Unpointed display removes combining marks without changing consonants. The transliteration is for learners, not a critical edition.
 
+## Pesukim
+
+Tap a name to read a pasuk. Use the arrows or jump to a book or reference. Masei passages stay first for the 42 stations. Any additional readings follow. Each tribe has a selected inheritance verse. Yarmouk and Coastal Plain are later labels without a direct textual match.
+
+Run `python scripts/atlas/place_verses.py /path/to/Bible-Geocoding-Data /path/to/morphhb/wlc` to rebuild the files under `public/atlas/pesukim`. Only the selected entry is fetched. Place links adapt the OpenBible.info index cited below (CC BY 4.0). We use the Westminster Leningrad Codex text from [Open Scriptures](https://github.com/openscriptures/morphhb/tree/master/wlc) and its VerseMap for Hebrew numbering. The text keeps the written form where readings differ. Aramaic portions retain their original language.
+
+This is a curated index. OpenBible records with at least five translations indicating a name, partial name or combined name are candidates. Additional checks exclude inferred mentions for selected common names. Some references use alternate or partial biblical names. The index can omit mentions or include disputed associations. The Judean wilderness and tribal selections use Hebrew numbering directly.
+
 ## Sources and reproduction
 
 Bamidbar 33:3–49 uses the public-domain Hebrew text of the Westminster Leningrad Codex via [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml). Only the biblical text is included. Vowels and cantillation are retained. Morphology, word separators within words and editorial paragraph marks are omitted. Run `python scripts/atlas/verses.py /path/to/Num.xml` to regenerate the excerpt. The station list in `app/atlas/masei.ts` pairs each arrival with the next departure, including the narrative at Mount Hor. The final station ends with verse 49.
@@ -40,7 +48,8 @@ The URL holds period, language, center and zoom, selected place or tribe, hidden
 Run `pnpm test:atlas`, `pnpm exec tsc -p tsconfig.atlas.json`, and `pnpm exec eslint app/atlas scripts/atlas`. For browser checks run the app with a local test environment, install Playwright in a temporary prefix and run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/browser.js` with Chromium installed. Set ATLAS_URL to change the local origin. Run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/world-browser.js
 node scripts/atlas/periods-browser.js
 node scripts/atlas/journeys-browser.js
-node scripts/atlas/masei-browser.js` for the regional preset, search and detail checks. The scripts capture the following views.
+node scripts/atlas/masei-browser.js
+node scripts/atlas/readings-browser.js` for the regional preset, search and detail checks. The scripts capture the following views.
 
 [Zoomed desktop](zoom-desktop.png) · [Zoomed mobile](zoom-mobile.png) · [East-up desktop](east-desktop.png) · [East-up mobile](east-mobile.png) · [North-up desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
 

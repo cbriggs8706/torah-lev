@@ -1,3 +1,4 @@
+import Readings from './readings'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import { SidebarTrigger } from '@/components/ui/sidebar'
@@ -650,6 +651,7 @@ export default function Explorer() {
 										</p>
 									</div>
 								)}
+								<Readings entry={e} skip={camp?.pesukim.map((p) => p.verse)} />
 								<small>
 									{label(e, 'latin', i)} · {e.kind}
 									{e.alias

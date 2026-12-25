@@ -712,3 +712,31 @@
 	background: var(--paper);
 	z-index: 3;
 }
+.atlas .readings {
+	display: grid;
+	gap: 8px;
+	grid-template-columns: minmax(0, 1fr);
+}
+.atlas .readings select {
+	font:
+		600 14px var(--font-nunito),
+		sans-serif;
+	min-width: 0;
+	background: #fffdf7;
+	border: 1px solid #ded4c2;
+	padding: 4px;
+}
+.atlas .verse-nav {
+	display: grid;
+	grid-template-columns: 34px 1fr 34px;
+	align-items: center;
+	gap: 3px;
+}
+.atlas .verse-nav button {
+	font-size: 20px;
+	padding: 0;
+}
+.atlas .readings a {
+	font-weight: 700;
+	color: #145b60;
+}

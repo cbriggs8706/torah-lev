@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import {
@@ -218,4 +219,26 @@ test('Masei covers all stations and their Hebrew verses in order', () => {
 		[...verses],
 		Array.from({ length: 47 }, (_, i) => i + 3),
 	)
+})
+
+test('every biblical entry has Hebrew readings in the correct verse numbering', () => {
+	const load = (slug: string): [string, string][] =>
+		JSON.parse(readFileSync('public/atlas/pesukim/' + slug + '.json', 'utf8'))
+	for (const e of entries) {
+		if (['coastal-plain', 'yarmouk'].includes(e.id)) continue
+		const rows = load((e.kind === 'Tribe' ? 'tribe-' : '') + e.id)
+		assert.ok(rows.length, e.id)
+		assert.equal(new Set(rows.map(([ref]) => ref)).size, rows.length)
+		for (const [ref, text] of rows) {
+			assert.match(ref, /^[1-2]?[A-Za-z]+\.\d+\.\d+$/)
+			assert.match(text, /[א-ת]/)
+			assert.doesNotMatch(text, /[a-zA-Z<>/]/)
+		}
+	}
+	assert.equal(load('jordan-river')[0][0], 'Gen.32.11')
+	assert.ok(load('gath').some(([ref]) => ref === 'Ps.56.1'))
+	assert.ok(load('babylon').some(([ref]) => ref === 'Gen.11.9'))
+	assert.ok(!load('succoth').some(([ref]) => ref === 'Exod.12.37'))
+	assert.ok(load('succoth-egypt').some(([ref]) => ref === 'Exod.12.37'))
+	assert.notDeepEqual(load('tribe-dan'), load('dan'))
 })
