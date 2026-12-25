@@ -1,6 +1,6 @@
 # TorahLev Biblical Atlas
 
-Open **Atlas** in the sidebar or visit `/atlas` as a guest. Start with the completed allotments. Drag the lower slider to Transjordan, then advance to see the two halves of Manasseh. Search for שכם, Jerusalem or Laish. The ruler measures cumulative straight segments in kilometers. Press it again to clear. North stays up.
+Open **Atlas** in the sidebar or visit `/atlas` as a guest. Start with the completed allotments. Drag the lower slider to Transjordan, then advance to see the two halves of Manasseh. Search for שכם, Jerusalem or Laish. The ruler measures cumulative straight segments in kilometers. Press it again to clear. East is up by default. Press **E ↑** to put north at the top, or **N ↑** to return to east. Shared links keep the orientation.
 
 ## Reading the map
 
@@ -25,7 +25,7 @@ The URL holds period, language, center and zoom, selected place or tribe, hidden
 
 Run `pnpm test:atlas`, `pnpm exec tsc -p tsconfig.atlas.json`, and `pnpm exec eslint app/atlas scripts/atlas`. For browser checks run the app with a local test environment, install Playwright in a temporary prefix and run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/browser.js` with Chromium installed. Set ATLAS_URL to change the local origin. The script captures the following views.
 
-[Desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Bilingual](bilingual.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
+[East-up desktop](east-desktop.png) · [East-up mobile](east-mobile.png) · [North-up desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Bilingual](bilingual.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
 
 ## Review evidence
 

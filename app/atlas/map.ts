@@ -24,8 +24,47 @@ const wet = {
 	fillOpacity: 1,
 	interactive: false,
 }
-export function createMap(el: HTMLElement, select: (e: Entry) => void) {
+// Rotate Mercator coordinates before Leaflet lays out its interactive layers.
+// East runs up the screen, north runs left, and DOM labels stay upright.
+const mercator = L.Projection.SphericalMercator
+const eastProjection: L.Projection = {
+	bounds: mercator.bounds,
+	project(latlng) {
+		const { x, y } = mercator.project(latlng)
+		return L.point(-y, x)
+	},
+	unproject(point) {
+		const { x, y } = L.point(point)
+		return mercator.unproject(L.point(y, -x))
+	},
+}
+const eastUp = { ...L.CRS.EPSG3857, projection: eastProjection }
+
+function terrain(east: boolean) {
+	const url = '/atlas/relief.webp'
+	if (!east) return L.imageOverlay(url, bounds, { pane: 'relief' })
+	// Leaflet positions the rotated bounding box. Rotate its pixels inside it.
+	const ns = 'http://www.w3.org/2000/svg'
+	const svg = document.createElementNS(ns, 'svg')
+	svg.setAttribute('viewBox', '0 0 1 1')
+	svg.setAttribute('preserveAspectRatio', 'none')
+	const image = document.createElementNS(ns, 'image')
+	image.setAttribute('width', '1')
+	image.setAttribute('height', '1')
+	image.setAttribute('preserveAspectRatio', 'none')
+	image.setAttribute('transform', 'translate(0 1) rotate(-90)')
+	image.setAttribute('href', url)
+	svg.append(image)
+	return L.svgOverlay(svg, bounds, { pane: 'relief' })
+}
+
+export function createMap(
+	el: HTMLElement,
+	select: (e: Entry) => void,
+	east: boolean,
+) {
 	const map = L.map(el, {
+		crs: east ? eastUp : L.CRS.EPSG3857,
 		attributionControl: false,
 		zoomControl: false,
 		minZoom: 6,
@@ -41,9 +80,7 @@ export function createMap(el: HTMLElement, select: (e: Entry) => void) {
 		style: { fillColor: '#e4d4af', fillOpacity: 1, weight: 0 },
 	}).addTo(map)
 	map.createPane('relief').style.zIndex = '401'
-	const relief = L.imageOverlay('/atlas/relief.webp', bounds, {
-		pane: 'relief',
-	}).addTo(map)
+	const relief = terrain(east).addTo(map)
 	relief.on('error', () => relief.remove())
 	map.createPane('land').style.zIndex = '402'
 	map.createPane('water').style.zIndex = '403'

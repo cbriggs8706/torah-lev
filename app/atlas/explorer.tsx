@@ -92,6 +92,16 @@ export default function Explorer() {
 		el = useRef<HTMLDivElement>(null),
 		engine = useRef<ReturnType<typeof createMap> | null>(null)
 	const [view, move] = useState('')
+	const [east, setEast] = useState(
+		() => new URLSearchParams(location.search).get('up') !== 'north',
+	)
+	const rotatedView = useRef<{ center: L.LatLng; zoom: number } | null>(null)
+	function rotate() {
+		const map = engine.current!.map
+		rotatedView.current = { center: map.getCenter(), zoom: map.getZoom() }
+		measure(false)
+		setEast(!east)
+	}
 
 	function choose(e: Entry) {
 		pick(e)
@@ -118,7 +128,7 @@ export default function Explorer() {
 		if (e.from <= i) engine.current?.focus(e)
 	}
 	useEffect(() => {
-		const api = createMap(el.current!, choose)
+		const api = createMap(el.current!, choose, east)
 		engine.current = api
 		const { map } = api
 		const update = () => {
@@ -126,7 +136,10 @@ export default function Explorer() {
 			move([lat.toFixed(5), lng.toFixed(5), map.getZoom().toFixed(1)].join(','))
 		}
 		map.on('moveend resize', update)
-		if (start.view) map.setView([start.view.lat, start.view.lng], start.view.z)
+		if (rotatedView.current)
+			map.setView(rotatedView.current.center, rotatedView.current.zoom)
+		else if (start.view)
+			map.setView([start.view.lat, start.view.lng], start.view.z)
 		else {
 			api.reset()
 			if (start.selected && start.selected.from <= start.i)
@@ -154,11 +167,12 @@ export default function Explorer() {
 			document.removeEventListener('fullscreenchange', fullscreen)
 			document.removeEventListener('keydown', key)
 		}
-	}, [start])
+	}, [start, east])
 	useEffect(() => {
 		if (!view) return
 		engine.current?.draw(i, lang, bits, hidden, selected)
 		const q = new URLSearchParams({
+			up: east ? 'east' : 'north',
 			period: stages[i][0],
 			lang,
 			view,
@@ -171,7 +185,7 @@ export default function Explorer() {
 		try {
 			localStorage.setItem('atlas.language', lang)
 		} catch {}
-	}, [view, i, lang, bits, selected, hidden])
+	}, [view, i, lang, bits, selected, hidden, east])
 	useEffect(() => {
 		if (!playing) return
 		const timer = setTimeout(() => go(next(i)), 3000 / speed)
@@ -279,6 +293,12 @@ export default function Explorer() {
 					aria-label="Map of the southern Levant"
 				/>
 				<div className="tools paper">
+					<button
+						title={east ? 'Switch to north up' : 'Switch to east up'}
+						onClick={rotate}
+					>
+						{east ? 'E' : 'N'}↑
+					</button>
 					<button title="Zoom in" onClick={() => engine.current?.map.zoomIn(1)}>
 						<Plus />
 					</button>
@@ -288,10 +308,7 @@ export default function Explorer() {
 					>
 						<Minus />
 					</button>
-					<button
-						title="Reset view · north up"
-						onClick={() => engine.current?.reset()}
-					>
+					<button title="Reset view" onClick={() => engine.current?.reset()}>
 						<LocateFixed />
 					</button>
 					<button

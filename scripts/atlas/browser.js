@@ -47,6 +47,23 @@ const { chromium } = require('playwright')
 					location.search,
 				]),
 			)
+			if (width === 1440 || width === 390) {
+				const bearing = () => new URL(page.url()).searchParams.get('up')
+				assert.equal(bearing(), 'east')
+				await shot(width === 1440 ? 'east-desktop' : 'east-mobile')
+				const position = (name) =>
+					page
+						.locator('.atlas-label[title="' + name + '"]')
+						.first()
+						.boundingBox()
+				const reuben = await position('Reuben')
+				const judah = await position('Judah')
+				assert.ok(reuben.y < judah.y)
+				await page.getByTitle('Switch to north up').click()
+				await page.getByTitle('Reset view').click()
+				assert.equal(bearing(), 'north')
+				assert.ok((await position('Reuben')).x > (await position('Judah')).x)
+			}
 			if (width === 1440) {
 				await shot('desktop')
 				await page.getByTitle('Close', { exact: true }).click()
