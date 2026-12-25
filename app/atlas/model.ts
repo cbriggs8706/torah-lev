@@ -1,6 +1,8 @@
 import { world, cityNotes } from './world'
 import places from './places.json'
-export const stages = [
+import { early, late, type Stage } from './timeline'
+export const stages: Stage[] = [
+	...early,
 	[
 		'canaan',
 		'Canaan',
@@ -55,7 +57,17 @@ export const stages = [
 		'Judg 18',
 		'From Zorah and Eshtaol to Laish, renamed Dan. The dashed line connects endpoints only.',
 	],
+	...late,
 ]
+export const canaan = early.length
+export const defaultStage = stages.findIndex(
+	(s) => s[0] === 'tribal-allotments',
+)
+export const migration = stages.length - late.length - 1
+export const last = stages.length - 1
+export function featured(i: number) {
+	return (stages[i][5] ?? []).map((name) => sites.find((e) => e.name === name)!)
+}
 export const chronologies = [{ id: 'narrative', stages }]
 export function year(n: number) {
 	if (!Number.isInteger(n) || !n) throw RangeError()
@@ -339,7 +351,7 @@ export const groups: Entry[] = tribes.map(
 		he,
 		latin,
 		color,
-		from,
+		from: from + canaan,
 		refs: [ref],
 		note,
 		xy: [x, y],
@@ -351,17 +363,17 @@ export const sites: Entry[] = [
 	...world.map((e) => ({ ...e, from: 0, tribes: [] })),
 	...places.map((p) => ({
 		...p,
-		id: p.name.toLowerCase().replaceAll(' ', '-'),
-		kind: p.name.startsWith('Mount') ? 'Mountain' : 'City',
+		id: p.name.toLowerCase().replace(/[()]/g, '').replaceAll(' ', '-'),
+		kind: p.kind ?? (p.name.startsWith('Mount') ? 'Mountain' : 'City'),
 		from: 0,
 		xy: p.sites[0].xy,
-		note: cityNotes[p.name] ?? '',
+		note: p.note ?? cityNotes[p.name] ?? '',
 	})),
 	...geography.map(([name, he, latin, x, y, ref]) => ({
 		name,
 		he,
 		latin,
-		id: name.toLowerCase().replaceAll(' ', '-'),
+		id: name.toLowerCase().replace(/[()]/g, '').replaceAll(' ', '-'),
 		kind: 'Geography',
 		xy: [x, y],
 		refs: [ref],
@@ -372,12 +384,20 @@ export const sites: Entry[] = [
 ]
 export const entries = [...sites, ...groups]
 const searchKey = (value: string) => normalize(value).replace(/['’\s-]/g, '')
-export const search = (q: string) =>
-	entries.filter((e) =>
-		[e.he, e.name, e.latin, e.alias || ''].some((s) =>
-			searchKey(s).includes(searchKey(q)),
-		),
-	)
+export function search(q: string) {
+	const query = searchKey(q)
+	if (!query) return entries
+	const exact: Entry[] = [],
+		partial: Entry[] = []
+	for (const e of entries) {
+		const names = [e.he, e.name, e.latin, ...(e.alias || '').split('·')].map(
+			searchKey,
+		)
+		if (names.includes(query)) exact.push(e)
+		else if (names.some((name) => name.includes(query))) partial.push(e)
+	}
+	return [...exact, ...partial]
+}
 export const related = (id: string, t: string) =>
 	id === t || (id === 'joseph' && ['ephraim', 'manasseh'].includes(t))
 export const associated = (id: string, e: Entry) =>
@@ -395,7 +415,7 @@ export const confidence = (e: Entry) => {
 }
 export function label(e: Entry, lang: string, i: number) {
 	const [he, en, latin] =
-		e.name === 'Dan' && e.kind === 'City' && i < 8
+		e.name === 'Dan' && e.kind === 'City' && i < migration
 			? ['לַיִשׁ', 'Laish', 'Layish']
 			: [e.he, e.name, e.latin]
 	return lang === 'plain'
@@ -417,7 +437,7 @@ export function initial(query: string) {
 	)
 	const [lat, lng, z] = (q.get('view') || '').split(',').map(Number)
 	return {
-		i: i < 0 ? 5 : i,
+		i: i < 0 ? defaultStage : i,
 		east: q.get('up') !== 'north',
 		hasLayers: /^[01]{7}$/.test(q.get('layers') || ''),
 		lang: Object.hasOwn(languages, lang) ? lang : 'hebrew',
@@ -444,8 +464,9 @@ export function visible(
 	return (
 		enabled &&
 		t.from <= i &&
+		i <= migration &&
 		!hidden.includes(t.id) &&
-		!(west && t.id === 'manasseh' && i < 3)
+		!(west && t.id === 'manasseh' && i < canaan + 3)
 	)
 }
 export const neighbors: Record<string, string> = {

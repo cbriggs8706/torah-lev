@@ -7,6 +7,9 @@ import { cityNotes } from './world'
 import water from './water.json'
 import {
 	visible,
+	featured,
+	migration,
+	canaan,
 	groups,
 	sites,
 	related,
@@ -128,11 +131,20 @@ export function createMap(
 	function biblicalWorld() {
 		map.fitBounds(
 			[
-				[27.4, 29.7],
-				[37.1, 44.5],
+				[23.6, 29.7],
+				[38, 53.6],
 			],
 			{ padding: [32, 40], animate: false },
 		)
+	}
+	function frame(i: number) {
+		const points = featured(i).map((e) => coord(e.xy))
+		if (!points.length) return reset()
+		map.fitBounds(L.latLngBounds(points), {
+			padding: [54, 48],
+			maxZoom: 10.5,
+			animate: false,
+		})
 	}
 	function focus(e: Entry) {
 		const zoom = e.kind === 'Region' ? 7.5 : e.kind === 'River' ? 8 : 10
@@ -166,7 +178,9 @@ export function createMap(
 		selected?: Entry,
 	) {
 		const active =
-			selected?.kind === 'Tribe' && selected.from <= i ? selected.id : ''
+			selected?.kind === 'Tribe' && selected.from <= i && i <= migration
+				? selected.id
+				: ''
 		const on = (n: number) => bits[n] === '1'
 
 		for (const { polygon, t } of areas) {
@@ -263,7 +277,7 @@ export function createMap(
 							[-offset, 0],
 						]
 					: [[0, 0]]
-				if (title) {
+				if (!dot) {
 					for (const d of [6, 12, 18])
 						positions.push(
 							[0, d],
@@ -290,7 +304,7 @@ export function createMap(
 				} else {
 					const [dx, dy] = fit ?? [offset, 0]
 					if (dot && dx < 0) node.classList.add('left')
-					if (title) {
+					if (!dot) {
 						node.style.left = dx + 'px'
 						node.style.top = dy + 'px'
 					}
@@ -312,7 +326,7 @@ export function createMap(
 					.addTo(labels)
 			}
 		}
-		if (i === 8)
+		if (i === migration)
 			L.polyline(
 				[
 					[31.77, 34.98],
@@ -332,15 +346,32 @@ export function createMap(
 				'chosen',
 				selected.kind === 'Region' ? '' : '●',
 			)
-		for (const e of sites) {
-			if (e === selected) continue
-			if (on(2) && e.kind === 'Region' && (e.id !== 'canaan' || z < 6.4))
-				mark(e, e.xy, 'region', '')
+		const highlights = featured(i)
+		for (const e of highlights)
+			if (e !== selected && on(e.kind === 'City' ? 1 : 2))
+				mark(e, e.xy, 'featured', '●')
+		const context = sites.filter(
+			(e) => e !== selected && !highlights.includes(e),
+		)
+		for (const e of context) {
+			if (
+				on(2) &&
+				['egypt', 'assyria', 'nile', 'canaan'].includes(e.id) &&
+				(e.id !== 'canaan' || z < 6.4)
+			)
+				mark(e, e.xy, e.kind === 'River' ? 'nature' : 'region', '')
 			if (on(1) && e.name === 'Haran') mark(e, e.xy, 'city', '•')
 		}
-		for (const e of sites)
-			if (on(2) && e !== selected && e.kind === 'River')
-				mark(e, e.xy, 'nature', '')
+		if (on(2))
+			for (const e of context) {
+				if (
+					e.kind === 'Region' &&
+					!['egypt', 'assyria', 'canaan'].includes(e.id)
+				)
+					mark(e, e.xy, 'region', '')
+				if (e.kind === 'River' && e.id !== 'nile' && (!e.sites || z >= 6))
+					mark(e, e.xy, 'nature', e.sites ? '≈' : '')
+			}
 		for (const t of groups)
 			if (visible(t, i, on(0), hidden) && t.xy[0]) {
 				if (z < 6.4 && !active) continue
@@ -354,18 +385,21 @@ export function createMap(
 				: levi.includes(s.name) && on(4) && !hidden.includes('levi')
 					? '✦'
 					: (active && associated(active, s)) ||
-						  (i === 4 && s.name === 'Shiloh') ||
-						  (i === 8 && s.name === 'Dan')
+						  (i === canaan + 4 && s.name === 'Shiloh') ||
+						  (i === migration && s.name === 'Dan')
 						? '●'
 						: ''
-		const cities = sites.filter(
+		const cities = context.filter(
 			(s) => s.kind === 'City' && s !== selected && s.name !== 'Haran',
 		)
 		for (const e of cities)
 			if (special(e)) mark(e, e.xy, 'important', special(e))
 		if (on(2))
-			for (const e of sites.filter(
-				(s) => ['Geography', 'Mountain'].includes(s.kind) && s !== selected,
+			for (const e of context.filter(
+				(s) =>
+					['Geography', 'Mountain', 'Camp', 'Landmark', 'Spring'].includes(
+						s.kind,
+					) && s !== selected,
 			)) {
 				if (z < 6.4 || (e.kind === 'Mountain' && z < 8.2)) continue
 				mark(e, e.xy, 'nature', e.kind === 'Mountain' ? '▲' : '')
@@ -375,6 +409,7 @@ export function createMap(
 				if (
 					!special(e) &&
 					(Object.hasOwn(cityNotes, e.name) ||
+						(z >= 6 && e.note) ||
 						(z >= 6.4 && j < 14) ||
 						(z >= 9.2 && j < 45) ||
 						z >= 10)
@@ -388,5 +423,5 @@ export function createMap(
 			})
 		placeLabels()
 	}
-	return { map, draw, focus, reset, biblicalWorld }
+	return { map, draw, focus, reset, frame, biblicalWorld }
 }

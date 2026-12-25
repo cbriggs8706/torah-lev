@@ -565,3 +565,34 @@
 .atlas .region:hover bdi:first-child {
 	color: white;
 }
+.atlas .featured {
+	background: #fff2c7;
+	color: #542b13;
+	border: 1px solid #ab742e;
+	border-radius: 5px;
+	text-shadow: none;
+}
+.atlas .featured i {
+	color: #9a4115;
+	text-shadow: 0 0 3px white;
+}
+.atlas button.linked-site {
+	font-size: 24px;
+	background: #f6e7bc;
+	padding: 4px 8px;
+	margin: 3px;
+}
+.atlas .period select {
+	max-width: 100%;
+}
+.atlas .track button span {
+	white-space: nowrap;
+}
+@media (max-width: 960px) {
+	.atlas .track button:not(:nth-child(6n + 1)) span {
+		display: none;
+	}
+	.atlas .period small {
+		letter-spacing: 0;
+	}
+}

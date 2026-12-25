@@ -2,6 +2,11 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import {
 	atYear,
+	canaan,
+	migration,
+	last,
+	featured,
+	defaultStage,
 	normalize,
 	search,
 	sites,
@@ -49,7 +54,7 @@ test('stable ids and data integrity', () => {
 		for (const t of e.tribes) assert.ok(groups.some((g) => g.id === t))
 		for (const site of e.sites || []) {
 			const [x, y] = site.xy
-			assert.ok(x >= 26 && x <= 45 && y >= 24 && y <= 40, e.id)
+			assert.ok(x >= 16 && x <= 58 && y >= 14 && y <= 50, e.id)
 			assert.ok(e.source)
 		}
 	}
@@ -68,12 +73,14 @@ test('selection and inheritance sequence', () => {
 		2,
 	)
 	assert.ok(
-		!visible(m, 0, true, []) &&
-			visible(m, 1, true, []) &&
-			!visible(m, 2, true, [], true) &&
-			visible(m, 3, true, [], true),
+		!visible(m, canaan + 0, true, []) &&
+			visible(m, canaan + 1, true, []) &&
+			!visible(m, canaan + 2, true, [], true) &&
+			visible(m, canaan + 3, true, [], true),
 	)
-	assert.ok(!visible(m, 5, false, []) && !visible(m, 5, true, [m.id]))
+	assert.ok(
+		!visible(m, canaan + 5, false, []) && !visible(m, canaan + 5, true, [m.id]),
+	)
 	assert.ok(related('joseph', m.id) && related('joseph', 'ephraim'))
 	assert.ok(
 		associated(
@@ -92,23 +99,25 @@ test('selection and inheritance sequence', () => {
 test('language modes and later Dan', () => {
 	const d = search('Laish')[0]
 	assert.deepEqual(
-		['hebrew', 'plain', 'both', 'en', 'latin'].map((l) => label(d, l, 8)),
+		['hebrew', 'plain', 'both', 'en', 'latin'].map((l) =>
+			label(d, l, migration),
+		),
 		['דָּן', 'דן', 'דָּן', 'Dan', 'Dan'],
 	)
-	assert.equal(label(d, 'en', 7), 'Laish')
+	assert.equal(label(d, 'en', migration - 1), 'Laish')
 })
 test('calendar notation and playback stop', () => {
 	assert.throws(() => year(0))
 	assert.equal(year(-1), '1 BC')
 	assert.equal(year(1), '1 AD')
 	assert.equal(next(7), 8)
-	assert.equal(next(8), 8)
+	assert.equal(next(last), last)
 })
 test('shared state and bad values', () => {
 	const good = initial(
 		'?share=1&tribe=judah&lang=plain&period=east&view=32,35,8&hide=gad',
 	)
-	assert.equal(good.i, 1)
+	assert.equal(good.i, canaan + 1)
 	assert.equal(good.selected?.name, 'Judah')
 	assert.equal(good.lang, 'plain')
 	assert.equal(good.view?.z, 8)
@@ -159,4 +168,18 @@ test('ordinary loads reset world links, previous views and bilingual preferences
 	])
 		assert.deepEqual(initial(query), initial(''))
 	assert.equal(initial('?share=1&lang=both').lang, 'hebrew')
+})
+
+test('timeline locations resolve and later periods hide inheritances', () => {
+	assert.equal(initial('').i, defaultStage)
+	assert.equal(stages[defaultStage][0], 'tribal-allotments')
+	for (const [i, s] of stages.entries()) {
+		assert.equal(initial('?share=1&period=' + s[0]).i, i)
+		if (!s[5]) continue
+		assert.deepEqual(
+			featured(i).map((e) => e.name),
+			s[5],
+		)
+		assert.ok(groups.every((e) => !visible(e, i, true, [])))
+	}
 })

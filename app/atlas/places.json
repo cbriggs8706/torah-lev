@@ -3256,5 +3256,1530 @@
    "2 Kgs 20:12"
   ],
   "source": "ancient/a217d18/babylon-1"
+ },
+ {
+  "name": "Ur",
+  "he": "אוּר כַּשְׂדִּים",
+  "latin": "Ur Kasdim",
+  "tribes": [],
+  "alias": "Ur of the Chaldeans",
+  "sites": [
+   {
+    "site": "Tell el Muqayyar",
+    "xy": [
+     46.104444,
+     30.962222
+    ],
+    "score": 703
+   },
+   {
+    "site": "Urfa",
+    "xy": [
+     38.784444,
+     37.147778
+    ],
+    "score": 53
+   },
+   {
+    "site": "Bayburt",
+    "xy": [
+     40.226,
+     40.254639
+    ],
+    "score": 22
+   }
+  ],
+  "refs": [
+   "Gen 11:28",
+   "Gen 11:31",
+   "Gen 15:7"
+  ],
+  "source": "ancient/a6cf75c/ur-1",
+  "kind": "City",
+  "note": "Terah set out from Ur toward Canaan. The southern Mesopotamian identification is traditional but disputed."
+ },
+ {
+  "name": "Heliopolis",
+  "he": "אֹן",
+  "latin": "On",
+  "tribes": [],
+  "alias": "On of Egypt",
+  "sites": [
+   {
+    "site": "Ain Shams",
+    "xy": [
+     31.3075,
+     30.129444
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 41:45",
+   "Gen 41:50",
+   "Gen 46:20"
+  ],
+  "source": "ancient/acd9137/heliopolis",
+  "kind": "City",
+  "note": "Joseph married Asenath, daughter of a priest of On, a center of solar worship near the head of the Nile delta."
+ },
+ {
+  "name": "Rameses",
+  "he": "רַעְמְסֵס",
+  "latin": "Raamses",
+  "tribes": [],
+  "alias": "Raamses · Ramses · Pi-Ramesses",
+  "sites": [
+   {
+    "site": "Qantir",
+    "xy": [
+     31.834217,
+     30.79937
+    ],
+    "score": 509
+   },
+   {
+    "site": "Tell el Daba",
+    "xy": [
+     31.82253,
+     30.786228
+    ],
+    "score": 270
+   },
+   {
+    "site": "Tell el Farama",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 13
+   }
+  ],
+  "refs": [
+   "Gen 47:11",
+   "Ex 1:11",
+   "Ex 12:37"
+  ],
+  "source": "ancient/a079b21/rameses",
+  "kind": "City",
+  "note": "Exodus 1:11 names this store city alongside Pithom. Exodus 12:37 also names it as the departure point. The label does not date the Exodus."
+ },
+ {
+  "name": "Pithom",
+  "he": "פִּתֹם",
+  "latin": "Pitom",
+  "tribes": [],
+  "alias": "Pithom",
+  "sites": [
+   {
+    "site": "Tell er Retaba",
+    "xy": [
+     31.963611,
+     30.5475
+    ],
+    "score": 419
+   },
+   {
+    "site": "Tell el Maskhuta",
+    "xy": [
+     32.099,
+     30.5527
+    ],
+    "score": 171
+   },
+   {
+    "site": "Ain Shams",
+    "xy": [
+     31.3075,
+     30.129444
+    ],
+    "score": 16
+   }
+  ],
+  "refs": [
+   "Ex 1:11"
+  ],
+  "source": "ancient/a3870fe/pithom",
+  "kind": "City",
+  "note": "One of the two store cities built under forced labor in Exodus 1:11. Several sites in the eastern delta have been proposed."
+ },
+ {
+  "name": "Zoan",
+  "he": "צֹעַן",
+  "latin": "Tsoan",
+  "tribes": [],
+  "alias": "Tanis",
+  "sites": [
+   {
+    "site": "Tanis",
+    "xy": [
+     31.88,
+     30.976944
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 13:22",
+   "Ps 78:12",
+   "Ps 78:43"
+  ],
+  "source": "ancient/ac31fee/zoan",
+  "kind": "City",
+  "note": "Psalm 78:12 places the signs in Egypt in the fields of Zoan."
+ },
+ {
+  "name": "Succoth (Egypt)",
+  "he": "סֻכֹּת",
+  "latin": "Sukkot",
+  "tribes": [],
+  "alias": "Succoth of Egypt",
+  "sites": [
+   {
+    "site": "Tell el Maskhuta",
+    "xy": [
+     32.099,
+     30.5527
+    ],
+    "score": 206
+   },
+   {
+    "site": "Jabal Maryam",
+    "xy": [
+     32.3042,
+     30.5467
+    ],
+    "score": 39
+   },
+   {
+    "site": "Tell er Retaba",
+    "xy": [
+     31.963611,
+     30.5475
+    ],
+    "score": 18
+   }
+  ],
+  "refs": [
+   "Ex 12:37",
+   "Ex 13:20",
+   "Num 33:5"
+  ],
+  "source": "ancient/aa28709/succoth-2",
+  "kind": "Camp",
+  "note": "The first encampment after leaving Rameses. This is distinct from Succoth east of the Jordan."
+ },
+ {
+  "name": "Etham",
+  "he": "אֵתָם",
+  "latin": "Etam",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Abu Sefeh",
+    "xy": [
+     32.352252,
+     30.861009
+    ],
+    "score": 135
+   },
+   {
+    "site": "Tell er Retaba",
+    "xy": [
+     31.963611,
+     30.5475
+    ],
+    "score": 72
+   },
+   {
+    "site": "Al Qantarah",
+    "xy": [
+     32.316667,
+     30.85
+    ],
+    "score": 52
+   }
+  ],
+  "refs": [
+   "Ex 13:20",
+   "Num 33:6",
+   "Num 33:7"
+  ],
+  "source": "ancient/a27d0e0/etham",
+  "kind": "Camp",
+  "note": "Exodus places this stop at the edge of the wilderness. Its site remains uncertain."
+ },
+ {
+  "name": "Migdol",
+  "he": "מִגְדֹּל",
+  "latin": "Migdol",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell el Herr",
+    "xy": [
+     32.49286,
+     30.96478
+    ],
+    "score": 236
+   },
+   {
+    "site": "Tell el Maskhuta",
+    "xy": [
+     32.099,
+     30.5527
+    ],
+    "score": 67
+   },
+   {
+    "site": "T-211",
+    "xy": [
+     32.45,
+     30.907
+    ],
+    "score": 57
+   }
+  ],
+  "refs": [
+   "Ex 14:2",
+   "Num 33:7"
+  ],
+  "source": "ancient/a411283/migdol-1",
+  "kind": "City",
+  "note": "A landmark in the description of the camp by the sea. More than one Egyptian fortress bore this name."
+ },
+ {
+  "name": "Pi-hahiroth",
+  "he": "פִּי הַחִירֹת",
+  "latin": "Pi HaHirot",
+  "tribes": [],
+  "alias": "Pi Hahiroth",
+  "sites": [
+   {
+    "site": "plain near Jabal Jinayfah",
+    "xy": [
+     32.46951,
+     30.22518
+    ],
+    "score": 103
+   },
+   {
+    "site": "Tell Defenneh",
+    "xy": [
+     32.171389,
+     30.860556
+    ],
+    "score": 75
+   },
+   {
+    "site": "Tell el Farama",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 45
+   }
+  ],
+  "refs": [
+   "Ex 14:2",
+   "Ex 14:9",
+   "Num 33:7"
+  ],
+  "source": "ancient/ababfd2/pi-hahiroth",
+  "kind": "Camp",
+  "note": "Exodus describes a camp facing the sea. The proposed position is highly uncertain and cannot establish a crossing route."
+ },
+ {
+  "name": "Baal-zephon",
+  "he": "בַּעַל צְפֹן",
+  "latin": "Baal Tsefon",
+  "tribes": [],
+  "alias": "Baal Zephon",
+  "sites": [
+   {
+    "site": "Tell Defenneh",
+    "xy": [
+     32.171389,
+     30.860556
+    ],
+    "score": 339
+   },
+   {
+    "site": "Zahr al Qais",
+    "xy": [
+     33.067,
+     31.21373
+    ],
+    "score": 100
+   },
+   {
+    "site": "Al Mahamdiyah",
+    "xy": [
+     32.66,
+     31.044722
+    ],
+    "score": 43
+   }
+  ],
+  "refs": [
+   "Ex 14:2",
+   "Ex 14:9",
+   "Num 33:7"
+  ],
+  "source": "ancient/a22663b/baal-zephon",
+  "kind": "Landmark",
+  "note": "A landmark opposite the encampment in Exodus 14. Its location is disputed."
+ },
+ {
+  "name": "Marah",
+  "he": "מָרָה",
+  "latin": "Marah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ain Hawarah",
+    "xy": [
+     32.94284,
+     29.34604
+    ],
+    "score": 384
+   },
+   {
+    "site": "Bir Mara",
+    "xy": [
+     32.7,
+     29.96667
+    ],
+    "score": 125
+   },
+   {
+    "site": "Uyun Musa",
+    "xy": [
+     32.658333,
+     29.876944
+    ],
+    "score": 106
+   }
+  ],
+  "refs": [
+   "Ex 15:23",
+   "Ex 15:25",
+   "Ex 15:27"
+  ],
+  "source": "ancient/ad3970d/marah",
+  "kind": "Spring",
+  "note": "The travelers found bitter water here after crossing the sea. The identification is conjectural."
+ },
+ {
+  "name": "Elim",
+  "he": "אֵילִם",
+  "latin": "Elim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Gharandal",
+    "xy": [
+     32.915833,
+     29.254722
+    ],
+    "score": 533
+   },
+   {
+    "site": "Uyun Musa",
+    "xy": [
+     32.658333,
+     29.876944
+    ],
+    "score": 88
+   },
+   {
+    "site": "Wadi ar Raynah",
+    "xy": [
+     32.748056,
+     29.866111
+    ],
+    "score": 14
+   }
+  ],
+  "refs": [
+   "Ex 15:27",
+   "Ex 16:1",
+   "Num 33:9"
+  ],
+  "source": "ancient/a2410c1/elim",
+  "kind": "Spring",
+  "note": "Exodus describes twelve springs and seventy palms at this oasis."
+ },
+ {
+  "name": "Rephidim",
+  "he": "רְפִידִם",
+  "latin": "Refidim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Rufaiyil",
+    "xy": [
+     33.880278,
+     28.623056
+    ],
+    "score": 379
+   },
+   {
+    "site": "Wadi Feiran",
+    "xy": [
+     33.611944,
+     28.7125
+    ],
+    "score": 194
+   },
+   {
+    "site": "Wadi el Sheikh",
+    "xy": [
+     33.681667,
+     28.699444
+    ],
+    "score": 62
+   }
+  ],
+  "refs": [
+   "Ex 17:1",
+   "Ex 17:8",
+   "Ex 19:2"
+  ],
+  "source": "ancient/a05ebb7/rephidim",
+  "kind": "Camp",
+  "note": "A wilderness stop associated with a water shortage and the battle with Amalek."
+ },
+ {
+  "name": "Mount Sinai",
+  "he": "הַר סִינַי",
+  "latin": "Har Sinai",
+  "tribes": [],
+  "alias": "Horeb · Mount Horeb · חֹרֵב · Jebel Musa",
+  "sites": [
+   {
+    "site": "Jebel Musa",
+    "xy": [
+     33.973333,
+     28.539722
+    ],
+    "score": 465
+   },
+   {
+    "site": "Har Karkom",
+    "xy": [
+     34.75,
+     30.283333
+    ],
+    "score": 103
+   },
+   {
+    "site": "Jebel Sin Bishar",
+    "xy": [
+     32.961,
+     29.671
+    ],
+    "score": 89
+   }
+  ],
+  "refs": [
+   "Ex 16:1",
+   "Ex 19:2",
+   "Ex 19:11"
+  ],
+  "source": "ancient/abfba2a/mount-sinai",
+  "kind": "Mountain",
+  "note": "The mountain of the covenant in Exodus 19. Jebel Musa is a traditional proposal. The location and its relationship to Horeb are debated."
+ },
+ {
+  "name": "Mount Hor",
+  "he": "הֹר הָהָר",
+  "latin": "Hor HaHar",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Har Zin",
+    "xy": [
+     35.056872,
+     30.832057
+    ],
+    "score": 336
+   },
+   {
+    "site": "Imaret el Khureisheh",
+    "xy": [
+     34.52912,
+     30.76517
+    ],
+    "score": 114
+   },
+   {
+    "site": "Jebel es Sabha",
+    "xy": [
+     34.43891,
+     30.74704
+    ],
+    "score": 15
+   }
+  ],
+  "refs": [
+   "Num 20:22",
+   "Num 20:23",
+   "Num 20:25"
+  ],
+  "source": "ancient/ad8027f/mount-hor-1",
+  "kind": "Mountain",
+  "note": "Numbers 20 associates this mountain near Edom with Aaron’s death. Its identification is disputed."
+ },
+ {
+  "name": "Mount Seir",
+  "he": "הַר שֵׂעִיר",
+  "latin": "Har Seir",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jebel esh Shera",
+    "xy": [
+     35.3166,
+     30.1843
+    ],
+    "score": 775
+   },
+   {
+    "site": "mountains southwest of the Dead Sea",
+    "xy": [
+     35.134722,
+     30.885
+    ],
+    "score": 73
+   }
+  ],
+  "refs": [
+   "Josh 24:4",
+   "Gen 14:6",
+   "Gen 32:3"
+  ],
+  "source": "ancient/ae981db/mount-seir-1",
+  "kind": "Mountain",
+  "note": "The hill country associated with Esau and Edom. The point represents a range."
+ },
+ {
+  "name": "Mount Lebanon",
+  "he": "הַר הַלְּבָנוֹן",
+  "latin": "Har HaLevanon",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Lebanon",
+    "xy": [
+     36.116389,
+     34.299722
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Judg 3:3"
+  ],
+  "source": "ancient/ac54760/mount-lebanon",
+  "kind": "Mountain",
+  "note": "The Lebanon range forms part of the northern landscape described in Judges 3. The marker represents the range."
+ },
+ {
+  "name": "Kadesh-barnea",
+  "he": "קָדֵשׁ בַּרְנֵעַ",
+  "latin": "Kadesh Barnea",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ain el Qudeirat",
+    "xy": [
+     34.422222,
+     30.648333
+    ],
+    "score": 864
+   },
+   {
+    "site": "Ein Qedeis",
+    "xy": [
+     34.484081,
+     30.583378
+    ],
+    "score": -92
+   }
+  ],
+  "refs": [
+   "Gen 14:7",
+   "Gen 16:14",
+   "Gen 20:1"
+  ],
+  "source": "ancient/ac2cef0/kadesh-barnea",
+  "kind": "Camp",
+  "note": "Israel sent scouts toward Canaan from the wilderness near Kadesh (Numbers 13:26)."
+ },
+ {
+  "name": "Ezion-geber",
+  "he": "עֶצְיֹן גֶּבֶר",
+  "latin": "Etsyon Gever",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jezirat Faraun",
+    "xy": [
+     34.86005,
+     29.462839
+    ],
+    "score": 360
+   },
+   {
+    "site": "Tell el Kheleifeh",
+    "xy": [
+     34.980258,
+     29.547181
+    ],
+    "score": 239
+   },
+   {
+    "site": "Aqaba",
+    "xy": [
+     34.999999,
+     29.530676
+    ],
+    "score": 14
+   }
+  ],
+  "refs": [
+   "Num 33:35",
+   "Num 33:36",
+   "Deut 2:8"
+  ],
+  "source": "ancient/a8e53d5/ezion-geber",
+  "kind": "City",
+  "note": "A wilderness stop and a port associated with Solomon’s fleet (1 Kings 9:26)."
+ },
+ {
+  "name": "Elath",
+  "he": "אֵילַת",
+  "latin": "Elat",
+  "tribes": [],
+  "alias": "Eloth",
+  "sites": [
+   {
+    "site": "Aqaba",
+    "xy": [
+     34.999999,
+     29.530676
+    ],
+    "score": 527
+   },
+   {
+    "site": "Tell el Kheleifeh",
+    "xy": [
+     34.980258,
+     29.547181
+    ],
+    "score": 103
+   },
+   {
+    "site": "Jezirat Faraun",
+    "xy": [
+     34.86005,
+     29.462839
+    ],
+    "score": 28
+   }
+  ],
+  "refs": [
+   "Deut 2:8",
+   "1 Kgs 9:26",
+   "2 Kgs 14:22"
+  ],
+  "source": "ancient/af0ac29/elath",
+  "kind": "City",
+  "note": "A port near the head of the Gulf of Aqaba."
+ },
+ {
+  "name": "Tahpanhes",
+  "he": "תַּחְפַּנְחֵס",
+  "latin": "Tahpanhes",
+  "tribes": [],
+  "alias": "Daphnae",
+  "sites": [
+   {
+    "site": "Tell Defenneh",
+    "xy": [
+     32.171389,
+     30.860556
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Jer 2:16",
+   "Jer 43:7",
+   "Jer 43:8"
+  ],
+  "source": "ancient/adb008c/tahpanhes",
+  "kind": "City",
+  "note": "Jeremiah 43 describes Judean refugees reaching this city after Jerusalem fell."
+ },
+ {
+  "name": "Pelusium",
+  "he": "סִין",
+  "latin": "Sin",
+  "tribes": [],
+  "alias": "Sin of Egypt",
+  "sites": [
+   {
+    "site": "Tell el Farama",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Ezek 30:15",
+   "Ezek 30:16"
+  ],
+  "source": "ancient/aa32a17/pelusium",
+  "kind": "City",
+  "note": "Ezekiel calls Sin a stronghold of Egypt. It is commonly identified with Pelusium."
+ },
+ {
+  "name": "Thebes",
+  "he": "נֹא אָמוֹן",
+  "latin": "No Amon",
+  "tribes": [],
+  "alias": "No-amon",
+  "sites": [
+   {
+    "site": "Thebes",
+    "xy": [
+     32.610278,
+     25.720556
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Jer 46:25",
+   "Ezek 30:14",
+   "Ezek 30:15"
+  ],
+  "source": "ancient/a9674fc/thebes",
+  "kind": "City",
+  "note": "Nahum 3:8 compares Nineveh to this city of Upper Egypt, surrounded by waters."
+ },
+ {
+  "name": "Syene",
+  "he": "סְוֵנֵה",
+  "latin": "Seveneh",
+  "tribes": [],
+  "alias": "Aswan",
+  "sites": [
+   {
+    "site": "Aswan",
+    "xy": [
+     32.899731,
+     24.088919
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Isa 49:12",
+   "Ezek 29:10",
+   "Ezek 30:6"
+  ],
+  "source": "ancient/a8a6a5b/syene",
+  "kind": "City",
+  "note": "Ezekiel 29:10 names Syene near the southern edge of Egypt."
+ },
+ {
+  "name": "Gebal",
+  "he": "גְּבַל",
+  "latin": "Geval",
+  "tribes": [],
+  "alias": "Byblos",
+  "sites": [
+   {
+    "site": "Byblos",
+    "xy": [
+     35.645833,
+     34.119167
+    ],
+    "score": 939
+   }
+  ],
+  "refs": [
+   "Josh 13:5",
+   "1 Kgs 5:18",
+   "Ezek 27:9"
+  ],
+  "source": "ancient/a9a2541/gebal-1",
+  "kind": "City",
+  "note": "A coastal city whose skilled workers appear in Ezekiel’s account of Tyre."
+ },
+ {
+  "name": "Zarephath",
+  "he": "צָרְפַת",
+  "latin": "Tsarfat",
+  "tribes": [],
+  "alias": "Sarepta",
+  "sites": [
+   {
+    "site": "Sarepta",
+    "xy": [
+     35.295136,
+     33.464227
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "1 Kgs 17:9",
+   "1 Kgs 17:10",
+   "Obad 1:20"
+  ],
+  "source": "ancient/a6fa2d3/zarephath",
+  "kind": "City",
+  "note": "Elijah stayed with a widow in this town near Sidon."
+ },
+ {
+  "name": "Arvad",
+  "he": "אַרְוָד",
+  "latin": "Arvad",
+  "tribes": [],
+  "alias": "Arwad",
+  "sites": [
+   {
+    "site": "Arwad",
+    "xy": [
+     35.858333,
+     34.856111
+    ],
+    "score": 895
+   }
+  ],
+  "refs": [
+   "Ezek 27:8",
+   "Ezek 27:11"
+  ],
+  "source": "ancient/afbf1b5/arvad",
+  "kind": "City",
+  "note": "Island port whose sailors appear in Ezekiel 27."
+ },
+ {
+  "name": "Bozrah",
+  "he": "בָּצְרָה",
+  "latin": "Botsrah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Buseira",
+    "xy": [
+     35.603919,
+     30.745843
+    ],
+    "score": 880
+   }
+  ],
+  "refs": [
+   "Gen 36:33",
+   "1 Chr 1:44",
+   "Isa 34:6"
+  ],
+  "source": "ancient/a871210/bozrah-1",
+  "kind": "City",
+  "note": "An Edomite city in the highlands southeast of the Dead Sea."
+ },
+ {
+  "name": "Kir-hareseth",
+  "he": "קִיר חֲרֶשֶׂת",
+  "latin": "Kir Hareset",
+  "tribes": [],
+  "alias": "Kerak",
+  "sites": [
+   {
+    "site": "Kerak",
+    "xy": [
+     35.701389,
+     31.180556
+    ],
+    "score": 805
+   }
+  ],
+  "refs": [
+   "2 Kgs 3:25",
+   "Isa 16:7",
+   "Isa 16:11"
+  ],
+  "source": "ancient/ab55371/kir-hareseth",
+  "kind": "City",
+  "note": "A fortified Moabite city in the campaign described in 2 Kings 3."
+ },
+ {
+  "name": "Abana",
+  "he": "אֲבָנָה",
+  "latin": "Avanah",
+  "tribes": [],
+  "alias": "Barada",
+  "sites": [
+   {
+    "site": "Barada River",
+    "xy": [
+     36.305,
+     33.513542
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "2 Kgs 5:12"
+  ],
+  "source": "ancient/aea17b7/abana",
+  "kind": "River",
+  "note": "One of the rivers of Damascus named by Naaman. The marker gives a representative point."
+ },
+ {
+  "name": "Pharpar",
+  "he": "פַּרְפַּר",
+  "latin": "Parpar",
+  "tribes": [],
+  "alias": "Awaj",
+  "sites": [
+   {
+    "site": "Awaj River",
+    "xy": [
+     36.055535,
+     33.31362
+    ],
+    "score": 600
+   },
+   {
+    "site": "Barbar River",
+    "xy": [
+     36.133333,
+     33.416667
+    ],
+    "score": 39
+   },
+   {
+    "site": "Tora River",
+    "xy": [
+     36.353056,
+     33.540556
+    ],
+    "score": 28
+   }
+  ],
+  "refs": [
+   "2 Kgs 5:12"
+  ],
+  "source": "ancient/a8d054a/pharpar",
+  "kind": "River",
+  "note": "Naaman’s second river of Damascus. The marker represents one proposed identification."
+ },
+ {
+  "name": "Zered",
+  "he": "נַחַל זֶרֶד",
+  "latin": "Nahal Zered",
+  "tribes": [],
+  "alias": "Wadi al Hasa",
+  "sites": [
+   {
+    "site": "Wadi al Hasa",
+    "xy": [
+     35.48533,
+     31.02701
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Deut 2:13",
+   "Deut 2:14"
+  ],
+  "source": "ancient/ab5161f/zered",
+  "kind": "River",
+  "note": "A wadi marking a crossing in Deuteronomy 2. The point is approximate."
+ },
+ {
+  "name": "Brook of Egypt",
+  "he": "נַחַל מִצְרַיִם",
+  "latin": "Nahal Mitsrayim",
+  "tribes": [],
+  "alias": "Wadi el Arish",
+  "sites": [
+   {
+    "site": "Wadi al Arish",
+    "xy": [
+     33.80649,
+     31.145708
+    ],
+    "score": 610
+   },
+   {
+    "site": "Nahal HaBesor",
+    "xy": [
+     34.37568,
+     31.46423
+    ],
+    "score": 115
+   },
+   {
+    "site": "Pelusiac branch of the Nile",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 4
+   }
+  ],
+  "refs": [
+   "Num 34:5",
+   "Josh 15:4",
+   "Josh 15:47"
+  ],
+  "source": "ancient/a7a59b4/brook-of-egypt",
+  "kind": "River",
+  "note": "A southern boundary watercourse in Numbers 34, often identified with Wadi el Arish. This is distinct from the Nile."
+ },
+ {
+  "name": "Hamath",
+  "he": "חֲמָת",
+  "latin": "Hamat",
+  "tribes": [],
+  "alias": "Hama",
+  "sites": [
+   {
+    "site": "Hama",
+    "xy": [
+     36.75,
+     35.1365
+    ],
+    "score": 957
+   }
+  ],
+  "refs": [
+   "2 Sam 8:9",
+   "2 Kgs 14:28",
+   "2 Kgs 18:34"
+  ],
+  "source": "ancient/ac62cbc/hamath-1",
+  "kind": "City",
+  "note": "A city on the Orontes. Riblah lay in the land of Hamath."
+ },
+ {
+  "name": "Arpad",
+  "he": "אַרְפָּד",
+  "latin": "Arpad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Rifat",
+    "xy": [
+     37.094722,
+     36.4725
+    ],
+    "score": 765
+   }
+  ],
+  "refs": [
+   "2 Kgs 18:34",
+   "2 Kgs 19:13",
+   "Isa 10:9"
+  ],
+  "source": "ancient/a173c40/arpad",
+  "kind": "City",
+  "note": "The Assyrian envoy names Arpad and Hamath in his challenge to Jerusalem."
+ },
+ {
+  "name": "Riblah",
+  "he": "רִבְלָה",
+  "latin": "Rivlah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Rableh",
+    "xy": [
+     36.572623,
+     34.459547
+    ],
+    "score": 948
+   }
+  ],
+  "refs": [
+   "2 Kgs 23:33",
+   "2 Kgs 25:6",
+   "2 Kgs 25:20"
+  ],
+  "source": "ancient/ab2bde8/riblah-1",
+  "kind": "City",
+  "note": "Nebuchadnezzar held court here when Zedekiah was brought before him (2 Kings 25:6)."
+ },
+ {
+  "name": "Carchemish",
+  "he": "כַּרְכְּמִישׁ",
+  "latin": "Karkemish",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jerabis",
+    "xy": [
+     38.015,
+     36.829722
+    ],
+    "score": 880
+   }
+  ],
+  "refs": [
+   "2 Chr 35:20",
+   "Isa 10:9",
+   "Jer 46:2"
+  ],
+  "source": "ancient/af6c730/carchemish",
+  "kind": "City",
+  "note": "A strategic crossing of the Euphrates where Babylon defeated Egypt in 605 BC (Jeremiah 46:2)."
+ },
+ {
+  "name": "Gozan",
+  "he": "גּוֹזָן",
+  "latin": "Gozan",
+  "tribes": [],
+  "alias": "Tell Halaf",
+  "sites": [
+   {
+    "site": "Tell Halaf",
+    "xy": [
+     40.03967,
+     36.826785
+    ],
+    "score": 829
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:6",
+   "2 Kgs 18:11",
+   "2 Kgs 19:12"
+  ],
+  "source": "ancient/a924b16/gozan",
+  "kind": "City",
+  "note": "A place named in the account of the Assyrian deportations. The name can also refer to its district."
+ },
+ {
+  "name": "Halah",
+  "he": "חֲלַח",
+  "latin": "Halah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Al Abbasiyah",
+    "xy": [
+     43.19459,
+     36.43173
+    ],
+    "score": 396
+   },
+   {
+    "site": "Tell Halaf",
+    "xy": [
+     40.03967,
+     36.826785
+    ],
+    "score": 76
+   },
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": 52
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:6",
+   "2 Kgs 18:11",
+   "1 Chr 5:26"
+  ],
+  "source": "ancient/abf176f/halah",
+  "kind": "Landmark",
+  "note": "A destination of deportees from Israel. Its identification in northern Mesopotamia is uncertain."
+ },
+ {
+  "name": "Habor",
+  "he": "חָבוֹר",
+  "latin": "Havor",
+  "tribes": [],
+  "alias": "Khabur",
+  "sites": [
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": 879
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:6",
+   "2 Kgs 18:11",
+   "1 Chr 5:26"
+  ],
+  "source": "ancient/af19252/habor",
+  "kind": "River",
+  "note": "A representative point on the Khabur, associated with Gozan in the account of Israel’s exile."
+ },
+ {
+  "name": "Asshur",
+  "he": "אַשּׁוּר",
+  "latin": "Ashshur",
+  "tribes": [],
+  "alias": "Assur · Ashur city",
+  "sites": [
+   {
+    "site": "Assur",
+    "xy": [
+     43.2625,
+     35.456667
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 24:22",
+   "Num 24:24",
+   "Ps 83:8"
+  ],
+  "source": "ancient/a874951/asshur",
+  "kind": "City",
+  "note": "An early Assyrian capital on the Tigris. The same Hebrew name also denotes the wider land and people."
+ },
+ {
+  "name": "Calah",
+  "he": "כֶּלַח",
+  "latin": "Kelah",
+  "tribes": [],
+  "alias": "Nimrud",
+  "sites": [
+   {
+    "site": "Nimrud",
+    "xy": [
+     43.328889,
+     36.098056
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:11",
+   "Gen 10:12"
+  ],
+  "source": "ancient/ae1f807/calah",
+  "kind": "City",
+  "note": "A royal city of Assyria south of Nineveh."
+ },
+ {
+  "name": "Erech",
+  "he": "אֶרֶךְ",
+  "latin": "Erekh",
+  "tribes": [],
+  "alias": "Uruk",
+  "sites": [
+   {
+    "site": "Uruk",
+    "xy": [
+     45.636111,
+     31.322222
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:10",
+   "Ezra 4:9"
+  ],
+  "source": "ancient/a5db1a6/erech",
+  "kind": "City",
+  "note": "Genesis names Erech among the cities of Shinar."
+ },
+ {
+  "name": "Chebar",
+  "he": "נְהַר כְּבָר",
+  "latin": "Nehar Kevar",
+  "tribes": [],
+  "alias": "Kebar · River Chebar",
+  "sites": [
+   {
+    "site": "Shatt en Nil",
+    "xy": [
+     45.230833,
+     32.126944
+    ],
+    "score": 696
+   },
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": -10
+   }
+  ],
+  "refs": [
+   "Ezek 1:1",
+   "Ezek 1:3",
+   "Ezek 3:15"
+  ],
+  "source": "ancient/a3d2f0a/chebar",
+  "kind": "River",
+  "note": "Ezekiel describes visions among the exiles by the Chebar. The point marks a proposed canal near Nippur. Its course is uncertain."
+ },
+ {
+  "name": "Tel-abib",
+  "he": "תֵּל אָבִיב",
+  "latin": "Tel Aviv",
+  "tribes": [],
+  "alias": "Tel Abib",
+  "sites": [
+   {
+    "site": "Nippur",
+    "xy": [
+     45.230833,
+     32.126111
+    ],
+    "score": 585
+   },
+   {
+    "site": "Shatt en Nil",
+    "xy": [
+     45.230833,
+     32.126944
+    ],
+    "score": 177
+   },
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": -2
+   }
+  ],
+  "refs": [
+   "Ezek 3:15"
+  ],
+  "source": "ancient/a10147d/tel-abib",
+  "kind": "Landmark",
+  "note": "Ezekiel visited a community of exiles here by the Chebar. Its exact site is unknown."
+ },
+ {
+  "name": "Susa",
+  "he": "שׁוּשַׁן",
+  "latin": "Shushan",
+  "tribes": [],
+  "alias": "Shushan · Shush",
+  "sites": [
+   {
+    "site": "Shush",
+    "xy": [
+     48.25778,
+     32.18922
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Ezra 4:9",
+   "Neh 1:1",
+   "Est 1:2"
+  ],
+  "source": "ancient/a033b84/susa",
+  "kind": "City",
+  "note": "The Persian court at Susa is the setting of Esther. Nehemiah received news of Jerusalem here."
+ },
+ {
+  "name": "Ecbatana",
+  "he": "אַחְמְתָא",
+  "latin": "Ahmeta",
+  "tribes": [],
+  "alias": "Achmetha · Hamadan",
+  "sites": [
+   {
+    "site": "Tell Hagmatana",
+    "xy": [
+     48.516247,
+     34.8065
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Ezra 6:2"
+  ],
+  "source": "ancient/a212ef7/ecbatana",
+  "kind": "City",
+  "note": "Ezra 6 names the fortress in Media where the record of Cyrus’s decree was found. The name here is biblical Aramaic."
+ },
+ {
+  "name": "Ulai",
+  "he": "אוּלַי",
+  "latin": "Ulai",
+  "tribes": [],
+  "alias": "Ulai Canal",
+  "sites": [
+   {
+    "site": "Ulai canal",
+    "xy": [
+     48.147827,
+     32.409975
+    ],
+    "score": 743
+   },
+   {
+    "site": "Karkheh River",
+    "xy": [
+     47.869402,
+     31.782302
+    ],
+    "score": 87
+   },
+   {
+    "site": "Karun River",
+    "xy": [
+     48.1654,
+     30.4275
+    ],
+    "score": 17
+   }
+  ],
+  "refs": [
+   "Dan 8:2",
+   "Dan 8:16"
+  ],
+  "source": "ancient/a7a7549/ulai",
+  "kind": "River",
+  "note": "Daniel’s vision takes place beside this watercourse near Susa. The point represents one proposed channel."
  }
 ]

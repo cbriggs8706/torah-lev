@@ -39,6 +39,10 @@ import {
 	refuge,
 	confidence,
 	stages,
+	featured,
+	migration,
+	last,
+	defaultStage,
 	next,
 	languages,
 	layers,
@@ -50,7 +54,12 @@ import 'leaflet/dist/leaflet.css'
 import './style.css'
 
 function defaults(n: number) {
-	return '1111' + (n >= 7 ? '1' : '0') + (n >= 6 ? '1' : '0') + '0'
+	return (
+		'1111' +
+		(n >= migration - 1 && n <= migration ? '1' : '0') +
+		(n >= migration - 2 && n <= migration ? '1' : '0') +
+		'0'
+	)
 }
 type Panel = 'search' | 'legend' | 'layers' | 'info' | 'entry' | ''
 function Badge({ e }: { e: Entry }) {
@@ -94,11 +103,19 @@ export default function Explorer() {
 		open('entry')
 		measure(false)
 	}
-	const go = useCallback((n: number) => {
-		period(n)
-		setBits((b) => b.slice(0, 4) + defaults(n).slice(4, 6) + b[6])
-		if (n === 8) play(false)
-	}, [])
+	const go = useCallback(
+		(n: number) => {
+			if (stages[n][5] || stages[i][5]) {
+				pick(undefined)
+				open((p) => (p === 'entry' ? '' : p))
+				engine.current?.frame(n)
+			}
+			period(n)
+			setBits((b) => b.slice(0, 4) + defaults(n).slice(4, 6) + b[6])
+			if (n === last) play(false)
+		},
+		[i],
+	)
 	function toggle(p: Panel) {
 		open(panel === p ? '' : p)
 	}
@@ -128,7 +145,7 @@ export default function Explorer() {
 		else if (start.view)
 			map.setView([start.view.lat, start.view.lng], start.view.z)
 		else {
-			api.reset()
+			api.frame(start.i)
 			if (start.selected && start.selected.from <= start.i)
 				api.focus(start.selected)
 		}
@@ -489,7 +506,19 @@ export default function Explorer() {
 						{panel === 'info' && (
 							<>
 								<h3>{stage[1]}</h3>
+								<small>
+									{stage[4]} {stage[2]}
+								</small>
 								<p>{stage[3]}</p>
+								{featured(i).map((site) => (
+									<button
+										key={site.id}
+										className="linked-site"
+										onClick={() => reveal(site)}
+									>
+										{label(site, lang, i)}
+									</button>
+								))}
 								<p>
 									Read in biblical sequence. Colored areas sketch inheritances,
 									not dated political borders or settlement. Towns provide
@@ -521,7 +550,7 @@ export default function Explorer() {
 										? ' · ' + (label(e, 'en', i) === e.alias ? e.name : e.alias)
 										: ''}
 								</small>
-								{e.from > i && (
+								{(e.from > i || (art && i > migration)) && (
 									<button
 										className="primary"
 										onClick={() => {
@@ -633,20 +662,22 @@ export default function Explorer() {
 					<button
 						className="play"
 						title={playing ? 'Pause' : 'Play'}
-						disabled={i === 8}
+						disabled={i === last}
 						onClick={() => play(!playing)}
 					>
 						{playing ? <Pause /> : <Play />}
 					</button>
 					<button
 						title="Next stage"
-						disabled={i === 8}
+						disabled={i === last}
 						onClick={() => go(next(i))}
 					>
 						<SkipForward />
 					</button>
 					<div className="period">
-						<small>BIBLICAL SEQUENCE · {i + 1} / 9</small>
+						<small>
+							{stage[4] ?? 'BIBLICAL SEQUENCE'} · {i + 1} / {stages.length}
+						</small>
 						<select
 							aria-label="Period"
 							title={stage[3]}
@@ -660,7 +691,10 @@ export default function Explorer() {
 							))}
 						</select>
 					</div>
-					<span>{stage[2]} · Approximate reconstruction</span>
+					<span>{stage[2]}</span>
+					<button title="Period details" onClick={() => toggle('info')}>
+						ⓘ
+					</button>
 					<select
 						title="Playback speed"
 						value={speed}
@@ -675,7 +709,8 @@ export default function Explorer() {
 					<button
 						title="Reset period"
 						onClick={() => {
-							go(5)
+							go(defaultStage)
+							engine.current?.reset()
 							play(false)
 						}}
 					>
@@ -692,29 +727,35 @@ export default function Explorer() {
 							aria-valuetext={stage[1]}
 							type="range"
 							min="0"
-							max="8"
+							max={last}
 							value={i}
 							onChange={(ev) => go(+ev.target.value)}
 						/>
 						<div>
-							{[
-								'Canaan',
-								'Transjordan',
-								'Judah',
-								'Joseph',
-								'Shiloh',
-								'Allotments',
-								'Refuge',
-								'Levi',
-								'Migration',
-							].map((s, j) => (
+							{stages.map((s, j) => (
 								<button
 									title={stages[j][3]}
 									aria-current={i === j}
-									key={s}
+									key={s[0]}
 									onClick={() => go(j)}
 								>
-									{s}
+									<span>
+										{
+											(
+												{
+													abraham: 'Abraham',
+													exodus: 'Exodus',
+													east: 'Jordan',
+													lots: 'Shiloh',
+													levi: 'Levi',
+													divided: 'Kingdoms',
+													fall: 'Fall',
+													persia: 'Persia',
+													nehemiah: 'Nehemiah',
+												} as Record<string, string>
+											)[s[0]]
+										}
+									</span>
 								</button>
 							))}
 						</div>

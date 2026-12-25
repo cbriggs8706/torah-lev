@@ -112,7 +112,9 @@ const { chromium } = require('playwright')
 				await shot('manasseh')
 				await page.getByTitle('Close', { exact: true }).click()
 
-				await page.getByLabel('Period', { exact: true }).selectOption('1')
+				await page
+					.getByLabel('Period', { exact: true })
+					.selectOption({ label: 'Across the Jordan' })
 				await shot('early')
 				assert.equal(await page.locator('.territory').count(), 3)
 				await page.getByTitle('Full screen').click()
@@ -130,12 +132,17 @@ const { chromium } = require('playwright')
 				await page.locator('.entry h3').waitFor()
 				assert.equal(await page.locator('.entry h3').innerText(), 'Shechem')
 				await page.getByTitle('Close', { exact: true }).tap()
+				await page
+					.getByLabel('Period', { exact: true })
+					.selectOption({ label: 'Persian rule' })
 				await page.getByTitle('Playback speed').selectOption('4')
 				await page.getByTitle('Play', { exact: true }).tap()
 				await page.getByTitle('Pause').tap()
 				await page.getByTitle('Play', { exact: true }).tap()
 				await page.waitForFunction(
-					() => document.querySelector('input[type=range]').value === '8',
+					() =>
+						document.querySelector('input[type=range]').value ===
+						document.querySelector('input[type=range]').max,
 				)
 				await page.waitForTimeout(950)
 				assert.ok(await page.getByTitle('Play', { exact: true }).isDisabled())
