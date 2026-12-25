@@ -79,7 +79,11 @@ export default function Explorer() {
 		)
 	const [query, type] = useState(''),
 		[panel, open] = useState<Panel>(
-			selected ? 'entry' : window.innerWidth > 960 ? 'legend' : '',
+			selected
+				? 'entry'
+				: !start.worldView && window.innerWidth > 960
+					? 'legend'
+					: '',
 		)
 	const [collapsed, collapse] = useState(false),
 		[playing, play] = useState(false),
@@ -120,6 +124,7 @@ export default function Explorer() {
 		setBits((b) => b.slice(0, n) + Number(on) + b.slice(n + 1))
 	}
 	function reveal(e: Entry) {
+		if (e.kind === 'River' || e.kind === 'Region') layer(2, true)
 		if (e.kind === 'Tribe') {
 			hide((h) => h.filter((k) => !related(e.id, k)))
 			layer(e.id === 'levi' ? 4 : 0, true)
@@ -138,6 +143,7 @@ export default function Explorer() {
 		map.on('moveend resize', update)
 		if (rotatedView.current)
 			map.setView(rotatedView.current.center, rotatedView.current.zoom)
+		else if (start.worldView && !start.selected) api.biblicalWorld()
 		else if (start.view)
 			map.setView([start.view.lat, start.view.lng], start.view.z)
 		else {
@@ -456,6 +462,17 @@ export default function Explorer() {
 									</label>
 								))}
 								<p>✦ Levitical town · ◆ Refuge · ? Disputed city</p>
+								<button
+									onClick={() => {
+										pick(undefined)
+										open('')
+										layer(1, true)
+										layer(2, true)
+										engine.current?.biblicalWorld()
+									}}
+								>
+									Biblical World
+								</button>
 								<button onClick={() => engine.current?.reset()}>
 									Promised Land
 								</button>
@@ -581,7 +598,12 @@ export default function Explorer() {
 								)}
 								<div className="actions">
 									<button onClick={() => engine.current?.focus(e)}>
-										Zoom to {art ? 'area' : 'site'}
+										Zoom to{' '}
+										{art || e.kind === 'Region'
+											? 'area'
+											: e.kind === 'River'
+												? 'river'
+												: 'site'}
 									</button>
 									{art && (
 										<button

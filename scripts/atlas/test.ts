@@ -130,3 +130,22 @@ test('calendar endpoints are inclusive and gaps stay empty', () => {
 	assert.equal(atYear(calendar, 2), undefined)
 	assert.throws(() => atYear(calendar, 0))
 })
+
+test('Biblical world names resolve across languages and survive sharing', () => {
+	for (const [id, names] of Object.entries({
+		egypt: ['Mitzraim', 'Mitzrayim', 'מִצְרַיִם', 'Egypt'],
+		nile: ['Hayaor', 'Ha-Ye’or', 'הַיְאֹר', 'היאר', 'Nile'],
+		haran: ['Haran', 'Harran', 'חָרָן'],
+		assyria: ['Assyria', 'Ashur', 'אַשּׁוּר'],
+		tigris: ['Hiddekel'],
+		euphrates: ['פרת'],
+		nineveh: ['נינוה'],
+		memphis: ['Nof'],
+		babylon: ['Babel'],
+	})) {
+		const selected = initial('?place=' + id + '&view=32,37,4.8')
+		assert.equal(selected.view?.z, 4.8)
+		assert.equal(selected.selected?.id, id)
+		for (const name of names) assert.equal(search(name)[0]?.id, id, name)
+	}
+})

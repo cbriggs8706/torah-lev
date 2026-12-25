@@ -560,3 +560,11 @@
 		transition: none !important;
 	}
 }
+.atlas .region bdi:first-child {
+	font-size: 1.28em;
+	font-weight: 800;
+	color: #5b371c;
+}
+.atlas .region:hover bdi:first-child {
+	color: white;
+}

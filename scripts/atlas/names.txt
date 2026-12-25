@@ -104,3 +104,7 @@ Edrei|אֶדְרֶעִי|Edrei|Manasseh
 Ashtaroth|עַשְׁתָּרוֹת|Ashtarot|Manasseh
 Salecah|סַלְכָה|Salkhah|Manasseh
 Damascus|דַּמֶּשֶׂק|Dammesek
+Haran|חָרָן|Haran||Harran
+Nineveh|נִינְוֵה|Nineveh||Nineve
+Memphis|נֹף|Nof||Moph
+Babylon 1|בָּבֶל|Bavel||Babel

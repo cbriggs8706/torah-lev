@@ -1,3 +1,4 @@
+import { world, cityNotes } from './world'
 import places from './places.json'
 export const stages = [
 	[
@@ -348,13 +349,14 @@ export const groups: Entry[] = tribes.map(
 	}),
 )
 export const sites: Entry[] = [
+	...world.map((e) => ({ ...e, from: 0, tribes: [] })),
 	...places.map((p) => ({
 		...p,
 		id: p.name.toLowerCase().replaceAll(' ', '-'),
 		kind: p.name.startsWith('Mount') ? 'Mountain' : 'City',
 		from: 0,
 		xy: p.sites[0].xy,
-		note: '',
+		note: cityNotes[p.name] ?? '',
 	})),
 	...geography.map(([name, he, latin, x, y, ref]) => ({
 		name,
@@ -370,10 +372,11 @@ export const sites: Entry[] = [
 	})),
 ]
 export const entries = [...sites, ...groups]
+const searchKey = (value: string) => normalize(value).replace(/['’\s-]/g, '')
 export const search = (q: string) =>
 	entries.filter((e) =>
 		[e.he, e.name, e.latin, e.alias || ''].some((s) =>
-			normalize(s).includes(normalize(q.trim())),
+			searchKey(s).includes(searchKey(q)),
 		),
 	)
 export const related = (id: string, t: string) =>
@@ -416,10 +419,11 @@ export function initial(query: string, pref = '') {
 	const [lat, lng, z] = (q.get('view') || '').split(',').map(Number)
 	return {
 		i: i < 0 ? 5 : i,
+		worldView: q.get('view') === 'world',
 		lang: Object.hasOwn(languages, lang) ? lang : 'hebrew',
 		selected,
 		view:
-			lat >= 24 && lat <= 40 && lng >= 26 && lng <= 45 && z >= 6 && z <= 12
+			lat >= 14 && lat <= 50 && lng >= 16 && lng <= 58 && z >= 4 && z <= 12
 				? { lat, lng, z }
 				: null,
 		hidden: (q.get('hide') || '')

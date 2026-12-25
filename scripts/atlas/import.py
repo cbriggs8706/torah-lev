@@ -14,5 +14,5 @@ for line in open('scripts/atlas/names.txt'):
     refs=[v['readable'] for v in r['verses']]
     refs=list(dict.fromkeys([v for v in refs if v.startswith(('Josh 2','Judg 18'))]+refs))
     places.append(dict(name=name,he=he,latin=latin,tribes=tribes.lower().split(),alias=alias,sites=sites,refs=refs[:3],source='ancient/'+r['id']+'/'+r['url_slug']))
-    if not sites or not (34<sites[0]['xy'][0]<37 and 30<sites[0]['xy'][1]<34):print(name,sites)
+    if not sites or not (26<sites[0]['xy'][0]<45 and 24<sites[0]['xy'][1]<40):print(name,sites)
 json.dump(places,open('app/atlas/places.json','w'),ensure_ascii=False,indent=1)

@@ -3164,5 +3164,97 @@
    "2 Sam 8:5"
   ],
   "source": "ancient/a69c1d4/damascus"
+ },
+ {
+  "name": "Haran",
+  "he": "חָרָן",
+  "latin": "Haran",
+  "tribes": [],
+  "alias": "Harran",
+  "sites": [
+   {
+    "site": "Harran",
+    "xy": [
+     39.032778,
+     36.864444
+    ],
+    "score": 922
+   }
+  ],
+  "refs": [
+   "Gen 11:31",
+   "Gen 11:32",
+   "Gen 12:4"
+  ],
+  "source": "ancient/a6d9af3/haran"
+ },
+ {
+  "name": "Nineveh",
+  "he": "נִינְוֵה",
+  "latin": "Nineveh",
+  "tribes": [],
+  "alias": "Nineve",
+  "sites": [
+   {
+    "site": "Nineveh",
+    "xy": [
+     43.1528,
+     36.3594
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:11",
+   "Gen 10:12",
+   "2 Kgs 19:36"
+  ],
+  "source": "ancient/a70fd5d/nineveh"
+ },
+ {
+  "name": "Memphis",
+  "he": "נֹף",
+  "latin": "Nof",
+  "tribes": [],
+  "alias": "Moph",
+  "sites": [
+   {
+    "site": "Memphis",
+    "xy": [
+     31.253,
+     29.8488
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Isa 19:13",
+   "Jer 2:16",
+   "Jer 44:1"
+  ],
+  "source": "ancient/a8ec269/memphis"
+ },
+ {
+  "name": "Babylon",
+  "he": "בָּבֶל",
+  "latin": "Bavel",
+  "tribes": [],
+  "alias": "Babel",
+  "sites": [
+   {
+    "site": "Babylon",
+    "xy": [
+     44.422222,
+     32.543333
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:24",
+   "2 Kgs 17:30",
+   "2 Kgs 20:12"
+  ],
+  "source": "ancient/a217d18/babylon-1"
  }
 ]

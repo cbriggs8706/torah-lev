@@ -2,6 +2,8 @@ import L from 'leaflet'
 type GeoJsonObject = Parameters<typeof L.geoJSON>[0]
 import coast from './coast.json'
 import borders from './borders.json'
+import rivers from './rivers.json'
+import { cityNotes } from './world'
 import water from './water.json'
 import {
 	visible,
@@ -16,7 +18,7 @@ import {
 	type Entry,
 } from './model'
 export const coord = ([x, y]: number[]) => L.latLng(y, x)
-const bounds = L.latLngBounds([24, 26], [40, 45])
+const bounds = L.latLngBounds([14, 16], [50, 58])
 const wet = {
 	color: '#397d94',
 	weight: 1.4,
@@ -67,7 +69,7 @@ export function createMap(
 		crs: east ? eastUp : L.CRS.EPSG3857,
 		attributionControl: false,
 		zoomControl: false,
-		minZoom: 6,
+		minZoom: 4,
 		maxZoom: 12,
 		zoomSnap: 0.1,
 		maxBounds: bounds,
@@ -93,7 +95,17 @@ export function createMap(
 		}).on('click', () => select(t))
 		return { polygon, t }
 	})
+	const waterways = Object.entries(rivers).map(([id, geometry]) => {
+		const river = sites.find((s) => s.id === id)!
+		const path = L.geoJSON(geometry as GeoJsonObject, {
+			pane: 'water',
+			style: { color: '#397d94', weight: 2.5 },
+			bubblingMouseEvents: false,
+		}).on('click', () => select(river))
+		return { id, path }
+	})
 	const hydro = L.layerGroup([
+		...waterways.map((r) => r.path),
 		L.geoJSON(water.lakes as GeoJsonObject, {
 			pane: 'water',
 			style: wet,
@@ -113,7 +125,17 @@ export function createMap(
 			{ padding: [14, 14], animate: false },
 		)
 	}
+	function biblicalWorld() {
+		map.fitBounds(
+			[
+				[27.4, 29.7],
+				[37.1, 44.5],
+			],
+			{ padding: [32, 40], animate: false },
+		)
+	}
 	function focus(e: Entry) {
+		const zoom = e.kind === 'Region' ? 7.5 : e.kind === 'River' ? 8 : 10
 		const offset = window.innerWidth > 760 ? L.point(155, 0) : L.point(0, -90)
 		if (e.kind === 'Tribe') {
 			const box = L.latLngBounds([])
@@ -131,8 +153,8 @@ export function createMap(
 			})
 		} else
 			map.setView(
-				map.unproject(map.project(coord(e.xy), 10).subtract(offset), 10),
-				10,
+				map.unproject(map.project(coord(e.xy), zoom).subtract(offset), zoom),
+				zoom,
 				{ animate: false },
 			)
 	}
@@ -161,6 +183,13 @@ export function createMap(
 						dashArray: hit ? '6 3' : '',
 					})
 					.addTo(map)
+		}
+		for (const { id, path } of waterways) {
+			const chosen = selected?.id === id
+			path.setStyle({
+				color: chosen ? '#005976' : '#397d94',
+				weight: chosen ? 5 : 2.5,
+			})
 		}
 		if (on(2)) hydro.addTo(map)
 		else hydro.remove()
@@ -299,9 +328,24 @@ export function createMap(
 				},
 			).addTo(labels)
 		if (selected && selected.kind !== 'Tribe')
-			mark(selected, selected.xy, 'chosen', '●')
+			mark(
+				selected,
+				selected.xy,
+				'chosen',
+				selected.kind === 'Region' ? '' : '●',
+			)
+		for (const e of sites) {
+			if (e === selected) continue
+			if (on(2) && e.kind === 'Region' && (e.id !== 'canaan' || z < 6.4))
+				mark(e, e.xy, 'region', '')
+			if (on(1) && e.name === 'Haran') mark(e, e.xy, 'city', '•')
+		}
+		for (const e of sites)
+			if (on(2) && e !== selected && e.kind === 'River')
+				mark(e, e.xy, 'nature', '')
 		for (const t of groups)
 			if (visible(t, i, on(0), hidden) && t.xy[0]) {
+				if (z < 6.4 && !active) continue
 				const style = 'territory ' + (related(active, t.id) ? 'chosen' : '')
 				if (visible(t, i, on(0), hidden, true)) mark(t, t.xy, style, '')
 				if (t.id === 'manasseh') mark(t, [36.08, 32.82], style, '')
@@ -316,19 +360,27 @@ export function createMap(
 						  (i === 8 && s.name === 'Dan')
 						? '●'
 						: ''
-		const cities = sites.filter((s) => s.kind === 'City' && s !== selected)
+		const cities = sites.filter(
+			(s) => s.kind === 'City' && s !== selected && s.name !== 'Haran',
+		)
 		for (const e of cities)
 			if (special(e)) mark(e, e.xy, 'important', special(e))
 		if (on(2))
 			for (const e of sites.filter(
-				(s) => s.kind !== 'City' && s !== selected,
+				(s) => ['Geography', 'Mountain'].includes(s.kind) && s !== selected,
 			)) {
-				if (e.kind === 'Mountain' && z < 8.2) continue
+				if (z < 6.4 || (e.kind === 'Mountain' && z < 8.2)) continue
 				mark(e, e.xy, 'nature', e.kind === 'Mountain' ? '▲' : '')
 			}
 		if (on(1))
 			cities.forEach((e, j) => {
-				if (!special(e) && (j < 14 || (z >= 9.2 && j < 45) || z >= 10))
+				if (
+					!special(e) &&
+					(Object.hasOwn(cityNotes, e.name) ||
+						(z >= 6.4 && j < 14) ||
+						(z >= 9.2 && j < 45) ||
+						z >= 10)
+				)
 					mark(
 						e,
 						e.xy,
@@ -338,5 +390,5 @@ export function createMap(
 			})
 		placeLabels()
 	}
-	return { map, draw, focus, reset }
+	return { map, draw, focus, reset, biblicalWorld }
 }
