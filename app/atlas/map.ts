@@ -144,7 +144,7 @@ export function createMap(
 		map.fitBounds(L.latLngBounds(points), {
 			paddingTopLeft: [52, Math.min(60, map.getSize().y / 5)],
 			paddingBottomRight: [
-				stages[i][6] ? 108 : 68,
+				108,
 				Math.min(83, map.getSize().y / 4),
 			],
 			maxZoom: 10.5,
@@ -266,7 +266,7 @@ export function createMap(
 			sample.remove()
 			const tools = el.parentElement?.querySelector<HTMLElement>('.tools')
 			const occupied: number[][] = []
-			if (stages[i][6] && tools)
+			if (tools)
 				occupied.push([
 					tools.offsetLeft + tools.offsetWidth / 2,
 					tools.offsetTop + tools.offsetHeight / 2,
