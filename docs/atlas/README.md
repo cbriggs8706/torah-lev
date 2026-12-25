@@ -26,3 +26,11 @@ The URL holds period, language, center and zoom, selected place or tribe, hidden
 Run `pnpm test:atlas`, `pnpm exec tsc -p tsconfig.atlas.json`, and `pnpm exec eslint app/atlas scripts/atlas`. For browser checks run the app with a local test environment, install Playwright in a temporary prefix and run `NODE_PATH=/tmp/check/node_modules node scripts/atlas/browser.js` with Chromium installed. Set ATLAS_URL to change the local origin. The script captures the following views.
 
 [Desktop](desktop.png) · [Mobile](mobile.png) · [Completed](completed.png) · [Judah](judah.png) · [Manasseh](manasseh.png) · [Unpointed](unpointed.png) · [Bilingual](bilingual.png) · [Transjordan](early.png) · [Shechem](city.png) · [Fullscreen](fullscreen.png)
+
+## Review evidence
+
+Seven atlas tests, the polygon assertions, isolated TypeScript, atlas lint, the flashcard scheduler and the main branch sidebar regression passed. The repository compiler check needed TypeScript 6 deprecation handling for the existing downlevelIteration option and reported unrelated errors including API handler parameter types and missing pg declarations. The isolated config inherits strict checking and targets the atlas. The existing Next build configuration skips type validation.
+
+Chromium passed the final automated run at widths 375, 390, 430, 768, 1024, 1440 and 1920, plus 844 × 390 landscape. The run checked page width, tribal selection, Transjordan visibility, label modes, fullscreen, Hebrew search, shared URL restoration, touch panning, pinch zoom, distance measurement, playback, pause, terminal stop and keyboard reset. Screenshots were checked visually. This is emulation on Linux. Physical iOS and Android testing remains open.
+
+The network blocked Google Fonts. Verification used local Fontsource copies of Frank Ruhl Libre, Nunito and EB Garamond through Next's test font response setting, substituting Nunito for unused families. No font changes to production. Node 24 used the no-experimental-strip-types option for the existing Tailwind configuration. Database URLs were pointed at localhost.

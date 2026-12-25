@@ -1,11 +1,11 @@
 import {
 	BookAudio,
-	BookOpen,
 	BookDashed,
-	Map as MapIcon,
+	BookOpen,
 	Brain,
 	HeartHandshake,
 	Library,
+	Map as MapIcon,
 	NotebookPen,
 	ScrollText,
 	Star,
