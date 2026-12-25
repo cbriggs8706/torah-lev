@@ -387,7 +387,10 @@
 	font-display: swap;
 }
 .eretz [lang='he'] {
-	font: 700 var(--he-size, 28px)/1.45 'Eretz Tinos', 'Times New Roman', serif;
+	font:
+		700 var(--he-size, 28px)/1.45 'Eretz Tinos',
+		'Times New Roman',
+		serif;
 	letter-spacing: normal;
 }
 .eretz bdi[lang='he'] {
@@ -401,4 +404,31 @@
 }
 .eretz .herd article > b[lang='he'] {
 	--he-size: 38px;
+}
+.eretzScroll {
+	height: 100%;
+	overflow: auto;
+	container-type: inline-size;
+}
+.eretzScroll .eretz {
+	min-height: 100%;
+}
+@container (max-width: 730px) {
+	.eretz .valley {
+		grid-template-columns: min(100%, 580px);
+		gap: 12px;
+	}
+	.eretz .terrain .landmark {
+		padding: 0 10px;
+		font-size: 14px;
+	}
+}
+@media (max-width: 1023px) {
+	.eretz button.villageMenu {
+		display: none;
+	}
+}
+.eretz button.villageMenu {
+	color: var(--paper);
+	margin: 0;
 }

@@ -26,7 +26,7 @@ import {
 	Check,
 	Share2,
 } from 'lucide-react'
-import { createMap } from './map'
+import { createMap, type MapRoute } from './map'
 import {
 	label,
 	neighbors,
@@ -69,8 +69,20 @@ function Badge({ e }: { e: Entry }) {
 		<Image src={'/tribes/' + e.id + '.svg'} width={25} height={25} alt="" />
 	)
 }
-export default function Explorer() {
-	const [start] = useState(() => initial(location.search))
+type Navigation = MapRoute & {
+	footer: React.ReactNode
+	select: (entry: Entry) => void
+	action: (entry: Entry) => React.ReactNode
+}
+export default function Explorer({ navigation }: { navigation?: Navigation }) {
+	const embedded = !!navigation
+	const nav = useRef(navigation)
+	useEffect(() => {
+		nav.current = navigation
+	}, [navigation])
+	const [start] = useState(() =>
+		initial(embedded ? '?share=1&up=north&lang=en' : location.search),
+	)
 	const [i, period] = useState(start.i),
 		[lang, language] = useState(start.lang),
 		[selected, pick] = useState(start.selected)
@@ -101,6 +113,14 @@ export default function Explorer() {
 	}
 
 	function choose(e: Entry) {
+		if (nav.current?.stops.includes(e)) {
+			nav.current.select(e)
+			if (e.kind === 'Game') {
+				pick(undefined)
+				open('')
+				return
+			}
+		}
 		play(false)
 		pick(e)
 		open('entry')
@@ -148,7 +168,14 @@ export default function Explorer() {
 		else if (start.view)
 			map.setView([start.view.lat, start.view.lng], start.view.z)
 		else {
-			api.frame(start.i)
+			if (nav.current)
+				map.fitBounds(
+					L.latLngBounds(
+						nav.current.stops.map((e) => L.latLng(e.xy[1], e.xy[0])),
+					),
+					{ padding: [46, 38], animate: false },
+				)
+			else api.frame(start.i)
 			if (start.selected && start.selected.from <= start.i)
 				api.focus(start.selected)
 		}
@@ -177,7 +204,8 @@ export default function Explorer() {
 	}, [start, east])
 	useEffect(() => {
 		if (!view) return
-		engine.current?.draw(i, lang, bits, hidden, selected)
+		engine.current?.draw(i, lang, bits, hidden, selected, navigation)
+		if (navigation) return
 		const q = new URLSearchParams({
 			up: east ? 'east' : 'north',
 			period: stages[i][0],
@@ -189,7 +217,7 @@ export default function Explorer() {
 			q.set(selected.kind === 'Tribe' ? 'tribe' : 'place', selected.id)
 		if (hidden.length) q.set('hide', hidden.join(','))
 		history.replaceState(history.state, '', '?' + q)
-	}, [view, i, lang, bits, selected, hidden, east])
+	}, [view, i, lang, bits, selected, hidden, east, navigation])
 	useEffect(() => {
 		if (!playing) return
 		const timer = setTimeout(() => go(next(i)), 3000 / speed)
@@ -270,16 +298,18 @@ export default function Explorer() {
 						}}
 					/>
 				</div>
-				<button
-					className="masei-open"
-					title="All 42 stops of Parshat Masei"
-					onClick={() => {
-						play(false)
-						toggle('masei')
-					}}
-				>
-					Masei · 42
-				</button>
+				{!embedded && (
+					<button
+						className="masei-open"
+						title="All 42 stops of Parshat Masei"
+						onClick={() => {
+							play(false)
+							toggle('masei')
+						}}
+					>
+						Masei · 42
+					</button>
+				)}
 				<label title="Label language">
 					<Languages size={19} />
 					<select
@@ -348,22 +378,24 @@ export default function Explorer() {
 					>
 						<Ruler />
 					</button>
-					<button
-						title="Share view"
-						onClick={async () => {
-							const link = new URL(location.href)
-							link.searchParams.set('share', '1')
-							try {
-								await navigator.clipboard.writeText(link.href)
-								share('Link copied')
-							} catch {
-								window.prompt('Copy this view link', link.href)
-							}
-							setTimeout(() => share(''), 2200)
-						}}
-					>
-						<Share2 />
-					</button>
+					{!embedded && (
+						<button
+							title="Share view"
+							onClick={async () => {
+								const link = new URL(location.href)
+								link.searchParams.set('share', '1')
+								try {
+									await navigator.clipboard.writeText(link.href)
+									share('Link copied')
+								} catch {
+									window.prompt('Copy this view link', link.href)
+								}
+								setTimeout(() => share(''), 2200)
+							}}
+						>
+							<Share2 />
+						</button>
+					)}
 					<button
 						title="Atlas guide and sources"
 						onClick={() => toggle('info')}
@@ -608,6 +640,7 @@ export default function Explorer() {
 								{art && <Badge e={e} />}
 								<h1 dir="rtl">{label(e, 'hebrew', i)}</h1>
 								<h3>{label(e, 'en', i)}</h3>
+								{navigation?.action(e)}
 								{camp && (
 									<div className="pesukim">
 										<div className="row">
@@ -758,120 +791,127 @@ export default function Explorer() {
 				)}
 				<div className="credit">Natural Earth · OpenBible.info CC BY 4.0</div>
 			</section>
-			<footer>
-				<div className="controls">
-					<button
-						title="Previous stage"
-						disabled={!i}
-						onClick={() => go(i - 1)}
-					>
-						<SkipBack />
-					</button>
-					<button
-						className="play"
-						title={playing ? 'Pause' : 'Play'}
-						disabled={i === last}
-						onClick={() => play(!playing)}
-					>
-						{playing ? <Pause /> : <Play />}
-					</button>
-					<button
-						title="Next stage"
-						disabled={i === last}
-						onClick={() => go(next(i))}
-					>
-						<SkipForward />
-					</button>
-					<div className="period">
-						<small>
-							{periodDate(i)} · {i + 1} / {stages.length}
-						</small>
-						<select
-							aria-label="Period"
-							title={stage[3]}
-							value={i}
-							onChange={(ev) => go(+ev.target.value)}
+			{navigation ? (
+				navigation.footer
+			) : (
+				<footer>
+					<div className="controls">
+						<button
+							title="Previous stage"
+							disabled={!i}
+							onClick={() => go(i - 1)}
 						>
-							{stages.map((s, j) => (
-								<option value={j} key={s[0]}>
-									{s[1]}
+							<SkipBack />
+						</button>
+						<button
+							className="play"
+							title={playing ? 'Pause' : 'Play'}
+							disabled={i === last}
+							onClick={() => play(!playing)}
+						>
+							{playing ? <Pause /> : <Play />}
+						</button>
+						<button
+							title="Next stage"
+							disabled={i === last}
+							onClick={() => go(next(i))}
+						>
+							<SkipForward />
+						</button>
+						<div className="period">
+							<small>
+								{periodDate(i)} · {i + 1} / {stages.length}
+							</small>
+							<select
+								aria-label="Period"
+								title={stage[3]}
+								value={i}
+								onChange={(ev) => go(+ev.target.value)}
+							>
+								{stages.map((s, j) => (
+									<option value={j} key={s[0]}>
+										{s[1]}
+									</option>
+								))}
+							</select>
+						</div>
+						<span>{stage[2]}</span>
+						<button title="Period details" onClick={() => toggle('info')}>
+							ⓘ
+						</button>
+						<select
+							title="Playback speed"
+							value={speed}
+							onChange={(ev) => rate(+ev.target.value)}
+						>
+							{[0.5, 1, 2, 4].map((n) => (
+								<option key={n} value={n}>
+									{n}×
 								</option>
 							))}
 						</select>
+						<button
+							title="Reset period"
+							onClick={() => {
+								go(defaultStage)
+								engine.current?.reset()
+								play(false)
+							}}
+						>
+							<RotateCcw />
+						</button>
+						<button
+							title="Toggle timeline"
+							onClick={() => collapse(!collapsed)}
+						>
+							{collapsed ? <ChevronUp /> : <ChevronDown />}
+						</button>
 					</div>
-					<span>{stage[2]}</span>
-					<button title="Period details" onClick={() => toggle('info')}>
-						ⓘ
-					</button>
-					<select
-						title="Playback speed"
-						value={speed}
-						onChange={(ev) => rate(+ev.target.value)}
-					>
-						{[0.5, 1, 2, 4].map((n) => (
-							<option key={n} value={n}>
-								{n}×
-							</option>
-						))}
-					</select>
-					<button
-						title="Reset period"
-						onClick={() => {
-							go(defaultStage)
-							engine.current?.reset()
-							play(false)
-						}}
-					>
-						<RotateCcw />
-					</button>
-					<button title="Toggle timeline" onClick={() => collapse(!collapsed)}>
-						{collapsed ? <ChevronUp /> : <ChevronDown />}
-					</button>
-				</div>
-				{!collapsed && (
-					<div className="track">
-						<input
-							aria-label="Biblical sequence"
-							aria-valuetext={stage[1]}
-							type="range"
-							min="0"
-							max={last}
-							value={i}
-							onChange={(ev) => go(+ev.target.value)}
-						/>
-						<div>
-							{stages.map((s, j) => {
-								const caption = (
-									{
-										ur: 'Avraham',
-										exodus: 'Masei',
-										sinai: 'Sinai',
-										'mount-shepher': 'Shepher',
-										ezion: 'Ezion',
-										canaan: 'Canaan',
+					{!collapsed && (
+						<div className="track">
+							<input
+								aria-label="Biblical sequence"
+								aria-valuetext={stage[1]}
+								type="range"
+								min="0"
+								max={last}
+								value={i}
+								onChange={(ev) => go(+ev.target.value)}
+							/>
+							<div>
+								{stages.map((s, j) => {
+									const caption = (
+										{
+											ur: 'Avraham',
+											exodus: 'Masei',
+											sinai: 'Sinai',
+											'mount-shepher': 'Shepher',
+											ezion: 'Ezion',
+											canaan: 'Canaan',
 
-										fall: 'Fall',
-										nehemiah: 'Nehemiah',
-									} as Record<string, string>
-								)[s[0]]
-								return (
-									caption && (
-										<button
-											style={{ left: (100 * j) / last + '%' }}
-											key={s[0]}
-											title={s[1]}
-											aria-current={i === j}
-											onClick={() => go(j)}
-										>
-											{caption}
-										</button>
+											fall: 'Fall',
+											nehemiah: 'Nehemiah',
+										} as Record<string, string>
+									)[s[0]]
+									return (
+										caption && (
+											<button
+												style={{ left: (100 * j) / last + '%' }}
+												key={s[0]}
+												title={s[1]}
+												aria-current={i === j}
+												onClick={() => go(j)}
+											>
+												{caption}
+											</button>
+										)
 									)
-								)
-							})}
+								})}
+							</div>
 						</div>
-					</div>
-				)}
-			</footer>
+					)}
+				</footer>
+			)}
 		</section>
 	)
 }

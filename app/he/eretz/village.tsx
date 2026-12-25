@@ -3,9 +3,9 @@ import { Travel, Improvements } from './travel'
 import { towns, destination, travelStock, home, workshops } from './roads'
 import { inlineHebrew } from './inline-hebrew'
 import { useEffect, useState, useRef } from 'react'
-import Link from 'next/link'
+import dynamic from 'next/dynamic'
+import { SidebarTrigger } from '@/components/ui/sidebar'
 import {
-	ArrowLeft,
 	Volume2,
 	VolumeX,
 	Wheat,
@@ -41,6 +41,10 @@ import { gifts, readJournal, type Lesson } from './curriculum'
 import Loading from './loading'
 import './village.css'
 
+const TravelAtlas = dynamic(() => import('./atlas'), {
+	ssr: false,
+	loading: Loading,
+})
 const benefits = [
 	'Keep 2 wheat per harvest',
 	'Gather 2 wool per shearing',
@@ -116,7 +120,7 @@ export default function Village({
 		stop()
 		enter([])
 		go(view)
-		window.scrollTo(0, 0)
+		document.querySelector('.eretzScroll')?.scrollTo(0, 0)
 	}
 	const completed = book.progress[book.lesson]
 	const current = lesson.steps[completed]
@@ -168,7 +172,10 @@ export default function Village({
 		portrait.src = '/eretz/merchant.webp'
 		load(true)
 		const timer = setInterval(() => {
-			if (!document.hidden && !document.querySelector('.eretz dialog[open]'))
+			if (
+				!document.hidden &&
+				!document.querySelector('.eretz dialog[open],.eretzAtlas')
+			)
 				set((old) => ({ ...old, seconds: old.seconds + 1 }))
 		}, 1000)
 		return () => clearInterval(timer)
@@ -222,7 +229,7 @@ export default function Village({
 			if (goalTown === home) {
 				set((old) => ({ ...old, town: 0 }))
 				go(null)
-				window.scrollTo(0, 0)
+				document.querySelector('.eretzScroll')?.scrollTo(0, 0)
 			} else travel('map')
 			return
 		}
@@ -322,357 +329,381 @@ export default function Village({
 			visit={visit}
 		/>
 	)
+	if (road === 'map')
+		return (
+			<TravelAtlas
+				town={town}
+				goal={goalTown}
+				visited={s.visited}
+				lesson={book.lesson}
+				salt={s.salt}
+				close={() => go(null)}
+				choose={(name, n) => {
+					if (n) pick(n)
+					set((old) => ({
+						...old,
+						town: name === home ? 0 : old.town,
+						bound: name === town ? 0 : towns.indexOf(name),
+					}))
+					go(null)
+				}}
+			/>
+		)
 	return (
-		<main className="eretz">
-			<header>
-				<Link href="/he/learn" aria-label="Return to TorahLev">
-					<ArrowLeft />
-				</Link>
-				<h1>
-					Eretz <span lang="he">ארץ</span>
-				</h1>
-				<small>
-					{night ? <Moon /> : <Sun />} Day {day}
-				</small>
-				<button
-					aria-label={sound ? 'Mute' : 'Enable sound'}
-					onClick={() => {
-						mute(!sound)
-						stop()
-					}}
-				>
-					{sound ? <Volume2 /> : <VolumeX />}
-				</button>
-			</header>
-			{road || s.bound || town !== home ? (
-				<Travel
-					stock={s}
-					update={set}
-					n={book.lesson}
-					goal={goalTown}
-					words={roadWords}
-					play={speak}
-					stop={stop}
-					issue={issue}
-					sound={sound}
-					leave={() => go(null)}
-					study={() => begin(current ? completed : 0)}
-					journal={journal}
-					pick={pick}
-					startMap={road === 'map'}
-					key={road || 'away'}
-				/>
-			) : order.length > 0 ? (
-				<Farm
-					mode={farmMode}
-					lessonTask={
-						current?.place === 'Flock' ? () => begin(completed) : undefined
-					}
-					lessonNumber={book.lesson}
-					stop={stop}
-					doubleWool={s.level >= 2}
-					animals={animals}
-					order={order}
-					play={speak}
-					sound={sound}
-					issue={issue}
-					leave={() => {
-						stop()
-						enter([])
-					}}
-					chores={s.chores}
-					tend={(index, task) =>
-						set((old) => tend(old, index, animals[index].kind, task))
-					}
-					reset={() => {
-						set((old) => ({ ...old, chores: 0 }))
-						if (farmMode === 'audio') speak(animals[order[0]])
-					}}
-				/>
-			) : (
-				<section className="valley">
-					<div className={'terrain' + (night ? ' night' : '')}>
-						<Improvements stock={s} />
-						<Neighbors
-							taskPlace={goalTown === home ? current?.place : undefined}
-							taskNumber={book.lesson}
-							study={() => begin(completed)}
-							busy={!!place || index !== null}
-							lines={lines}
-							play={speak}
-							stop={stop}
-							sound={sound}
-							issue={issue}
-							open={open}
-						/>
-						{coords.map(([left, top], i) => (
-							<button
-								key={i}
-								aria-label={places[i]}
-								className={
-									'landmark' +
-									(next === places[i] ? ' suggested' : '') +
-									(goalTown === home && current?.place === places[i]
-										? ' studyMark'
-										: '')
-								}
-								style={{ left: left + '%', top: top + '%' }}
-								onClick={() => open(places[i])}
-							>
-								{places[i]}
-							</button>
-						))}
-						{upgrades.slice(0, s.level).map((name, i) => (
-							<span
-								key={name}
-								style={{
-									left: [84, 52, 12][i] + '%',
-									top: [74, 7, 36][i] + '%',
-								}}
-							>
-								{name}
-							</span>
-						))}
-					</div>
-					<aside>
-						<button className="roadLink" onClick={() => travel('map')}>
-							Explore Israel ·{' '}
-							{goalTown !== home ? '✦ ' + goalTown : 'Travel map'} →
-						</button>
-						{journal()}
-						{(workshops(s).length > 0 || s.rack || s.tent || s.lamps > 0) && (
-							<button className="build" onClick={() => travel('local')}>
-								Household workshops {s.rack ? '· Curing rack' : ''}{' '}
-								{s.tent ? '· Guest tent' : ''} {s.lamps ? '· Lamps lit' : ''}
-							</button>
-						)}
-						<div className="stores">
-							{goods.map(([key, Icon]) => (
-								<div key={key}>
-									<Icon />
-									{s[key]}
-									<small>{key === 'wood' ? 'timber' : key}</small>
-								</div>
-							))}
-						</div>
-						<article>
-							<small>Judean hills · {s.meals} meals shared</small>
-							<h2>
-								{next === 'Build'
-									? upgrades[s.level]
-									: s.bread
-										? 'Bread for the family'
-										: 'The household table'}
-							</h2>
-							<p>{descriptions[next]}.</p>
-							<button className="primary" onClick={() => open(next)}>
-								{next === 'Build'
-									? 'Build ' + upgrades[s.level]
-									: 'Visit ' + next}{' '}
-								→
-							</button>
-						</article>
-						<button
-							className="build"
-							disabled={s.level >= 3}
-							onClick={() => open('Build')}
-						>
-							<Hammer /> {upgrades[s.level] || 'Village complete'} ·{' '}
-							{s.level < 3 ? s.wood + '/2 timber' : '3/3'}
-						</button>
-						<small>
-							{saved
-								? 'Saved on this device'
-								: 'Storage unavailable · session only'}
-						</small>
-					</aside>
-				</section>
-			)}
-			<dialog
-				ref={dialog}
-				onClose={() => {
-					visit(null)
-					stop()
-				}}
-				className={place === 'Market' ? 'merchant' : ''}
-			>
-				<button
-					className="close"
-					aria-label="Back to village"
-					onClick={() => dialog.current?.close()}
-				>
-					<X />
-				</button>
-				<article key={action}>
-					{current?.place === action && !summary && !confirmed && (
-						<button
-							className="primary"
-							onClick={() => {
-								dialog.current?.close()
-								begin(completed)
-							}}
-						>
-							Lesson {book.lesson} · {lesson.title} →
-						</button>
-					)}
+		<div className="eretzScroll">
+			<div className="eretz">
+				<header>
+					<SidebarTrigger className="villageMenu" />
+					<h1>
+						Eretz <span lang="he">ארץ</span>
+					</h1>
 					<small>
-						{place === 'Market' ? 'Grain merchant' : place} ·{' '}
-						{descriptions[action]}
+						{night ? <Moon /> : <Sun />} Day {day}
 					</small>
-					{summary ? (
-						<>
-							<h2>{inlineHebrew(summary)}</h2>
-							<button
-								className="primary"
-								onClick={() => dialog.current?.close()}
-							>
-								Return to village
-							</button>
-						</>
-					) : confirmed ? (
-						<>
-							<h2 lang="he" dir="rtl">
-								מַה תְּבַקֵּשׁ?
-							</h2>
-							<p>What do you seek? Give 1 wool for 1 wheat?</p>
-							<p lang="he" dir="rtl" className="text-2xl">
-								חִטָּה אֲבַקֵּשׁ
-							</p>
-							<p>I seek wheat.</p>
-							<button className="primary" onClick={() => complete(action)}>
-								Confirm trade
-							</button>
-						</>
-					) : (
-						<>
-							{practice && <small>Practice only · Gather supplies first</small>}
-							<div className="matchPrompt" data-mode={mode}>
-								{mode === 'picture' ? (
-									<>
-										<h2>Which picture matches?</h2>
-										<b lang="he" dir="rtl">
-											{target.he}
-										</b>
-									</>
-								) : mode === 'audio' ? (
-									<>
-										<h2>Which word did you hear?</h2>
-										<button className="primary" onClick={() => speak(target)}>
-											<Volume2 /> Listen again
-										</button>
-										{issue && (
-											<p>
-												Choose the Hebrew for <strong>{target.en}</strong>.
-											</p>
-										)}
-									</>
-								) : (
-									<>
-										<h2>
-											{inlineHebrew(
-												action === 'Market' && words.length
-													? 'שָׁלוֹם! Let’s practice before we trade.'
-													: prompts[action],
-											)}
-										</h2>
-										<p>
-											Choose the Hebrew for <strong>{target.en}</strong>.
-										</p>
-									</>
-								)}
-							</div>
-							<div
-								className={mode === 'picture' ? 'answers pictures' : 'answers'}
-							>
-								{choices.map((w, i) => (
-									<button
-										key={i}
-										aria-label={mode === 'picture' ? w.en : undefined}
-										lang={mode === 'picture' ? 'en' : 'he'}
-										dir={mode === 'picture' ? 'ltr' : 'rtl'}
-										onClick={() => {
-											if (w !== target) {
-												say(w.he + ' means ' + w.en + '. Try again.')
-												help(true)
-												return
-											}
-											stop()
-											if (practice) {
-												finish(
-													'Correct! ' +
-														target.he +
-														' · ' +
-														target.en +
-														'. ' +
-														descriptions[next] +
-														'.',
-												)
-												return
-											}
-											if (action === 'Market') confirm(true)
-											else complete(action)
-										}}
-									>
-										{mode === 'picture' ? <MatchArt word={w.en} /> : w.he}
-									</button>
-								))}
-							</div>
-							<p role="status">
-								{issue} {inlineHebrew(note)}{' '}
-								{hint && (
-									<b>
-										<bdi lang="he">{target.he}</bdi> · {target.en}
-									</b>
-								)}
-							</p>
-							<div className="tools">
-								<button onClick={() => help(true)}>Show hint</button>
-								{sound && mode !== 'audio' && (
-									<button onClick={() => speak(target)}>
-										<Volume2 /> Listen
-									</button>
-								)}
-							</div>
-						</>
-					)}
-				</article>
-			</dialog>
-			<dialog
-				ref={studyDialog}
-				aria-label="Village lesson activity"
-				onClose={() => {
-					stop()
-					study(null)
-				}}
-			>
-				{index !== null && (
-					<JourneyTask
-						key={book.lesson + '-' + index}
-						lesson={lesson}
-						index={index}
+					<button
+						aria-label={sound ? 'Mute' : 'Enable sound'}
+						onClick={() => {
+							mute(!sound)
+							stop()
+						}}
+					>
+						{sound ? <Volume2 /> : <VolumeX />}
+					</button>
+				</header>
+				{road || s.bound || town !== home ? (
+					<Travel
+						stock={s}
+						update={set}
+						n={book.lesson}
+						goal={goalTown}
+						words={roadWords}
+						play={speak}
+						stop={stop}
+						issue={issue}
+						sound={sound}
+						leave={() => go(null)}
+						study={() => begin(current ? completed : 0)}
+						journal={journal}
+						pick={pick}
+						openMap={() => travel('map')}
+						key={road || 'away'}
+					/>
+				) : order.length > 0 ? (
+					<Farm
+						mode={farmMode}
+						lessonTask={
+							current?.place === 'Flock' ? () => begin(completed) : undefined
+						}
+						lessonNumber={book.lesson}
+						stop={stop}
+						doubleWool={s.level >= 2}
+						animals={animals}
+						order={order}
 						play={speak}
 						sound={sound}
 						issue={issue}
-						close={() => {
-							studyDialog.current?.close()
-							enter([])
-						}}
-						review={review}
-						win={win}
-						move={() => {
+						leave={() => {
 							stop()
 							enter([])
-							if (index + 1 < lesson.steps.length) {
-								study(index + 1)
-								studyDialog.current?.scrollTo(0, 0)
-							} else {
-								studyDialog.current?.close()
-								pick(book.lesson + 1)
-							}
+						}}
+						chores={s.chores}
+						tend={(index, task) =>
+							set((old) => tend(old, index, animals[index].kind, task))
+						}
+						reset={() => {
+							set((old) => ({ ...old, chores: 0 }))
+							if (farmMode === 'audio') speak(animals[order[0]])
 						}}
 					/>
+				) : (
+					<section className="valley">
+						<div className={'terrain' + (night ? ' night' : '')}>
+							<Improvements stock={s} />
+							<Neighbors
+								taskPlace={goalTown === home ? current?.place : undefined}
+								taskNumber={book.lesson}
+								study={() => begin(completed)}
+								busy={!!place || index !== null}
+								lines={lines}
+								play={speak}
+								stop={stop}
+								sound={sound}
+								issue={issue}
+								open={open}
+							/>
+							{coords.map(([left, top], i) => (
+								<button
+									key={i}
+									aria-label={places[i]}
+									className={
+										'landmark' +
+										(next === places[i] ? ' suggested' : '') +
+										(goalTown === home && current?.place === places[i]
+											? ' studyMark'
+											: '')
+									}
+									style={{ left: left + '%', top: top + '%' }}
+									onClick={() => open(places[i])}
+								>
+									{places[i]}
+								</button>
+							))}
+							{upgrades.slice(0, s.level).map((name, i) => (
+								<span
+									key={name}
+									style={{
+										left: [84, 52, 12][i] + '%',
+										top: [74, 7, 36][i] + '%',
+									}}
+								>
+									{name}
+								</span>
+							))}
+						</div>
+						<aside>
+							<button className="roadLink" onClick={() => travel('map')}>
+								Explore Israel ·{' '}
+								{goalTown !== home ? '✦ ' + goalTown : 'Travel map'} →
+							</button>
+							{journal()}
+							{(workshops(s).length > 0 || s.rack || s.tent || s.lamps > 0) && (
+								<button className="build" onClick={() => travel('local')}>
+									Household workshops {s.rack ? '· Curing rack' : ''}{' '}
+									{s.tent ? '· Guest tent' : ''} {s.lamps ? '· Lamps lit' : ''}
+								</button>
+							)}
+							<div className="stores">
+								{goods.map(([key, Icon]) => (
+									<div key={key}>
+										<Icon />
+										{s[key]}
+										<small>{key === 'wood' ? 'timber' : key}</small>
+									</div>
+								))}
+							</div>
+							<article>
+								<small>Judean hills · {s.meals} meals shared</small>
+								<h2>
+									{next === 'Build'
+										? upgrades[s.level]
+										: s.bread
+											? 'Bread for the family'
+											: 'The household table'}
+								</h2>
+								<p>{descriptions[next]}.</p>
+								<button className="primary" onClick={() => open(next)}>
+									{next === 'Build'
+										? 'Build ' + upgrades[s.level]
+										: 'Visit ' + next}{' '}
+									→
+								</button>
+							</article>
+							<button
+								className="build"
+								disabled={s.level >= 3}
+								onClick={() => open('Build')}
+							>
+								<Hammer /> {upgrades[s.level] || 'Village complete'} ·{' '}
+								{s.level < 3 ? s.wood + '/2 timber' : '3/3'}
+							</button>
+							<small>
+								{saved
+									? 'Saved on this device'
+									: 'Storage unavailable · session only'}
+							</small>
+						</aside>
+					</section>
 				)}
-			</dialog>
-		</main>
+				<dialog
+					ref={dialog}
+					onClose={() => {
+						visit(null)
+						stop()
+					}}
+					className={place === 'Market' ? 'merchant' : ''}
+				>
+					<button
+						className="close"
+						aria-label="Back to village"
+						onClick={() => dialog.current?.close()}
+					>
+						<X />
+					</button>
+					<article key={action}>
+						{current?.place === action && !summary && !confirmed && (
+							<button
+								className="primary"
+								onClick={() => {
+									dialog.current?.close()
+									begin(completed)
+								}}
+							>
+								Lesson {book.lesson} · {lesson.title} →
+							</button>
+						)}
+						<small>
+							{place === 'Market' ? 'Grain merchant' : place} ·{' '}
+							{descriptions[action]}
+						</small>
+						{summary ? (
+							<>
+								<h2>{inlineHebrew(summary)}</h2>
+								<button
+									className="primary"
+									onClick={() => dialog.current?.close()}
+								>
+									Return to village
+								</button>
+							</>
+						) : confirmed ? (
+							<>
+								<h2 lang="he" dir="rtl">
+									מַה תְּבַקֵּשׁ?
+								</h2>
+								<p>What do you seek? Give 1 wool for 1 wheat?</p>
+								<p lang="he" dir="rtl" className="text-2xl">
+									חִטָּה אֲבַקֵּשׁ
+								</p>
+								<p>I seek wheat.</p>
+								<button className="primary" onClick={() => complete(action)}>
+									Confirm trade
+								</button>
+							</>
+						) : (
+							<>
+								{practice && (
+									<small>Practice only · Gather supplies first</small>
+								)}
+								<div className="matchPrompt" data-mode={mode}>
+									{mode === 'picture' ? (
+										<>
+											<h2>Which picture matches?</h2>
+											<b lang="he" dir="rtl">
+												{target.he}
+											</b>
+										</>
+									) : mode === 'audio' ? (
+										<>
+											<h2>Which word did you hear?</h2>
+											<button className="primary" onClick={() => speak(target)}>
+												<Volume2 /> Listen again
+											</button>
+											{issue && (
+												<p>
+													Choose the Hebrew for <strong>{target.en}</strong>.
+												</p>
+											)}
+										</>
+									) : (
+										<>
+											<h2>
+												{inlineHebrew(
+													action === 'Market' && words.length
+														? 'שָׁלוֹם! Let’s practice before we trade.'
+														: prompts[action],
+												)}
+											</h2>
+											<p>
+												Choose the Hebrew for <strong>{target.en}</strong>.
+											</p>
+										</>
+									)}
+								</div>
+								<div
+									className={
+										mode === 'picture' ? 'answers pictures' : 'answers'
+									}
+								>
+									{choices.map((w, i) => (
+										<button
+											key={i}
+											aria-label={mode === 'picture' ? w.en : undefined}
+											lang={mode === 'picture' ? 'en' : 'he'}
+											dir={mode === 'picture' ? 'ltr' : 'rtl'}
+											onClick={() => {
+												if (w !== target) {
+													say(w.he + ' means ' + w.en + '. Try again.')
+													help(true)
+													return
+												}
+												stop()
+												if (practice) {
+													finish(
+														'Correct! ' +
+															target.he +
+															' · ' +
+															target.en +
+															'. ' +
+															descriptions[next] +
+															'.',
+													)
+													return
+												}
+												if (action === 'Market') confirm(true)
+												else complete(action)
+											}}
+										>
+											{mode === 'picture' ? <MatchArt word={w.en} /> : w.he}
+										</button>
+									))}
+								</div>
+								<p role="status">
+									{issue} {inlineHebrew(note)}{' '}
+									{hint && (
+										<b>
+											<bdi lang="he">{target.he}</bdi> · {target.en}
+										</b>
+									)}
+								</p>
+								<div className="tools">
+									<button onClick={() => help(true)}>Show hint</button>
+									{sound && mode !== 'audio' && (
+										<button onClick={() => speak(target)}>
+											<Volume2 /> Listen
+										</button>
+									)}
+								</div>
+							</>
+						)}
+					</article>
+				</dialog>
+				<dialog
+					ref={studyDialog}
+					aria-label="Village lesson activity"
+					onClose={() => {
+						stop()
+						study(null)
+					}}
+				>
+					{index !== null && (
+						<JourneyTask
+							key={book.lesson + '-' + index}
+							lesson={lesson}
+							index={index}
+							play={speak}
+							sound={sound}
+							issue={issue}
+							close={() => {
+								studyDialog.current?.close()
+								enter([])
+							}}
+							review={review}
+							win={win}
+							move={() => {
+								stop()
+								enter([])
+								if (index + 1 < lesson.steps.length) {
+									study(index + 1)
+									studyDialog.current?.scrollTo(0, 0)
+								} else {
+									studyDialog.current?.close()
+									pick(book.lesson + 1)
+								}
+							}}
+						/>
+					)}
+				</dialog>
+			</div>
+		</div>
 	)
 }

@@ -265,3 +265,9 @@ Feature branch feat/eretz, from f01814e7, guest /he/eretz. Webpack build with lo
 Next verify signed-in starting lessons and the 31 reconstructed captions against spoken audio with a Hebrew reviewer. Test a physical phone with an interrupted trade, verify map landmarks against a historical atlas, and review 12b counting against its video before publishing. No production progress writes.
 
 Final build guest checks passed on port 3000. At 320×800 an older save retained 17 water, a cancelled trade kept its wool, a journey resumed at Jericho and curing produced two shared meals. At 390×800 all 16 companion challenges supported retry and explicit dismissal without main progress, and trading produced the third slot, tent, lamp and cakes. Inspected the improved village at 390 and 1240. The old Well, Market, Flock and villager shortcuts passed at 375×720. Seed browser test saves before app initialization to avoid racing the running village timer.
+
+### Shared atlas, navigation and site icons
+
+On feat/eretz after integrating main 5793f2a3, guest Chromium at 320×720, 390×844, 1024×768 and 1366×820 verified the sidebar toggle, zoom, Hebrew labels, search, Hebron gazetteer entry and travel, Salt Sea route via Jericho, return and standalone /atlas timeline. /he/eretz retained its URL and /atlas showed no game markers. A 375px playthrough verified cancellation, the earlier guest save, reload at Jericho, cargo and curing. Verified served SVG, ICO and all PNG sizes against the new assets. Webpack with local fallback fonts, 13 atlas tests and Eretz task and route checks passed.
+
+Before merge check a signed-in learner on iOS Safari with the sidebar in both locales, the add-to-home-screen icon and pinch zoom. Game-only points are illustrative. Keep the gazetteer authoritative for shared names and coordinates.

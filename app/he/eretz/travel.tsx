@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { Map as MapIcon, ArrowLeft, Volume2 } from 'lucide-react'
-import { Atlas } from './atlas'
+
 import { Landscape } from './landscape'
 import { Worker } from './worker'
 import { shuffled } from './curriculum'
@@ -139,7 +139,7 @@ export function Travel({
 	study,
 	journal,
 	pick,
-	startMap,
+	openMap,
 }: {
 	stock: Stock
 	update: (fn: (s: Stock) => Stock) => void
@@ -154,10 +154,10 @@ export function Travel({
 	study: () => void
 	journal: (visit: () => void) => ReactNode
 	pick: (n: number) => void
-	startMap: boolean
+	openMap: () => void
 }) {
 	const town = towns[s.town]
-	const [map, show] = useState(startMap)
+
 	const to = s.bound ? towns[s.bound] : ''
 	function select(name: string) {
 		update((old) => ({ ...old, bound: name ? towns.indexOf(name) : 0 }))
@@ -176,8 +176,8 @@ export function Travel({
 		trade(undefined)
 		confirm(false)
 		report('')
-		show(false)
-		window.scrollTo(0, 0)
+
+		document.querySelector('.eretzScroll')?.scrollTo(0, 0)
 	}
 	function arrive(name: string) {
 		const i = towns.indexOf(name)
@@ -226,28 +226,24 @@ export function Travel({
 				<button
 					onClick={() => {
 						reset()
-						show(!map)
+						openMap()
 					}}
 				>
 					<MapIcon />
-					{map ? 'Close' : 'Map'}
+					Map
 				</button>
 			</div>
-			{map ? (
-				<Atlas town={town} goal={goal} visited={visited} choose={choose} />
-			) : (
-				<Panorama
-					town={scene}
-					act={question || receipt ? undefined : localTask}
-					label={
-						town === goal
-							? 'Lesson ' + n
-							: deal && exchange(s, deal) !== s
-								? 'Help here'
-								: 'To ' + goal
-					}
-				/>
-			)}
+			<Panorama
+				town={scene}
+				act={question || receipt ? undefined : localTask}
+				label={
+					town === goal
+						? 'Lesson ' + n
+						: deal && exchange(s, deal) !== s
+							? 'Help here'
+							: 'To ' + goal
+				}
+			/>
 			{question ? (
 				<article>
 					<small>{job ? 'Local exchange' : [town, ...path].join(' → ')}</small>
@@ -295,74 +291,61 @@ export function Travel({
 				</article>
 			) : (
 				<>
-					{!map && (
-						<article>
-							<h2>{town}</h2>
-							<p>
-								{local[town]}
-								{!deal &&
-									town !== home &&
-									town !== 'Shepherd camp' &&
-									town !== 'Shiloh' &&
-									town !== 'Hebron' &&
-									' Select a later lesson to trade here.'}
-							</p>
-							{jobs.map((o) => {
-								const valid = exchange(s, o) !== s
-								const missing = Object.entries(o.cost).find(
-									([k, value]) => s[k as keyof Stock] < value,
-								)
-								return (
-									<div key={o.label}>
-										<button
-											className="primary"
-											disabled={!valid}
-											onClick={() => trade(o)}
-										>
-											{o.label}
-										</button>
-										{!valid && (
-											<small>
-												{missing
-													? 'Bring ' +
-														missing[1] +
-														' ' +
-														missing[0] +
-														(missing[0] === 'wool'
-															? ' from Flock or Beersheba'
-															: missing[0] === 'salt'
-																? ' from the Salt Sea'
-																: '')
-													: 'Unload goods at home first.'}
-											</small>
-										)}
-									</div>
-								)
-							})}
-							{goal !== town && (
-								<button onClick={() => choose(goal)}>
-									✦ Lesson {n} · Go to {goal} →
-								</button>
-							)}
-						</article>
-					)}
+					<article>
+						<h2>{town}</h2>
+						<p>
+							{local[town]}
+							{!deal &&
+								town !== home &&
+								town !== 'Shepherd camp' &&
+								town !== 'Shiloh' &&
+								town !== 'Hebron' &&
+								' Select a later lesson to trade here.'}
+						</p>
+						{jobs.map((o) => {
+							const valid = exchange(s, o) !== s
+							const missing = Object.entries(o.cost).find(
+								([k, value]) => s[k as keyof Stock] < value,
+							)
+							return (
+								<div key={o.label}>
+									<button
+										className="primary"
+										disabled={!valid}
+										onClick={() => trade(o)}
+									>
+										{o.label}
+									</button>
+									{!valid && (
+										<small>
+											{missing
+												? 'Bring ' +
+													missing[1] +
+													' ' +
+													missing[0] +
+													(missing[0] === 'wool'
+														? ' from Flock or Beersheba'
+														: missing[0] === 'salt'
+															? ' from the Salt Sea'
+															: '')
+												: 'Unload goods at home first.'}
+										</small>
+									)}
+								</div>
+							)
+						})}
+						{goal !== town && (
+							<button onClick={() => choose(goal)}>
+								✦ Lesson {n} · Go to {goal} →
+							</button>
+						)}
+					</article>
 					{journal(() => {
 						if (town === goal) {
 							reset()
 							study()
 						} else choose(goal)
 					})}
-					{n < 22 && map && (
-						<button
-							className="roadLink"
-							onClick={() => {
-								pick(22)
-								choose('Salt Sea')
-							}}
-						>
-							Start the salt trade · Lesson 22 →
-						</button>
-					)}
 					{n >= 22 && n < 27 && s.salt > 0 && town !== 'Kinneret' && (
 						<button
 							className="roadLink"

@@ -1,0 +1,8 @@
+{
+	"name": "Torah Lev",
+	"short_name": "Torah Lev",
+	"icons": [
+		{ "src": "/android-chrome-192x192.png?v=tav", "sizes": "192x192", "type": "image/png" },
+		{ "src": "/android-chrome-512x512.png?v=tav", "sizes": "512x512", "type": "image/png" }
+	]
+}

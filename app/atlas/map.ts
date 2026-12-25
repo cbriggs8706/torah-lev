@@ -65,6 +65,13 @@ function terrain(east: boolean) {
 	return L.svgOverlay(svg, bounds, { pane: 'relief' })
 }
 
+// Optional application overlay. Stops use the same projection and collision pass
+// as the gazetteer, without adding fictional locations to its searchable index.
+export type MapRoute = {
+	stops: Entry[]
+	path: Entry[]
+	visited: string[]
+}
 export function createMap(
 	el: HTMLElement,
 	select: (e: Entry) => void,
@@ -179,6 +186,7 @@ export function createMap(
 		bits: string,
 		hidden: string[],
 		selected?: Entry,
+		route?: MapRoute,
 	) {
 		const active =
 			selected?.kind === 'Tribe' && selected.from <= i && i <= migration
@@ -233,7 +241,12 @@ export function createMap(
 			const title = style.includes('territory')
 			const node = document.createElement('span')
 			node.className = 'place ' + style + (dot ? ' point' : '')
-			node.style.fontSize = (title ? 24 + growth * 3 : 20 + growth * 2.5) + 'px'
+			node.style.fontSize =
+				(style.includes('waypoint')
+					? 16 + Math.min(4, growth)
+					: title
+						? 24 + growth * 3
+						: 20 + growth * 2.5) + 'px'
 			if (dot) {
 				const pin = document.createElement('i')
 				pin.innerText = dot
@@ -294,6 +307,13 @@ export function createMap(
 							[-offset, 0],
 						]
 					: [[0, 0]]
+				// Put the departure label on the side away from the destination.
+				// Adjacent stops can otherwise hide each other at the initial zoom.
+				if (route && node.classList.contains('origin')) {
+					const end = route.path[route.path.length - 1]
+					if (map.latLngToContainerPoint(coord(end.xy)).x >= p.x)
+						positions.reverse()
+				}
 				if (!dot) {
 					for (const d of [6, 12, 18])
 						positions.push(
@@ -343,6 +363,34 @@ export function createMap(
 					.addTo(labels)
 			}
 		}
+		if (route) {
+			const { path, stops, visited } = route
+			if (path.length > 1) {
+				const points = path.map((e) => coord(e.xy))
+				const opts = { pane: 'water', interactive: false }
+				L.polyline(points, { ...opts, color: '#fff9e7', weight: 7 }).addTo(
+					labels,
+				)
+				L.polyline(points, {
+					...opts,
+					color: '#9c391d',
+					weight: 3,
+					dashArray: '7 6',
+				}).addTo(labels)
+			}
+			for (const e of [
+				...new Set([path[0], path[path.length - 1], ...stops]),
+			]) {
+				const here = e === path[0],
+					goal = e === path[path.length - 1]
+				mark(
+					e,
+					e.xy,
+					'waypoint ' + (here ? 'origin' : goal ? 'end' : ''),
+					here ? '●' : goal ? '⚑' : visited.includes(e.id) ? '✓' : '•',
+				)
+			}
+		}
 		if (i === migration)
 			L.polyline(
 				[
@@ -356,7 +404,11 @@ export function createMap(
 					interactive: false,
 				},
 			).addTo(labels)
-		if (selected && selected.kind !== 'Tribe')
+		if (
+			selected &&
+			selected.kind !== 'Tribe' &&
+			!route?.stops.includes(selected)
+		)
 			mark(
 				selected,
 				selected.xy,
@@ -394,6 +446,7 @@ export function createMap(
 		const context = sites.filter(
 			(e) =>
 				e !== selected &&
+				!route?.stops.includes(e) &&
 				!highlights.includes(e) &&
 				!(journey && stations.some((stop) => stop.site === e)),
 		)

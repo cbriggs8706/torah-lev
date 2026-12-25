@@ -6,13 +6,13 @@ A gold star marks the current errand. Use the task shortcut, visit the marked lo
 
 ## Roads through Lesson 55
 
-Explore Israel opens a north-up schematic with eleven stops. Tap the flagged stop or use a task shortcut. Complete each leg in Hebrew. The highlighted lesson is independent of the route. A player can leave at any time. Reloading resumes from the last completed stop and retains a selected destination. A confirmation spends supplies once. No goods are reserved or lost on cancellation.
+Explore Israel opens the shared Biblical Atlas, initially north-up with English labels. Choose a destination below the map or open its gazetteer entry and tap Travel. The game uses the tribal inheritances layer. Its travel controls replace the historical timeline. The Salt Sea and Kinneret correspond to the Dead Sea and Sea of Galilee in the gazetteer. The shepherd camp and Jordan ford are illustrative game markers. Complete each leg in Hebrew. The highlighted lesson is independent of the route. A player can leave at any time. Reloading resumes from the last completed stop and retains a selected destination. A confirmation spends supplies once. No goods are reserved or lost on cancellation.
 
 The map opens a Lesson 22 shortcut for earlier learners. Take one wool via Jericho to the Salt Sea. Exchange it for two salt, use the Lesson 27 shortcut to reach Kinneret and trade one salt for two fish. Return to the village, open Household workshops, invest the other salt in a rack and cure the first catch. Subsequent catches need fresh salt. Flock and Beersheba are sources of wool. The shepherd camp adds one cargo slot. Shechem supplies cloth for a guest tent, Shiloh supplies lamp oil and Hebron supplies grapes. See roads.ts for availability and exact recipes. Run scripts/test-eretz-roads.ts with tsx.
 
 There are 254 numbered tasks including 116 phrase builders. The 16 optional b readings are short independent applications, including a provisional counting review for 12b. They grant no inventory or course credit. Lessons 43–44 teach ten targets through print. The 31 local captions in fordText restore pointed text from course transliterations for recording-only entries. A teacher should check alignment against the recordings before release. The original vocabulary remains unchanged.
 
-The [itinerary](ERETZ-ITINERARY.md) describes the intended sequence. Current maps are schematic. Grounded historical review, automatic supply agreements, tribe assignment, a calendar that pauses work on Shabbat and the national campaign remain future work.
+The [itinerary](ERETZ-ITINERARY.md) describes the intended sequence. The dashed travel line connects game stops schematically. Grounded historical review, automatic supply agreements, tribe assignment, a calendar that pauses work on Shabbat and the national campaign remain future work.
 
 ## Teaching sequence
 
