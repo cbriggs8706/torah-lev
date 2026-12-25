@@ -1,3 +1,4 @@
+import { masei } from './masei'
 export type Stage = [
 	id: string,
 	title: string,
@@ -77,120 +78,41 @@ export const early: Stage[] = [
 		'Before 2448 AM',
 		['Pithom', 'Rameses', 'Goshen', 'Zoan'],
 	],
-	...journey('Yetziat Mitzraim', [
-		[
-			'exodus',
-			'Rameses',
-			'Leaving Egypt',
-			'Ex 12:37 · Num 33:3–5',
-			'Israel leaves Rameses on the fifteenth day of the first month.',
-			'2448 AM',
-		],
-		[
-			'succoth',
-			'Succoth (Egypt)',
-			'Succoth',
-			'Ex 12:37',
-			'The people travel from Rameses to Succoth in Egypt.',
-			'2448 AM',
-		],
-		[
-			'etham',
-			'Etham',
-			'Etham',
-			'Ex 13:20–22',
-			'They camp at the edge of the wilderness, led by a pillar of cloud by day and fire by night.',
-			'2448 AM',
-		],
-		[
-			'sea',
-			'Pi-hahiroth',
-			'By the sea',
-			'Ex 14:1–2 · Num 33:7–8',
-			'They turn back and camp near Migdol, opposite Baal-zephon. The location of the sea crossing is unknown.',
-			'2448 AM',
-		],
-		[
-			'marah',
-			'Marah',
-			'Marah',
-			'Ex 15:22–26',
-			'After crossing the sea, they travel three days and find bitter water at Marah.',
-			'2448 AM',
-		],
-		[
-			'elim',
-			'Elim',
-			'Elim',
-			'Ex 15:27',
-			'At Elim they camp beside twelve springs and seventy palms.',
-			'2448 AM',
-		],
-		[
-			'rephidim',
-			'Rephidim',
-			'Rephidim',
-			'Ex 16:1 · 17:1–7',
-			'After the wilderness of Sin, the people camp at Rephidim and find no water.',
-			'2448 AM',
-		],
-		[
-			'sinai',
-			'Mount Sinai',
-			'Mount Sinai',
-			'Ex 19:1–3',
-			'In the third month they camp before the mountain. Its identification is debated.',
-			'2448 AM',
-		],
-		[
-			'departure',
-			'Mount Sinai',
-			'Leaving Sinai',
-			'Num 10:11–13',
-			'The cloud lifts in the second month of the second year. The people leave Sinai in stages.',
-			'2449 AM',
-		],
-		[
-			'ezion',
-			'Ezion-geber',
-			'Ezion-geber',
-			'Num 33:35–36',
-			'Many camps follow Sinai. Ezion-geber is the last named stop before Kadesh in Numbers 33.',
-			'Wilderness years',
-		],
-		[
-			'kadesh',
-			'Kadesh-barnea',
-			'Kadesh',
-			'Num 20:1 · 33:36',
-			'The community arrives in the wilderness of Zin at Kadesh. Miriam dies here.',
-			'Year 40',
-		],
-		[
-			'hor',
-			'Mount Hor',
-			'Mount Hor',
-			'Num 33:37–39',
-			'Aaron dies on Mount Hor in the fifth month of the fortieth year.',
-			'2487 AM',
-		],
-		[
-			'moab',
-			'Mount Nebo',
-			'Plains of Moab',
-			'Num 33:41–49 · Deut 34:1–5',
-			'After more camps Israel reaches the plains of Moab across from Jericho. Moses climbs Mount Nebo to see the land.',
-			'2488 AM',
-		],
-		[
-			'jordan-crossing',
-			'Jericho',
-			'Across the Jordan',
-			'Josh 3:16–17 · 4:19',
-			'Under Joshua the people cross opposite Jericho and camp at Gilgal, east of the city.',
-			'2488 AM',
-		],
-	]),
+	...journey(
+		'Yetziat Mitzraim',
+		masei.map(({ id, name, number, ref }): Stop => [
+			id,
+			name,
+			number === 1 ? 'Leaving Egypt' : name,
+			ref,
+			number === 1
+				? 'Bnei Yisrael leave Rameses on the fifteenth of Nisan, the day after Pesach.'
+				: number === 34
+					? 'Aaron dies on Mount Hor in the fortieth year.'
+					: number === 42
+						? 'The final camp extends along the Jordan from Beth-jeshimoth to Abel-shittim, opposite Jericho.'
+						: 'From ' +
+							masei[number - 2].name +
+							' to ' +
+							name +
+							'. Tap a stop to read the pesukim.',
+			number <= 12
+				? '2448 AM'
+				: number === 13
+					? '2449 AM'
+					: number < 33
+						? 'Wilderness years'
+						: 'Year 40',
+		]),
+	),
+	[
+		'jordan-crossing',
+		'Across the Jordan',
+		'Josh 3:16–17 · 4:19',
+		'Under Joshua the people cross opposite Jericho and camp at Gilgal, east of the city.',
+		'2488 AM',
+		['Plains of Moab', 'Jericho'],
+	],
 ]
 export const late: Stage[] = [
 	[

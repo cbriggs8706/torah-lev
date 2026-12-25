@@ -4781,5 +4781,1138 @@
   "source": "ancient/a7a7549/ulai",
   "kind": "River",
   "note": "Daniel’s vision takes place beside this watercourse near Susa. The point represents one proposed channel."
+ },
+ {
+  "name": "Yam Suf",
+  "he": "יַם סוּף",
+  "latin": "Yam Suf",
+  "tribes": [],
+  "alias": "Red Sea · Sea of Reeds",
+  "sites": [
+   {
+    "site": "Gulf of Suez",
+    "xy": [
+     33.0,
+     28.75
+    ],
+    "score": 776
+   },
+   {
+    "site": "Bitter Lakes",
+    "xy": [
+     32.377778,
+     30.338333
+    ],
+    "score": 23
+   },
+   {
+    "site": "Gulf of Aqaba",
+    "xy": [
+     34.75,
+     28.75
+    ],
+    "score": 19
+   }
+  ],
+  "refs": [
+   "Ex 10:19",
+   "Num 33:10",
+   "Num 33:11"
+  ],
+  "source": "ancient/a3ba698/red-sea-3",
+  "kind": "Camp",
+  "note": "The coastal camp after Elim. The source point represents the sea, and the location on its shore is uncertain."
+ },
+ {
+  "name": "Wilderness of Sin",
+  "he": "מִדְבַּר סִין",
+  "latin": "Midbar Sin",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Debbet er Ramleh",
+    "xy": [
+     33.536667,
+     29.147778
+    ],
+    "score": 311
+   },
+   {
+    "site": "El Marka",
+    "xy": [
+     33.183333,
+     28.883333
+    ],
+    "score": 271
+   },
+   {
+    "site": "El Qaa",
+    "xy": [
+     33.6222,
+     28.24168
+    ],
+    "score": 15
+   }
+  ],
+  "refs": [
+   "Ex 16:1",
+   "Ex 17:1",
+   "Num 33:11"
+  ],
+  "source": "ancient/a0f54e4/sin",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Dophkah",
+  "he": "דָּפְקָה",
+  "latin": "Dofkah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Serabit el Khadim",
+    "xy": [
+     33.459407,
+     29.036733
+    ],
+    "score": 441
+   }
+  ],
+  "refs": [
+   "Num 33:12",
+   "Num 33:13"
+  ],
+  "source": "ancient/a070c7b/dophkah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Alush",
+  "he": "אָלוּשׁ",
+  "latin": "Alush",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi el Esh",
+    "xy": [
+     33.767493,
+     28.770311
+    ],
+    "score": 302
+   }
+  ],
+  "refs": [
+   "Num 33:13",
+   "Num 33:14"
+  ],
+  "source": "ancient/a32397f/alush",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Wilderness of Sinai",
+  "he": "מִדְבַּר סִינַי",
+  "latin": "Midbar Sinai",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jebel Musa",
+    "xy": [
+     33.973333,
+     28.539722
+    ],
+    "score": 465
+   },
+   {
+    "site": "Ras es Safsafeh",
+    "xy": [
+     33.967222,
+     28.555556
+    ],
+    "score": 103
+   },
+   {
+    "site": "Jebel Sin Bishar",
+    "xy": [
+     32.961,
+     29.671
+    ],
+    "score": 89
+   }
+  ],
+  "refs": [
+   "Ex 19:1",
+   "Ex 19:2",
+   "Lev 7:38"
+  ],
+  "source": "ancient/ae50cf1/wilderness-of-sinai",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Kibroth-hattaavah",
+  "he": "קִבְרֹת הַתַּאֲוָה",
+  "latin": "Kivrot HaTaavah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Erweis el Ebeirig",
+    "xy": [
+     34.275439,
+     28.788667
+    ],
+    "score": 405
+   },
+   {
+    "site": "Wadi Sa’l",
+    "xy": [
+     34.04194,
+     28.70667
+    ],
+    "score": 58
+   },
+   {
+    "site": "Wadi al Aghaydira",
+    "xy": [
+     33.38012,
+     30.09176
+    ],
+    "score": 34
+   }
+  ],
+  "refs": [
+   "Num 11:34",
+   "Num 11:35",
+   "Num 33:16"
+  ],
+  "source": "ancient/ae7836a/kibroth-hattaavah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Hazeroth",
+  "he": "חֲצֵרֹת",
+  "latin": "Chatzerot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ain el Khadra",
+    "xy": [
+     34.421667,
+     28.896944
+    ],
+    "score": 481
+   },
+   {
+    "site": "Wadi al Aghaydira",
+    "xy": [
+     33.38012,
+     30.09176
+    ],
+    "score": 18
+   }
+  ],
+  "refs": [
+   "Num 11:35",
+   "Num 12:1",
+   "Num 12:16"
+  ],
+  "source": "ancient/a1b6474/hazeroth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Rithmah",
+  "he": "רִתְמָה",
+  "latin": "Ritmah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Ratamah",
+    "xy": [
+     34.1255,
+     29.03369
+    ],
+    "score": 235
+   },
+   {
+    "site": "Wadi Abu Retemat",
+    "xy": [
+     34.36029,
+     30.59941
+    ],
+    "score": 60
+   },
+   {
+    "site": "Wadi er Retame",
+    "xy": [
+     36.228333,
+     27.861944
+    ],
+    "score": 56
+   }
+  ],
+  "refs": [
+   "Num 33:18",
+   "Num 33:19"
+  ],
+  "source": "ancient/a2e73ba/rithmah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Rimmon-perez",
+  "he": "רִמֹּן פָּרֶץ",
+  "latin": "Rimon Peretz",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Naqb al Biyar",
+    "xy": [
+     34.65429,
+     29.54022
+    ],
+    "score": 144
+   },
+   {
+    "site": "Wadi er Rummun",
+    "xy": [
+     34.817778,
+     30.578611
+    ],
+    "score": 126
+   },
+   {
+    "site": "Khirbet Umm er Rammamin",
+    "xy": [
+     34.86489,
+     31.37124
+    ],
+    "score": 32
+   }
+  ],
+  "refs": [
+   "Num 33:19",
+   "Num 33:20"
+  ],
+  "source": "ancient/ac79b33/rimmon-perez",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Libnah (wilderness)",
+  "he": "לִבְנָה",
+  "latin": "Livnah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi el Beidha",
+    "xy": [
+     34.704,
+     29.99321
+    ],
+    "score": 129
+   },
+   {
+    "site": "Tel Abu Seleimeh",
+    "xy": [
+     34.10667,
+     31.23194
+    ],
+    "score": 18
+   },
+   {
+    "site": "Sheikh ez Zuweid",
+    "xy": [
+     34.110556,
+     31.211944
+    ],
+    "score": 6
+   }
+  ],
+  "refs": [
+   "Num 33:20",
+   "Num 33:21"
+  ],
+  "source": "ancient/a3e94bd/libnah-2",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Rissah",
+  "he": "רִסָּה",
+  "latin": "Risah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Sharma",
+    "xy": [
+     35.248,
+     28.026
+    ],
+    "score": 469
+   },
+   {
+    "site": "Kuntilet el Jerafi",
+    "xy": [
+     34.68193,
+     30.00296
+    ],
+    "score": 197
+   }
+  ],
+  "refs": [
+   "Num 33:21",
+   "Num 33:22"
+  ],
+  "source": "ancient/af04ad9/rissah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Kehelathah",
+  "he": "קְהֵלָתָה",
+  "latin": "Kehelatah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Kuntillet Ajrud",
+    "xy": [
+     34.421111,
+     30.193056
+    ],
+    "score": 80
+   }
+  ],
+  "refs": [
+   "Num 33:22",
+   "Num 33:23"
+  ],
+  "source": "ancient/a32d25a/kehelathah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Mount Shepher",
+  "he": "הַר שָׁפֶר",
+  "latin": "Har Shafer",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Lussan",
+    "xy": [
+     34.30356,
+     30.50662
+    ],
+    "score": 172
+   },
+   {
+    "site": "Jebel Aradeh",
+    "xy": [
+     34.473237,
+     28.986419
+    ],
+    "score": 77
+   },
+   {
+    "site": "Jebel Araif en Nakah",
+    "xy": [
+     34.4425,
+     30.359167
+    ],
+    "score": 30
+   }
+  ],
+  "refs": [
+   "Num 33:23",
+   "Num 33:24"
+  ],
+  "source": "ancient/a39fe14/mount-shepher",
+  "kind": "Mountain",
+  "note": ""
+ },
+ {
+  "name": "Haradah",
+  "he": "חֲרָדָה",
+  "latin": "Charadah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Lussan",
+    "xy": [
+     34.30356,
+     30.50662
+    ],
+    "score": 176
+   },
+   {
+    "site": "Jebel Aradeh",
+    "xy": [
+     34.473237,
+     28.986419
+    ],
+    "score": 79
+   },
+   {
+    "site": "Jebel Araif en Nakah",
+    "xy": [
+     34.4425,
+     30.359167
+    ],
+    "score": 31
+   }
+  ],
+  "refs": [
+   "Num 33:24",
+   "Num 33:25"
+  ],
+  "source": "ancient/a73af5f/haradah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Makheloth",
+  "he": "מַקְהֵלֹת",
+  "latin": "Makhelot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Kuntillet Ajrud",
+    "xy": [
+     34.421111,
+     30.193056
+    ],
+    "score": 145
+   }
+  ],
+  "refs": [
+   "Num 33:25",
+   "Num 33:26"
+  ],
+  "source": "ancient/ac1fbba/makheloth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Tahath",
+  "he": "תָּחַת",
+  "latin": "Tachat",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Umm Hashim",
+    "xy": [
+     34.411111,
+     30.640556
+    ],
+    "score": 91
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 83
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 42
+   }
+  ],
+  "refs": [
+   "Num 33:26",
+   "Num 33:27"
+  ],
+  "source": "ancient/abe40d1/tahath",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Terah",
+  "he": "תָּרַח",
+  "latin": "Tarach",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Umm Hashim",
+    "xy": [
+     34.411111,
+     30.640556
+    ],
+    "score": 126
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 115
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 58
+   }
+  ],
+  "refs": [
+   "Num 33:27",
+   "Num 33:28"
+  ],
+  "source": "ancient/a944b90/terah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Mithkah",
+  "he": "מִתְקָה",
+  "latin": "Mitkah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Umm Hashim",
+    "xy": [
+     34.411111,
+     30.640556
+    ],
+    "score": 126
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 115
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 58
+   }
+  ],
+  "refs": [
+   "Num 33:28",
+   "Num 33:29"
+  ],
+  "source": "ancient/aa5f658/mithkah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Hashmonah",
+  "he": "חַשְׁמֹנָה",
+  "latin": "Chashmonah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Qoseimeh",
+    "xy": [
+     34.366667,
+     30.668889
+    ],
+    "score": 121
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 78
+   },
+   {
+    "site": "Tell es Saqati",
+    "xy": [
+     34.9078,
+     31.30992
+    ],
+    "score": 71
+   }
+  ],
+  "refs": [
+   "Num 33:29",
+   "Num 33:30"
+  ],
+  "source": "ancient/aaa8a88/hashmonah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Moseroth",
+  "he": "מֹסֵרוֹת",
+  "latin": "Moserot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Har Zin",
+    "xy": [
+     35.056872,
+     30.832057
+    ],
+    "score": 192
+   },
+   {
+    "site": "Imaret el Khureisheh",
+    "xy": [
+     34.52912,
+     30.76517
+    ],
+    "score": 65
+   },
+   {
+    "site": "Birein",
+    "xy": [
+     34.472522,
+     30.791764
+    ],
+    "score": 39
+   }
+  ],
+  "refs": [
+   "Num 33:30",
+   "Num 33:31",
+   "Deut 10:6"
+  ],
+  "source": "ancient/a88331e/moseroth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Bene-jaakan",
+  "he": "בְּנֵי יַעֲקָן",
+  "latin": "Bnei Yaakan",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Birein",
+    "xy": [
+     34.472522,
+     30.791764
+    ],
+    "score": 385
+   }
+  ],
+  "refs": [
+   "Num 33:31",
+   "Num 33:32"
+  ],
+  "source": "ancient/a0fe2be/bene-jaakan",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Hor-haggidgad",
+  "he": "חֹר הַגִּדְגָּד",
+  "latin": "Chor HaGidgad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Khadakhid",
+    "xy": [
+     34.71154,
+     30.11424
+    ],
+    "score": 317
+   },
+   {
+    "site": "Et Taba",
+    "xy": [
+     35.0965,
+     29.85878
+    ],
+    "score": 31
+   },
+   {
+    "site": "En Orahot",
+    "xy": [
+     35.0075,
+     30.756667
+    ],
+    "score": 31
+   }
+  ],
+  "refs": [
+   "Num 33:32",
+   "Num 33:33",
+   "Deut 10:7"
+  ],
+  "source": "ancient/a5e36e6/hor-haggidgad",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Jotbathah",
+  "he": "יָטְבָתָה",
+  "latin": "Yotvatah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Taba",
+    "xy": [
+     34.896882,
+     29.492468
+    ],
+    "score": 352
+   },
+   {
+    "site": "Ein Yotvata",
+    "xy": [
+     35.043611,
+     29.879167
+    ],
+    "score": 114
+   },
+   {
+    "site": "Et Taba",
+    "xy": [
+     35.0965,
+     29.85878
+    ],
+    "score": 71
+   }
+  ],
+  "refs": [
+   "Num 33:33",
+   "Num 33:34",
+   "Deut 10:7"
+  ],
+  "source": "ancient/a7384d7/jotbathah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Abronah",
+  "he": "עַבְרֹנָה",
+  "latin": "Avronah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ein Evrona",
+    "xy": [
+     35.013917,
+     29.672913
+    ],
+    "score": 210
+   },
+   {
+    "site": "Aqaba",
+    "xy": [
+     34.999999,
+     29.530676
+    ],
+    "score": 141
+   },
+   {
+    "site": "Eilat",
+    "xy": [
+     34.96352,
+     29.57148
+    ],
+    "score": 60
+   }
+  ],
+  "refs": [
+   "Num 33:34",
+   "Num 33:35"
+  ],
+  "source": "ancient/a7560c2/abronah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Zalmonah",
+  "he": "צַלְמֹנָה",
+  "latin": "Tzalmonah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi es Salmaneh",
+    "xy": [
+     35.37339,
+     30.81217
+    ],
+    "score": 329
+   },
+   {
+    "site": "Rujm Talat az Zalma",
+    "xy": [
+     35.5677,
+     30.4136
+    ],
+    "score": 152
+   },
+   {
+    "site": "Wadi Umran",
+    "xy": [
+     35.13178,
+     29.54265
+    ],
+    "score": 10
+   }
+  ],
+  "refs": [
+   "Num 33:41",
+   "Num 33:42"
+  ],
+  "source": "ancient/a1c6a50/zalmonah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Punon",
+  "he": "פּוּנֹן",
+  "latin": "Punon",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Faynan",
+    "xy": [
+     35.493647,
+     30.62775
+    ],
+    "score": 755
+   }
+  ],
+  "refs": [
+   "Num 33:42",
+   "Num 33:43"
+  ],
+  "source": "ancient/a9ecc26/punon",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Oboth",
+  "he": "אֹבֹת",
+  "latin": "Ovot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ein Weibeh",
+    "xy": [
+     35.19,
+     30.616667
+    ],
+    "score": 361
+   },
+   {
+    "site": "Gharandal",
+    "xy": [
+     35.655084,
+     30.715067
+    ],
+    "score": 16
+   },
+   {
+    "site": "Telah",
+    "xy": [
+     35.41082,
+     30.82991
+    ],
+    "score": -5
+   }
+  ],
+  "refs": [
+   "Num 21:10",
+   "Num 21:11",
+   "Num 33:43"
+  ],
+  "source": "ancient/a0ef1e1/oboth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Iye-abarim",
+  "he": "עִיֵּי הָעֲבָרִים",
+  "latin": "Iyei HaAvarim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Medeineh",
+    "xy": [
+     35.77948,
+     30.955999
+    ],
+    "score": 403
+   },
+   {
+    "site": "Muhayy",
+    "xy": [
+     35.8613,
+     30.9899
+    ],
+    "score": 60
+   },
+   {
+    "site": "Abarim",
+    "xy": [
+     35.7152,
+     31.7539
+    ],
+    "score": 27
+   }
+  ],
+  "refs": [
+   "Num 21:11",
+   "Num 33:44",
+   "Num 33:45"
+  ],
+  "source": "ancient/a0574da/iye-abarim",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Dibon-gad",
+  "he": "דִּיבֹן גָּד",
+  "latin": "Divon Gad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tall Dhiban",
+    "xy": [
+     35.776574,
+     31.502236
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 21:30",
+   "Num 32:3",
+   "Num 32:34"
+  ],
+  "source": "ancient/a0d784a/dibon-1",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Almon-diblathaim",
+  "he": "עַלְמֹן דִּבְלָתָיְמָה",
+  "latin": "Almon Divlataymah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Duleilat esh Sharqiyeh",
+    "xy": [
+     35.826578,
+     31.638727
+    ],
+    "score": 182
+   },
+   {
+    "site": "Khirbet el Qureiye",
+    "xy": [
+     35.694296,
+     31.708935
+    ],
+    "score": 69
+   },
+   {
+    "site": "Khirbet Libb",
+    "xy": [
+     35.761261,
+     31.60634
+    ],
+    "score": 57
+   }
+  ],
+  "refs": [
+   "Num 33:46",
+   "Num 33:47"
+  ],
+  "source": "ancient/aeb052c/almon-diblathaim",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Mountains of Abarim",
+  "he": "הָרֵי הָעֲבָרִים",
+  "latin": "Harei HaAvarim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Abarim",
+    "xy": [
+     35.7152,
+     31.7539
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 27:12",
+   "Num 33:47",
+   "Num 33:48"
+  ],
+  "source": "ancient/aa8275b/abarim",
+  "kind": "Mountain",
+  "note": ""
+ },
+ {
+  "name": "Plains of Moab",
+  "he": "עַרְבֹת מוֹאָב",
+  "latin": "Arvot Moav",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tall el Hammam",
+    "xy": [
+     35.67368,
+     31.84018
+    ],
+    "score": 671
+   }
+  ],
+  "refs": [
+   "Num 22:1",
+   "Num 26:3",
+   "Num 26:63"
+  ],
+  "source": "ancient/aca767b/moab-2",
+  "kind": "Camp",
+  "note": ""
  }
 ]

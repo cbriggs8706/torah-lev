@@ -6,6 +6,7 @@ import {
 	migration,
 	last,
 	featured,
+	stations,
 	defaultStage,
 	normalize,
 	search,
@@ -186,7 +187,7 @@ test('timeline locations resolve and later periods hide inheritances', () => {
 test('journeys advance cumulatively and reset between stories', () => {
 	for (const [name, first, lastStop, count] of [
 		['Avraham', 'Ur', 'Bethel', 4],
-		['Yetziat Mitzraim', 'Rameses', 'Jericho', 13],
+		['Yetziat Mitzraim', 'Rameses', 'Plains of Moab', 42],
 	] as const) {
 		const steps = stages.filter((s) => s[6] === name)
 		let previous: string[] = []
@@ -200,4 +201,21 @@ test('journeys advance cumulatively and reset between stories', () => {
 		assert.equal(previous.length, count)
 		assert.equal(previous.at(-1), lastStop)
 	}
+})
+test('Masei covers all stations and their Hebrew verses in order', () => {
+	assert.equal(stations.length, 42)
+	assert.equal(new Set(stations.map((s) => s.site.id)).size, 42)
+	const verses = new Set<number>()
+	for (const [index, s] of stations.entries()) {
+		assert.equal(s.number, index + 1)
+		assert.equal(featured(s.stage).at(-1), s.site)
+		for (const p of s.pesukim) {
+			assert.match(p.he, /^[א-ת].+׃$/u)
+			verses.add(p.verse)
+		}
+	}
+	assert.deepEqual(
+		[...verses],
+		Array.from({ length: 47 }, (_, i) => i + 3),
+	)
 })

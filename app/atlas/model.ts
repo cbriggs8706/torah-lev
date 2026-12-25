@@ -1,3 +1,4 @@
+import { masei } from './masei'
 import { world, cityNotes } from './world'
 import places from './places.json'
 import { early, late, type Stage } from './timeline'
@@ -392,6 +393,11 @@ export const sites: Entry[] = [
 		tribes: [],
 	})),
 ]
+export const stations = masei.map((stop) => ({
+	...stop,
+	site: sites.find((site) => site.name === stop.name)!,
+	stage: stages.findIndex((s) => s[0] === stop.id),
+}))
 export const entries = [...sites, ...groups]
 const searchKey = (value: string) => normalize(value).replace(/['’\s-]/g, '')
 export function search(q: string) {
@@ -440,7 +446,10 @@ export function initial(query: string) {
 	// Only links deliberately created with Share view restore a saved session.
 	const params = new URLSearchParams(query)
 	const q = params.get('share') === '1' ? params : new URLSearchParams()
-	const i = stages.findIndex((s) => s[0] === q.get('period'))
+	const period = q.get('period')
+	const i = stages.findIndex(
+		(s) => s[0] === (period === 'departure' ? 'sinai' : period),
+	)
 	const lang = q.get('lang') ?? 'hebrew'
 	const selected = (q.has('tribe') ? groups : sites).find(
 		(e) => e.id === (q.get('tribe') ?? q.get('place')),

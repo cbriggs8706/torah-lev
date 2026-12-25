@@ -39,6 +39,7 @@ import {
 	confidence,
 	stages,
 	featured,
+	stations,
 	periodDate,
 	migration,
 	last,
@@ -61,7 +62,7 @@ function defaults(n: number) {
 		'0'
 	)
 }
-type Panel = 'search' | 'legend' | 'layers' | 'info' | 'entry' | ''
+type Panel = 'masei' | 'search' | 'legend' | 'layers' | 'info' | 'entry' | ''
 function Badge({ e }: { e: Entry }) {
 	return (
 		<Image src={'/tribes/' + e.id + '.svg'} width={25} height={25} alt="" />
@@ -99,6 +100,7 @@ export default function Explorer() {
 	}
 
 	function choose(e: Entry) {
+		play(false)
 		pick(e)
 		open('entry')
 		measure(false)
@@ -227,6 +229,12 @@ export default function Explorer() {
 	}
 	const stage = stages[i],
 		e = selected
+	const camp = stations.find((stop) => stop.site === e)
+	const current = stations.find((stop) => stop.stage === i)
+	function visit(stop: (typeof stations)[number]) {
+		go(stop.stage)
+		choose(stop.site)
+	}
 	const art = e?.kind === 'Tribe'
 	const matches = search(query)
 	const close = () => {
@@ -261,6 +269,16 @@ export default function Explorer() {
 						}}
 					/>
 				</div>
+				<button
+					className="masei-open"
+					title="All 42 stops of Parshat Masei"
+					onClick={() => {
+						play(false)
+						toggle('masei')
+					}}
+				>
+					Masei · 42
+				</button>
 				<label title="Label language">
 					<Languages size={19} />
 					<select
@@ -284,10 +302,23 @@ export default function Explorer() {
 				</button>
 			</header>
 			<section className="stage">
-				{stage[6] && (
-					<button className="journey-key paper" onClick={() => toggle('info')}>
-						{stage[6]} · Stop {featured(i).length} · Schematic
+				{current ? (
+					<button
+						className="journey-key paper"
+						onClick={() => choose(current.site)}
+					>
+						Masei · {current.number}/42 <bdi lang="he">{current.site.he}</bdi> ·
+						Pesukim
 					</button>
+				) : (
+					stage[6] && (
+						<button
+							className="journey-key paper"
+							onClick={() => toggle('info')}
+						>
+							{stage[6]} · Stop {featured(i).length} · Schematic
+						</button>
+					)
 				)}
 				<div className="ground" ref={el} aria-label="Biblical map" />
 				<div className="tools paper">
@@ -363,7 +394,12 @@ export default function Explorer() {
 							<h2>
 								{
 									{
-										entry: art ? 'Tribe' : 'Gazetteer',
+										masei: 'Parshat Masei',
+										entry: camp
+											? 'Masei · ' + camp.number + ' / 42'
+											: art
+												? 'Tribe'
+												: 'Gazetteer',
 										search: 'Search results',
 										legend: 'Tribal allotments',
 										info: 'Atlas guide',
@@ -500,6 +536,25 @@ export default function Explorer() {
 								))}
 							</>
 						)}
+						{panel === 'masei' && (
+							<>
+								<p>
+									Bamidbar 33 · Tap any stop to read its pesukim. The route is
+									schematic. Several proposed camps share a location.
+								</p>
+								{stations.map((stop) => (
+									<button
+										key={stop.id}
+										className="station"
+										aria-current={current === stop}
+										onClick={() => visit(stop)}
+									>
+										<small>{stop.number}</small>
+										<bdi lang="he">{label(stop.site, lang, i)}</bdi>
+									</button>
+								))}
+							</>
+						)}
 						{panel === 'info' && (
 							<>
 								<h3>{stage[1]}</h3>
@@ -552,6 +607,49 @@ export default function Explorer() {
 								{art && <Badge e={e} />}
 								<h1 dir="rtl">{label(e, 'hebrew', i)}</h1>
 								<h3>{label(e, 'en', i)}</h3>
+								{camp && (
+									<div className="pesukim">
+										<div className="row">
+											<button
+												disabled={camp.number === 1}
+												onClick={() => visit(stations[camp.number - 2])}
+												title="Previous stop"
+											>
+												←
+											</button>
+											<button onClick={() => open('masei')}>
+												All 42 stops
+											</button>
+											<button
+												disabled={camp.number === stations.length}
+												onClick={() => visit(stations[camp.number])}
+												title="Next stop"
+											>
+												→
+											</button>
+										</div>
+										<a
+											href={
+												'https://www.sefaria.org/Numbers.33.' +
+												camp.pesukim[0].verse
+											}
+											target="_blank"
+											rel="noreferrer"
+										>
+											{camp.ref}
+										</a>
+										{camp.pesukim.map((p) => (
+											<p key={p.verse} lang="he" dir="rtl">
+												<sup>{p.verse}</sup> {p.he}
+											</p>
+										))}
+										<small>Westminster Leningrad Codex · Open Scriptures</small>
+										<p>
+											Map locations are proposals. Dashed lines show the order
+											of travel.
+										</p>
+									</div>
+								)}
 								<small>
 									{label(e, 'latin', i)} · {e.kind}
 									{e.alias
@@ -744,10 +842,12 @@ export default function Explorer() {
 								const caption = (
 									{
 										ur: 'Avraham',
-										exodus: 'Exodus',
+										exodus: 'Masei',
 										sinai: 'Sinai',
+										'mount-shepher': 'Shepher',
+										ezion: 'Ezion',
 										canaan: 'Canaan',
-										migration: 'Dan',
+
 										fall: 'Fall',
 										nehemiah: 'Nehemiah',
 									} as Record<string, string>

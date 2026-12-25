@@ -626,7 +626,89 @@
 	}
 }
 @media (max-width: 760px) {
-	.atlas .track button:nth-child(even) {
+	.atlas
+		.track
+		button:is(:nth-child(2), :nth-child(4), :nth-child(6), :nth-child(7)) {
 		display: none;
 	}
+}
+.atlas .station {
+	width: 100%;
+	justify-content: space-between;
+	border-bottom: 1px solid #ede3ce;
+	font-size: 23px;
+}
+.atlas .station[aria-current='true'],
+.atlas button.masei-open {
+	background: #f5e8c8;
+}
+.atlas button.masei-open {
+	white-space: nowrap;
+	font-size: 14px;
+}
+.atlas .pesukim {
+	margin-block: 8px;
+	background: #faf2e2;
+	padding: 8px 12px;
+	border-radius: 12px;
+}
+.atlas .pesukim .row {
+	justify-content: space-between;
+}
+.atlas .pesukim p[lang='he'] {
+	font:
+		normal 24px/1.65 var(--font-frank),
+		serif;
+	color: #253333;
+	margin: 8px 0;
+}
+.atlas .pesukim sup {
+	font: 600 12px sans-serif;
+	color: #835f27;
+}
+.atlas .journey-key bdi {
+	font-size: 20px;
+}
+.atlas aside.entry:has(.pesukim) {
+	max-height: 80%;
+	z-index: 3;
+}
+@media (max-width: 760px) {
+	.atlas button.masei-open {
+		padding: 4px;
+		font-size: 12px;
+	}
+	.atlas aside.entry:has(.pesukim) {
+		max-height: 62%;
+	}
+}
+.atlas .pesukim .row button:first-child {
+	flex: 0 0 36px;
+	justify-content: center;
+}
+.atlas .pesukim .row button:is(:first-child, :last-child) {
+	font-size: 21px;
+}
+.atlas .pesukim .row button:nth-child(2) {
+	flex: 1;
+}
+.atlas .entry:has(.pesukim) {
+	background: var(--paper);
+}
+
+.atlas .point.numbered {
+	transform: translate(13px, -50%);
+}
+.atlas .point.numbered i {
+	left: -13px;
+}
+.atlas .point.numbered.left {
+	transform: translate(calc(-100% - 13px), -50%);
+}
+.atlas .point.numbered.left i {
+	left: calc(100% + 13px);
+}
+.atlas aside.masei {
+	background: var(--paper);
+	z-index: 3;
 }

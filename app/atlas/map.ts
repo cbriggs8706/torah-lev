@@ -8,6 +8,7 @@ import water from './water.json'
 import {
 	visible,
 	featured,
+	stations,
 	stages,
 	migration,
 	canaan,
@@ -143,10 +144,7 @@ export function createMap(
 		if (!points.length) return reset()
 		map.fitBounds(L.latLngBounds(points), {
 			paddingTopLeft: [52, Math.min(60, map.getSize().y / 5)],
-			paddingBottomRight: [
-				108,
-				Math.min(83, map.getSize().y / 4),
-			],
+			paddingBottomRight: [108, Math.min(83, map.getSize().y / 4)],
 			maxZoom: 10.5,
 			animate: false,
 		})
@@ -282,7 +280,13 @@ export function createMap(
 							Math.abs(a - x) < (c + width) / 2 &&
 							Math.abs(b - y) < (d + height) / 2,
 					)
-				const offset = dot ? w / 2 + 8 : 0
+				const numbered = /^\d+$/.test(dot)
+				const pinSize = numbered ? 23 : 12
+				if (numbered) {
+					if (!priority && !free(p.x, p.y, pinSize, pinSize)) continue
+					node.classList.add('numbered')
+				}
+				const offset = dot ? w / 2 + (numbered ? 13 : 8) : 0
 				// Allow a modest shift for area labels. City pins stay at their coordinates.
 				const positions = dot
 					? [
@@ -312,7 +316,7 @@ export function createMap(
 						free(p.x + dx, p.y + dy, w, h),
 				)
 				if (!fit && !priority) {
-					if (!dot || !free(p.x, p.y, 12, 12)) continue
+					if (!dot || !free(p.x, p.y, pinSize, pinSize)) continue
 					node.querySelectorAll('bdi').forEach((line) => line.remove())
 				} else {
 					const [dx, dy] = fit ?? [offset, 0]
@@ -323,7 +327,7 @@ export function createMap(
 					}
 					occupied.push([p.x + dx, p.y + dy, w, h])
 				}
-				if (dot) occupied.push([p.x, p.y, 12, 12])
+				if (dot) occupied.push([p.x, p.y, pinSize, pinSize])
 				L.marker(coord(xy), {
 					icon: L.divIcon({
 						className: 'atlas-label atlas-id-' + e.id,
@@ -388,7 +392,10 @@ export function createMap(
 					journey ? String(highlights.length - highlights.indexOf(e)) : '●',
 				)
 		const context = sites.filter(
-			(e) => e !== selected && !highlights.includes(e),
+			(e) =>
+				e !== selected &&
+				!highlights.includes(e) &&
+				!(journey && stations.some((stop) => stop.site === e)),
 		)
 		for (const e of context) {
 			if (

@@ -10,6 +10,8 @@ for line in open('scripts/atlas/names.txt'):
     name=re.sub(' [0-9]+$','',key)
     if name=='Beth-shan': name,alias='Beth-shean','Beth-shan'
     if key=='Succoth 2': name='Succoth (Egypt)'
+    if key=='Dibon 1' and kind=='Camp': name='Dibon-gad'
+    name={'Sin':'Wilderness of Sin','Libnah 2':'Libnah (wilderness)','Moab 2':'Plains of Moab','Abarim':'Mountains of Abarim','Red Sea 3':'Yam Suf'}.get(key,name)
     options=sorted(r['modern_associations'].items(),key=lambda x:-x[1]['score'])
     sites=[dict(site=v['name'],xy=list(map(float,m[k]['lonlat'].split(','))),score=v['score']) for k,v in options if k in m and m[k].get('lonlat')][:3]
     refs=[v['readable'] for v in r['verses']]

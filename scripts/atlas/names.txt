@@ -156,3 +156,35 @@ Tel-abib|תֵּל אָבִיב|Tel Aviv||Tel Abib|Landmark|Ezekiel visited a com
 Susa|שׁוּשַׁן|Shushan||Shushan · Shush|City|The Persian court at Susa is the setting of Esther. Nehemiah received news of Jerusalem here.
 Ecbatana|אַחְמְתָא|Ahmeta||Achmetha · Hamadan|City|Ezra 6 names the fortress in Media where the record of Cyrus’s decree was found. The name here is biblical Aramaic.
 Ulai|אוּלַי|Ulai||Ulai Canal|River|Daniel’s vision takes place beside this watercourse near Susa. The point represents one proposed channel.
+Red Sea 3|יַם סוּף|Yam Suf||Red Sea · Sea of Reeds|Camp|The coastal camp after Elim. The source point represents the sea, and the location on its shore is uncertain.
+Sin|מִדְבַּר סִין|Midbar Sin|||Camp
+Dophkah|דָּפְקָה|Dofkah|||Camp
+Alush|אָלוּשׁ|Alush|||Camp
+Wilderness of Sinai|מִדְבַּר סִינַי|Midbar Sinai|||Camp
+Kibroth-hattaavah|קִבְרֹת הַתַּאֲוָה|Kivrot HaTaavah|||Camp
+Hazeroth|חֲצֵרֹת|Chatzerot|||Camp
+Rithmah|רִתְמָה|Ritmah|||Camp
+Rimmon-perez|רִמֹּן פָּרֶץ|Rimon Peretz|||Camp
+Libnah 2|לִבְנָה|Livnah|||Camp
+Rissah|רִסָּה|Risah|||Camp
+Kehelathah|קְהֵלָתָה|Kehelatah|||Camp
+Mount Shepher|הַר שָׁפֶר|Har Shafer|||Mountain
+Haradah|חֲרָדָה|Charadah|||Camp
+Makheloth|מַקְהֵלֹת|Makhelot|||Camp
+Tahath|תָּחַת|Tachat|||Camp
+Terah|תָּרַח|Tarach|||Camp
+Mithkah|מִתְקָה|Mitkah|||Camp
+Hashmonah|חַשְׁמֹנָה|Chashmonah|||Camp
+Moseroth|מֹסֵרוֹת|Moserot|||Camp
+Bene-jaakan|בְּנֵי יַעֲקָן|Bnei Yaakan|||Camp
+Hor-haggidgad|חֹר הַגִּדְגָּד|Chor HaGidgad|||Camp
+Jotbathah|יָטְבָתָה|Yotvatah|||Camp
+Abronah|עַבְרֹנָה|Avronah|||Camp
+Zalmonah|צַלְמֹנָה|Tzalmonah|||Camp
+Punon|פּוּנֹן|Punon|||Camp
+Oboth|אֹבֹת|Ovot|||Camp
+Iye-abarim|עִיֵּי הָעֲבָרִים|Iyei HaAvarim|||Camp
+Dibon 1|דִּיבֹן גָּד|Divon Gad|||Camp
+Almon-diblathaim|עַלְמֹן דִּבְלָתָיְמָה|Almon Divlataymah|||Camp
+Abarim|הָרֵי הָעֲבָרִים|Harei HaAvarim|||Mountain
+Moab 2|עַרְבֹת מוֹאָב|Arvot Moav|||Camp
