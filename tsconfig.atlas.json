@@ -1,0 +1,10 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": { "incremental": false, "ignoreDeprecations": "6.0" },
+	"include": [
+		"./app/atlas/**/*.ts*",
+		"./scripts/atlas/test.ts",
+		"./types/next-auth.d.ts",
+		"./next-env.d.ts"
+	]
+}
