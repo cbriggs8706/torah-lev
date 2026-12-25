@@ -283,3 +283,7 @@ Chromium at 390px visited all ten destinations with local guest fixtures. Tapped
 ### TorahLev typography • Eretz preview
 
 Guest /he/eretz at da80dd33 rendered mixed English and pointed Hebrew in Liberation Serif because the preview substituted a shared font. Rebuilt with actual font files from Fontsource after clearing the preview webpack cache. Chromium at 390×800 and 1366×800 reported Nunito for default Latin and Tinos for Hebrew in default, Nunito, sans and Arial mixed labels. Inspected the desktop sidebar and mobile header. Build, layout/config lint, 14 atlas tests and 121 travel route pairs passed. Next verify pointed Hebrew on physical iOS. Keep local previews on real font files.
+
+### Eretz sidebar access
+
+At f94a44ca the shared Hebrew sidebar skipped Eretz and displayed English Introduction. Added אֶרֶץ below מָבוֹא for Hebrew courses 6, 11 and 14. Passed node_modules/.bin/tsx scripts/test-sidebar-data.ts (24 contexts), scoped ESLint and next build --webpack. Guest Chromium at 390×820 and 1366×820 confirmed both labels and opened /he/eretz from /atlas. Next check a signed-in learner with a saved locale preference.

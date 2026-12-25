@@ -72,6 +72,12 @@ export function buildSidebarSections({
 				iconSrc: '/icons/iconYoutube.png',
 			},
 			{
+				key: 'eretz',
+				label: localize(resolvedLocale, 'nav.eretz'),
+				href: '/he/eretz',
+				iconSrc: '/eretz/village.webp',
+			},
+			{
 				key: 'vocabulary',
 				label: localize(resolvedLocale, 'nav.vocabulary'),
 				href: '/he/vocabulary',

@@ -13,6 +13,18 @@ async function main() {
 	for (const activeCourseId of [null, 2, 6, 11, 12, 14]) {
 		for (const locale of ['en', 'es', 'he', 'el']) {
 			const sections = buildSidebarSections({ activeCourseId, locale, isHebrewFriend: false })
+			const items = sections.flatMap((section: { items: { label: string; href: string }[] }) => section.items)
+			const eretz = items.filter((item: { href: string }) => item.href === '/he/eretz')
+			const hebrewCourse = [6, 11, 14].includes(activeCourseId ?? -1)
+			assert.equal(eretz.length, hebrewCourse ? 1 : 0)
+			if (hebrewCourse) {
+				const intro = items.findIndex((item: { href: string }) => item.href === '/he/videos')
+				assert.ok(intro >= 0)
+				assert.equal(items[intro + 1], eretz[0])
+				assert.equal(eretz[0].label, locale === 'he' ? 'אֶרֶץ' : 'Eretz')
+				if (locale === 'he') assert.equal(items[intro].label, 'מָבוֹא')
+				if (locale === 'en') assert.equal(items[intro].label, 'Introduction')
+			}
 			assert.equal(new Set(sections.map((section: { key: string }) => section.key)).size, sections.length)
 			assert.ok(sections.every((section: { items: { label: string; href: string }[] }) => section.items.every(item => item.label && item.href.startsWith('/'))))
 		}
