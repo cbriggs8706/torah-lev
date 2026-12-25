@@ -65,7 +65,6 @@ export const next = (i: number) => Math.min(i + 1, stages.length - 1)
 export const languages = {
 	hebrew: 'Hebrew · pointed',
 	plain: 'Hebrew · unpointed',
-	both: 'Hebrew + English',
 	en: 'English',
 	latin: 'Transliteration',
 }
@@ -405,21 +404,22 @@ export function label(e: Entry, lang: string, i: number) {
 			? en
 			: lang === 'latin'
 				? latin
-				: lang === 'both'
-					? he + '\n' + en
-					: he
+				: he
 }
-export function initial(query: string, pref = '') {
-	const q = new URLSearchParams(query),
-		i = stages.findIndex((s) => s[0] === q.get('period')),
-		lang = q.get('lang') ?? pref
+export function initial(query: string) {
+	// Only links deliberately created with Share view restore a saved session.
+	const params = new URLSearchParams(query)
+	const q = params.get('share') === '1' ? params : new URLSearchParams()
+	const i = stages.findIndex((s) => s[0] === q.get('period'))
+	const lang = q.get('lang') ?? 'hebrew'
 	const selected = (q.has('tribe') ? groups : sites).find(
 		(e) => e.id === (q.get('tribe') ?? q.get('place')),
 	)
 	const [lat, lng, z] = (q.get('view') || '').split(',').map(Number)
 	return {
 		i: i < 0 ? 5 : i,
-		worldView: q.get('view') === 'world',
+		east: q.get('up') !== 'north',
+		hasLayers: /^[01]{7}$/.test(q.get('layers') || ''),
 		lang: Object.hasOwn(languages, lang) ? lang : 'hebrew',
 		selected,
 		view:

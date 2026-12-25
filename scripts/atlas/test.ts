@@ -93,7 +93,7 @@ test('language modes and later Dan', () => {
 	const d = search('Laish')[0]
 	assert.deepEqual(
 		['hebrew', 'plain', 'both', 'en', 'latin'].map((l) => label(d, l, 8)),
-		['דָּן', 'דן', 'דָּן\nDan', 'Dan', 'Dan'],
+		['דָּן', 'דן', 'דָּן', 'Dan', 'Dan'],
 	)
 	assert.equal(label(d, 'en', 7), 'Laish')
 })
@@ -106,16 +106,18 @@ test('calendar notation and playback stop', () => {
 })
 test('shared state and bad values', () => {
 	const good = initial(
-		'?tribe=judah&lang=both&period=east&view=32,35,8&hide=gad',
+		'?share=1&tribe=judah&lang=plain&period=east&view=32,35,8&hide=gad',
 	)
 	assert.equal(good.i, 1)
 	assert.equal(good.selected?.name, 'Judah')
-	assert.equal(good.lang, 'both')
+	assert.equal(good.lang, 'plain')
 	assert.equal(good.view?.z, 8)
 	assert.deepEqual(good.hidden, ['gad'])
-	assert.equal(initial('?place=shechem').selected?.name, 'Shechem')
+	assert.equal(initial('?share=1&place=shechem').selected?.name, 'Shechem')
 	assert.deepEqual(
-		initial('?view=1,2,3&period=bad&lang=constructor&layers=123&tribe=nope'),
+		initial(
+			'?share=1&view=1,2,3&period=bad&lang=constructor&layers=123&tribe=nope',
+		),
 		initial(''),
 	)
 })
@@ -143,9 +145,18 @@ test('Biblical world names resolve across languages and survive sharing', () => 
 		memphis: ['Nof'],
 		babylon: ['Babel'],
 	})) {
-		const selected = initial('?place=' + id + '&view=32,37,4.8')
+		const selected = initial('?share=1&place=' + id + '&view=32,37,4.8')
 		assert.equal(selected.view?.z, 4.8)
 		assert.equal(selected.selected?.id, id)
 		for (const name of names) assert.equal(search(name)[0]?.id, id, name)
 	}
+})
+
+test('ordinary loads reset world links, previous views and bilingual preferences', () => {
+	for (const query of [
+		'?view=world&lang=both',
+		'?view=32,39,5&place=haran&lang=en&up=north',
+	])
+		assert.deepEqual(initial(query), initial(''))
+	assert.equal(initial('?share=1&lang=both').lang, 'hebrew')
 })

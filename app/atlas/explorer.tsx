@@ -28,6 +28,7 @@ import {
 } from 'lucide-react'
 import { createMap } from './map'
 import {
+	label,
 	neighbors,
 	initial,
 	groups,
@@ -58,33 +59,16 @@ function Badge({ e }: { e: Entry }) {
 	)
 }
 export default function Explorer() {
-	const [start] = useState(() => {
-		try {
-			return initial(
-				location.search,
-				localStorage.getItem('atlas.language') || '',
-			)
-		} catch {
-			return initial(location.search)
-		}
-	})
+	const [start] = useState(() => initial(location.search))
 	const [i, period] = useState(start.i),
 		[lang, language] = useState(start.lang),
 		[selected, pick] = useState(start.selected)
 	const [hidden, hide] = useState(start.hidden),
 		[bits, setBits] = useState(() =>
-			new URLSearchParams(location.search).has('layers')
-				? start.bits
-				: defaults(start.i),
+			start.hasLayers ? start.bits : defaults(start.i),
 		)
 	const [query, type] = useState(''),
-		[panel, open] = useState<Panel>(
-			selected
-				? 'entry'
-				: !start.worldView && window.innerWidth > 960
-					? 'legend'
-					: '',
-		)
+		[panel, open] = useState<Panel>(selected ? 'entry' : '')
 	const [collapsed, collapse] = useState(false),
 		[playing, play] = useState(false),
 		[speed, rate] = useState(1),
@@ -96,9 +80,7 @@ export default function Explorer() {
 		el = useRef<HTMLDivElement>(null),
 		engine = useRef<ReturnType<typeof createMap> | null>(null)
 	const [view, move] = useState('')
-	const [east, setEast] = useState(
-		() => new URLSearchParams(location.search).get('up') !== 'north',
-	)
+	const [east, setEast] = useState(start.east)
 	const rotatedView = useRef<{ center: L.LatLng; zoom: number } | null>(null)
 	function rotate() {
 		const map = engine.current!.map
@@ -143,7 +125,6 @@ export default function Explorer() {
 		map.on('moveend resize', update)
 		if (rotatedView.current)
 			map.setView(rotatedView.current.center, rotatedView.current.zoom)
-		else if (start.worldView && !start.selected) api.biblicalWorld()
 		else if (start.view)
 			map.setView([start.view.lat, start.view.lng], start.view.z)
 		else {
@@ -188,9 +169,6 @@ export default function Explorer() {
 			q.set(selected.kind === 'Tribe' ? 'tribe' : 'place', selected.id)
 		if (hidden.length) q.set('hide', hidden.join(','))
 		history.replaceState(history.state, '', '?' + q)
-		try {
-			localStorage.setItem('atlas.language', lang)
-		} catch {}
 	}, [view, i, lang, bits, selected, hidden, east])
 	useEffect(() => {
 		if (!playing) return
@@ -327,11 +305,13 @@ export default function Explorer() {
 					<button
 						title="Share view"
 						onClick={async () => {
+							const link = new URL(location.href)
+							link.searchParams.set('share', '1')
 							try {
-								await navigator.clipboard.writeText(location.href)
+								await navigator.clipboard.writeText(link.href)
 								share('Link copied')
 							} catch {
-								share('Copy the address bar link')
+								window.prompt('Copy this view link', link.href)
 							}
 							setTimeout(() => share(''), 2200)
 						}}
@@ -533,11 +513,13 @@ export default function Explorer() {
 						{panel === 'entry' && e && (
 							<>
 								{art && <Badge e={e} />}
-								<h1 dir="rtl">{e.he}</h1>
-								<h3>{e.name}</h3>
+								<h1 dir="rtl">{label(e, 'hebrew', i)}</h1>
+								<h3>{label(e, 'en', i)}</h3>
 								<small>
-									{e.latin} · {e.kind}
-									{e.alias ? ' · ' + e.alias : ''}
+									{label(e, 'latin', i)} · {e.kind}
+									{e.alias
+										? ' · ' + (label(e, 'en', i) === e.alias ? e.name : e.alias)
+										: ''}
 								</small>
 								{e.from > i && (
 									<button

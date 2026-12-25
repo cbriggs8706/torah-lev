@@ -22,8 +22,16 @@ const assert = require('node:assert/strict')
 					'/atlas?lang=both&view=world',
 				{ waitUntil: 'domcontentloaded' },
 			)
-			await page.locator('.region').first().waitFor()
-			await page.getByTitle('Reset view').click()
+			await page.locator('.territory').first().waitFor()
+			assert.equal(
+				await page.getByLabel('Label language').inputValue(),
+				'hebrew',
+			)
+			assert.equal(await page.locator('.place bdi + bdi').count(), 0)
+			await page.locator('.territory').first().tap()
+			await page.locator('.entry h3').waitFor()
+			assert.match(await page.locator('.entry h3').innerText(), /[A-Za-z]/)
+			await page.getByTitle('Close', { exact: true }).tap()
 			await page.locator('.territory').first().waitFor()
 			await page.addStyleTag({
 				content: 'nextjs-portal{display:none!important}',
@@ -36,12 +44,23 @@ const assert = require('node:assert/strict')
 				await img.decode()
 			})
 			await page.waitForTimeout(1200)
-			for (const name of ['Egypt', 'Haran', 'Nile', 'Assyria'])
+			for (const name of ['מִצְרַיִם', 'חָרָן', 'הַיְאֹר', 'אַשּׁוּר'])
 				assert.ok(
 					await page.locator('.place').getByText(name, { exact: true }).count(),
 					name,
 				)
 			await page.screenshot({ path: 'docs/atlas/world-' + file + '.png' })
+			await page.locator('.atlas-label.atlas-id-egypt bdi').tap()
+			await page.locator('.entry h3').waitFor()
+			assert.equal(await page.locator('.entry h3').innerText(), 'Egypt')
+			await page.getByTitle('Close', { exact: true }).tap()
+			await page.getByLabel('Label language').selectOption('en')
+			await page.reload({ waitUntil: 'domcontentloaded' })
+			await page.locator('.territory').first().waitFor()
+			assert.equal(
+				await page.getByLabel('Label language').inputValue(),
+				'hebrew',
+			)
 			console.log(
 				width,
 				page.url(),

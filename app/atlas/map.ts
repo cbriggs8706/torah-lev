@@ -222,11 +222,9 @@ export function createMap(
 				pin.innerText = dot
 				node.append(pin)
 			}
-			for (const line of label(e, lang, i).split('\n')) {
-				const b = document.createElement('bdi')
-				b.textContent = line
-				node.append(b)
-			}
+			const b = document.createElement('bdi')
+			b.textContent = label(e, lang, i)
+			node.append(b)
 			sample.append(node)
 			candidates.push({
 				e,
@@ -301,12 +299,12 @@ export function createMap(
 				if (dot) occupied.push([p.x, p.y, 12, 12])
 				L.marker(coord(xy), {
 					icon: L.divIcon({
-						className: 'atlas-label',
+						className: 'atlas-label atlas-id-' + e.id,
 						html: node,
 						iconSize: [0, 0],
 					}),
 					keyboard: false,
-					title: e.name,
+					alt: label(e, lang, i),
 					zIndexOffset: priority ? 1500 : title ? 600 : 0,
 					bubblingMouseEvents: false,
 				})

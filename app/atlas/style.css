@@ -296,9 +296,6 @@
 		600 1em/1.22 var(--font-frank),
 		var(--serif);
 }
-.atlas .place bdi + bdi {
-	font: 700 0.76em/1.12 var(--serif);
-}
 .atlas .point.left {
 	transform: translate(calc(-100% - 8px), -50%);
 }
