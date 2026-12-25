@@ -1,0 +1,190 @@
+Jerusalem|יְרוּשָׁלַיִם|Yerushalayim|Benjamin Judah|Jebus
+Hebron|חֶבְרוֹן|Hevron|Judah|Kiriath-arba
+Shechem|שְׁכֶם|Shekhem|Ephraim
+Beersheba|בְּאֵר שֶׁבַע|Beer Sheva|Simeon Judah
+Jericho 1|יְרִיחוֹ|Yeriho|Benjamin
+Hazor 1|חָצוֹר|Hatsor|Naphtali
+Megiddo|מְגִדּוֹ|Megiddo|Manasseh
+Gaza|עַזָּה|Azzah|Judah
+Heshbon|חֶשְׁבּוֹן|Heshbon|Reuben Gad
+Tyre|צֹר|Tsor|Asher
+Joppa|יָפוֹ|Yafo|Dan
+Dan|דָּן|Dan|Dan|Laish
+Sidon|צִידוֹן|Tsidon|Asher
+Rabbah 1|רַבָּה|Rabbah
+Shiloh|שִׁלֹה|Shiloh|Ephraim
+Beth-shan|בֵּית שְׁאָן|Bet Shean|Manasseh
+Bethlehem 1|בֵּית לֶחֶם|Bet Lehem|Judah|Ephrath
+Bethel 1|בֵּית אֵל|Bet El|Benjamin Ephraim|Luz
+Ai 1|הָעַי|HaAy|Benjamin
+Gilgal 1|גִּלְגָּל|Gilgal|Benjamin
+Gibeon|גִּבְעוֹן|Givon|Benjamin
+Ramah 1|רָמָה|Ramah|Benjamin
+Mizpah 3|מִצְפָּה|Mitspah|Benjamin
+Gezer|גֶּזֶר|Gezer|Ephraim
+Lachish|לָכִישׁ|Lakhish|Judah
+Debir 1|דְּבִיר|Devir|Judah|Kiriath-sepher
+Libnah 1|לִבְנָה|Livnah|Judah
+Kiriath-jearim|קִרְיַת יְעָרִים|Kiryat Yearim|Judah
+Beth-shemesh 1|בֵּית שֶׁמֶשׁ|Bet Shemesh|Judah
+Ashkelon|אַשְׁקְלוֹן|Ashkelon|Judah
+Ashdod|אַשְׁדּוֹד|Ashdod|Judah
+Ekron|עֶקְרוֹן|Ekron|Dan Judah
+Gath 1|גַּת|Gat
+Dor|דֹּאר|Dor|Manasseh
+Taanach|תַּעְנַךְ|Taanakh|Manasseh
+Jezreel 2|יִזְרְעֶאל|Yizreel|Issachar
+Kedesh 1|קֶדֶשׁ|Kedesh|Naphtali
+Mahanaim|מַחֲנַיִם|Mahanayim|Gad
+Penuel|פְּנוּאֵל|Penuel|Gad|Peniel
+Ramoth-gilead|רָמֹת גִּלְעָד|Ramot Gilad|Gad
+Dibon 1|דִּיבוֹן|Divon|Reuben
+Aroer 1|עֲרוֹעֵר|Aroer|Reuben
+Bezer|בֶּצֶר|Betser|Reuben
+Golan|גּוֹלָן|Golan|Manasseh
+Mount Hermon|הַר חֶרְמוֹן|Har Hermon
+Mount Carmel|הַר הַכַּרְמֶל|Har HaKarmel
+Mount Ebal|הַר עֵיבָל|Har Eval
+Mount Gerizim|הַר גְּרִזִּים|Har Gerizzim
+Mount Tabor|הַר תָּבוֹר|Har Tavor
+Mount Gilboa|הַר הַגִּלְבֹּעַ|Har HaGilboa
+Mount Nebo|הַר נְבוֹ|Har Nevo
+Acco|עַכּוֹ|Akko|Asher|Acre
+Achzib 2|אַכְזִיב|Akhziv|Asher
+Aphek 2|אֲפֵק|Afek
+Arad|עֲרָד|Arad|Judah
+Engedi|עֵין גֶּדִי|En Gedi|Judah
+Ziklag|צִקְלַג|Tsiklag|Simeon Judah
+Hormah|חָרְמָה|Hormah|Simeon Judah
+Adullam|עֲדֻלָּם|Adullam|Judah
+Azekah|עֲזֵקָה|Azekah|Judah
+Mareshah|מָרֵשָׁה|Mareshah|Judah
+Socoh|שׂוֹכֹה|Sokho|Judah
+Tekoa|תְּקוֹעַ|Tekoa|Judah
+Ziph|זִיף|Zif|Judah
+Carmel|כַּרְמֶל|Karmel|Judah
+Maon|מָעוֹן|Maon|Judah
+Juttah|יֻטָּה|Yuttah|Judah
+Eshtemoa|אֶשְׁתְּמֹעַ|Eshtemoa|Judah
+Anathoth|עֲנָתוֹת|Anatot|Benjamin
+Geba|גֶּבַע|Geva|Benjamin
+Michmash|מִכְמָשׂ|Mikhmas|Benjamin
+Gibeah|גִּבְעָה|Givah|Benjamin
+Zorah|צָרְעָה|Tsorah|Dan
+Eshtaol|אֶשְׁתָּאוֹל|Eshtaol|Dan
+Aijalon|אַיָּלוֹן|Ayyalon|Dan
+Lod|לֹד|Lod|Benjamin
+Ono|אוֹנוֹ|Ono|Benjamin
+Timnah|תִּמְנָה|Timnah|Dan
+Upper Beth-horon|בֵּית חוֹרוֹן עֶלְיוֹן|Bet Horon Elyon|Ephraim
+Lower Beth-horon|בֵּית חוֹרוֹן תַּחְתּוֹן|Bet Horon Tahton|Ephraim
+Samaria|שֹׁמְרוֹן|Shomron|Manasseh
+Tirzah|תִּרְצָה|Tirtsah|Manasseh
+Dothan|דֹּתָן|Dotan|Manasseh
+Ibleam|יִבְלְעָם|Yivleam|Manasseh
+En-gannim 2|עֵין גַּנִּים|En Gannim|Issachar
+Shunem|שׁוּנֵם|Shunem|Issachar
+En-dor|עֵין דֹּר|En Dor|Manasseh
+Daberath|דָּבְרַת|Daverat|Issachar
+Kishion|קִשְׁיוֹן|Kishyon|Issachar
+Jokneam|יָקְנְעָם|Yokneam|Zebulun
+Gath-hepher|גַּת הַחֵפֶר|Gat HaHefer|Zebulun
+Hannathon|חַנָּתֹן|Hannaton|Zebulun
+Shimron|שִׁמְרוֹן|Shimron|Zebulun
+Chinnereth|כִּנֶּרֶת|Kinneret|Naphtali
+Abel-beth-maacah|אָבֵל בֵּית מַעֲכָה|Avel Bet Maakhah|Naphtali
+Rehob 3|רְחֹב|Rehov|Asher
+Medeba|מֵידְבָא|Medeva|Reuben
+Baal-meon|בַּעַל מְעוֹן|Baal Meon|Reuben
+Jahaz|יַהַץ|Yahats|Reuben
+Jazer|יַעְזֵר|Yazer|Gad
+Succoth|סֻכּוֹת|Sukkot|Gad
+Jabesh-gilead|יָבֵשׁ גִּלְעָד|Yavesh Gilad
+Edrei|אֶדְרֶעִי|Edrei|Manasseh
+Ashtaroth|עַשְׁתָּרוֹת|Ashtarot|Manasseh
+Salecah|סַלְכָה|Salkhah|Manasseh
+Damascus|דַּמֶּשֶׂק|Dammesek
+Haran|חָרָן|Haran||Harran
+Nineveh|נִינְוֵה|Nineveh||Nineve
+Memphis|נֹף|Nof||Moph
+Babylon 1|בָּבֶל|Bavel||Babel
+Ur 1|אוּר כַּשְׂדִּים|Ur Kasdim||Ur of the Chaldeans|City|Terah set out from Ur toward Canaan. The southern Mesopotamian identification is traditional but disputed.
+Heliopolis|אֹן|On||On of Egypt|City|Joseph married Asenath, daughter of a priest of On, a center of solar worship near the head of the Nile delta.
+Rameses|רַעְמְסֵס|Raamses||Raamses · Ramses · Pi-Ramesses|City|Exodus 1:11 names this store city alongside Pithom. Exodus 12:37 also names it as the departure point. The label does not date the Exodus.
+Pithom|פִּתֹם|Pitom||Pithom|City|One of the two store cities built under forced labor in Exodus 1:11. Several sites in the eastern delta have been proposed.
+Zoan|צֹעַן|Tsoan||Tanis|City|Psalm 78:12 places the signs in Egypt in the fields of Zoan.
+Succoth 2|סֻכֹּת|Sukkot||Succoth of Egypt|Camp|The first encampment after leaving Rameses. This is distinct from Succoth east of the Jordan.
+Etham|אֵתָם|Etam|||Camp|Exodus places this stop at the edge of the wilderness. Its site remains uncertain.
+Migdol 1|מִגְדֹּל|Migdol|||City|A landmark in the description of the camp by the sea. More than one Egyptian fortress bore this name.
+Pi-hahiroth|פִּי הַחִירֹת|Pi HaHirot||Pi Hahiroth|Camp|Exodus describes a camp facing the sea. The proposed position is highly uncertain and cannot establish a crossing route.
+Baal-zephon|בַּעַל צְפֹן|Baal Tsefon||Baal Zephon|Landmark|A landmark opposite the encampment in Exodus 14. Its location is disputed.
+Marah|מָרָה|Marah|||Spring|The travelers found bitter water here after crossing the sea. The identification is conjectural.
+Elim|אֵילִם|Elim|||Spring|Exodus describes twelve springs and seventy palms at this oasis.
+Rephidim|רְפִידִם|Refidim|||Camp|A wilderness stop associated with a water shortage and the battle with Amalek.
+Mount Sinai|הַר סִינַי|Har Sinai||Horeb · Mount Horeb · חֹרֵב · Jebel Musa|Mountain|The mountain of the covenant in Exodus 19. Jebel Musa is a traditional proposal. The location and its relationship to Horeb are debated.
+Mount Hor 1|הֹר הָהָר|Hor HaHar|||Mountain|Numbers 20 associates this mountain near Edom with Aaron’s death. Its identification is disputed.
+Mount Seir 1|הַר שֵׂעִיר|Har Seir|||Mountain|The hill country associated with Esau and Edom. The point represents a range.
+Mount Lebanon|הַר הַלְּבָנוֹן|Har HaLevanon|||Mountain|The Lebanon range forms part of the northern landscape described in Judges 3. The marker represents the range.
+Kadesh-barnea|קָדֵשׁ בַּרְנֵעַ|Kadesh Barnea|||Camp|Israel sent scouts toward Canaan from the wilderness near Kadesh (Numbers 13:26).
+Ezion-geber|עֶצְיֹן גֶּבֶר|Etsyon Gever|||City|A wilderness stop and a port associated with Solomon’s fleet (1 Kings 9:26).
+Elath|אֵילַת|Elat||Eloth|City|A port near the head of the Gulf of Aqaba.
+Tahpanhes|תַּחְפַּנְחֵס|Tahpanhes||Daphnae|City|Jeremiah 43 describes Judean refugees reaching this city after Jerusalem fell.
+Pelusium|סִין|Sin||Sin of Egypt|City|Ezekiel calls Sin a stronghold of Egypt. It is commonly identified with Pelusium.
+Thebes|נֹא אָמוֹן|No Amon||No-amon|City|Nahum 3:8 compares Nineveh to this city of Upper Egypt, surrounded by waters.
+Syene|סְוֵנֵה|Seveneh||Aswan|City|Ezekiel 29:10 names Syene near the southern edge of Egypt.
+Gebal 1|גְּבַל|Geval||Byblos|City|A coastal city whose skilled workers appear in Ezekiel’s account of Tyre.
+Zarephath|צָרְפַת|Tsarfat||Sarepta|City|Elijah stayed with a widow in this town near Sidon.
+Arvad|אַרְוָד|Arvad||Arwad|City|Island port whose sailors appear in Ezekiel 27.
+Bozrah 1|בָּצְרָה|Botsrah|||City|An Edomite city in the highlands southeast of the Dead Sea.
+Kir-hareseth|קִיר חֲרֶשֶׂת|Kir Hareset||Kerak|City|A fortified Moabite city in the campaign described in 2 Kings 3.
+Abana|אֲבָנָה|Avanah||Barada|River|One of the rivers of Damascus named by Naaman. The marker gives a representative point.
+Pharpar|פַּרְפַּר|Parpar||Awaj|River|Naaman’s second river of Damascus. The marker represents one proposed identification.
+Zered|נַחַל זֶרֶד|Nahal Zered||Wadi al Hasa|River|A wadi marking a crossing in Deuteronomy 2. The point is approximate.
+Brook of Egypt|נַחַל מִצְרַיִם|Nahal Mitsrayim||Wadi el Arish|River|A southern boundary watercourse in Numbers 34, often identified with Wadi el Arish. This is distinct from the Nile.
+Hamath 1|חֲמָת|Hamat||Hama|City|A city on the Orontes. Riblah lay in the land of Hamath.
+Arpad|אַרְפָּד|Arpad|||City|The Assyrian envoy names Arpad and Hamath in his challenge to Jerusalem.
+Riblah 1|רִבְלָה|Rivlah|||City|Nebuchadnezzar held court here when Zedekiah was brought before him (2 Kings 25:6).
+Carchemish|כַּרְכְּמִישׁ|Karkemish|||City|A strategic crossing of the Euphrates where Babylon defeated Egypt in 605 BC (Jeremiah 46:2).
+Gozan|גּוֹזָן|Gozan||Tell Halaf|City|A place named in the account of the Assyrian deportations. The name can also refer to its district.
+Halah|חֲלַח|Halah|||Landmark|A destination of deportees from Israel. Its identification in northern Mesopotamia is uncertain.
+Habor|חָבוֹר|Havor||Khabur|River|A representative point on the Khabur, associated with Gozan in the account of Israel’s exile.
+Asshur|אַשּׁוּר|Ashshur||Assur · Ashur city|City|An early Assyrian capital on the Tigris. The same Hebrew name also denotes the wider land and people.
+Calah|כֶּלַח|Kelah||Nimrud|City|A royal city of Assyria south of Nineveh.
+Erech|אֶרֶךְ|Erekh||Uruk|City|Genesis names Erech among the cities of Shinar.
+Chebar|נְהַר כְּבָר|Nehar Kevar||Kebar · River Chebar|River|Ezekiel describes visions among the exiles by the Chebar. The point marks a proposed canal near Nippur. Its course is uncertain.
+Tel-abib|תֵּל אָבִיב|Tel Aviv||Tel Abib|Landmark|Ezekiel visited a community of exiles here by the Chebar. Its exact site is unknown.
+Susa|שׁוּשַׁן|Shushan||Shushan · Shush|City|The Persian court at Susa is the setting of Esther. Nehemiah received news of Jerusalem here.
+Ecbatana|אַחְמְתָא|Ahmeta||Achmetha · Hamadan|City|Ezra 6 names the fortress in Media where the record of Cyrus’s decree was found. The name here is biblical Aramaic.
+Ulai|אוּלַי|Ulai||Ulai Canal|River|Daniel’s vision takes place beside this watercourse near Susa. The point represents one proposed channel.
+Red Sea 3|יַם סוּף|Yam Suf||Red Sea · Sea of Reeds|Camp|The coastal camp after Elim. The source point represents the sea, and the location on its shore is uncertain.
+Sin|מִדְבַּר סִין|Midbar Sin|||Camp
+Dophkah|דָּפְקָה|Dofkah|||Camp
+Alush|אָלוּשׁ|Alush|||Camp
+Wilderness of Sinai|מִדְבַּר סִינַי|Midbar Sinai|||Camp
+Kibroth-hattaavah|קִבְרֹת הַתַּאֲוָה|Kivrot HaTaavah|||Camp
+Hazeroth|חֲצֵרֹת|Chatzerot|||Camp
+Rithmah|רִתְמָה|Ritmah|||Camp
+Rimmon-perez|רִמֹּן פָּרֶץ|Rimon Peretz|||Camp
+Libnah 2|לִבְנָה|Livnah|||Camp
+Rissah|רִסָּה|Risah|||Camp
+Kehelathah|קְהֵלָתָה|Kehelatah|||Camp
+Mount Shepher|הַר שָׁפֶר|Har Shafer|||Mountain
+Haradah|חֲרָדָה|Charadah|||Camp
+Makheloth|מַקְהֵלֹת|Makhelot|||Camp
+Tahath|תָּחַת|Tachat|||Camp
+Terah|תָּרַח|Tarach|||Camp
+Mithkah|מִתְקָה|Mitkah|||Camp
+Hashmonah|חַשְׁמֹנָה|Chashmonah|||Camp
+Moseroth|מֹסֵרוֹת|Moserot|||Camp
+Bene-jaakan|בְּנֵי יַעֲקָן|Bnei Yaakan|||Camp
+Hor-haggidgad|חֹר הַגִּדְגָּד|Chor HaGidgad|||Camp
+Jotbathah|יָטְבָתָה|Yotvatah|||Camp
+Abronah|עַבְרֹנָה|Avronah|||Camp
+Zalmonah|צַלְמֹנָה|Tzalmonah|||Camp
+Punon|פּוּנֹן|Punon|||Camp
+Oboth|אֹבֹת|Ovot|||Camp
+Iye-abarim|עִיֵּי הָעֲבָרִים|Iyei HaAvarim|||Camp
+Dibon 1|דִּיבֹן גָּד|Divon Gad|||Camp
+Almon-diblathaim|עַלְמֹן דִּבְלָתָיְמָה|Almon Divlataymah|||Camp
+Abarim|הָרֵי הָעֲבָרִים|Harei HaAvarim|||Mountain
+Moab 2|עַרְבֹת מוֹאָב|Arvot Moav|||Camp

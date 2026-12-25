@@ -5,6 +5,7 @@ import {
 	Brain,
 	HeartHandshake,
 	Library,
+	Map as MapIcon,
 	NotebookPen,
 	ScrollText,
 	Star,
@@ -266,6 +267,14 @@ export function buildSidebarSections({
 			},
 		)
 	}
+
+	toolItems.push({
+		key: 'atlas',
+		label: localize(resolvedLocale, 'nav.atlas'),
+		href: '/atlas',
+		iconSrc: '/world-map-svgrepo-com.svg',
+		icon: MapIcon,
+	})
 
 	return [
 		studyItems.length

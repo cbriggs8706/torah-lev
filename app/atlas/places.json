@@ -1,0 +1,5918 @@
+[
+ {
+  "name": "Jerusalem",
+  "he": "יְרוּשָׁלַיִם",
+  "latin": "Yerushalayim",
+  "tribes": [
+   "benjamin",
+   "judah"
+  ],
+  "alias": "Jebus",
+  "sites": [
+   {
+    "site": "Jerusalem",
+    "xy": [
+     35.234167,
+     31.776667
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 10:1",
+   "Josh 10:2",
+   "Josh 10:3"
+  ],
+  "source": "ancient/a15257a/jerusalem"
+ },
+ {
+  "name": "Hebron",
+  "he": "חֶבְרוֹן",
+  "latin": "Hevron",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "Kiriath-arba",
+  "sites": [
+   {
+    "site": "Tel Rumeida",
+    "xy": [
+     35.10222,
+     31.525087
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 20:7",
+   "Josh 21:11",
+   "Josh 21:13"
+  ],
+  "source": "ancient/a85151a/hebron"
+ },
+ {
+  "name": "Shechem",
+  "he": "שְׁכֶם",
+  "latin": "Shekhem",
+  "tribes": [
+   "ephraim"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Balatah",
+    "xy": [
+     35.281944,
+     32.213611
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 20:7",
+   "Josh 21:21",
+   "Josh 24:1"
+  ],
+  "source": "ancient/adf74d4/shechem"
+ },
+ {
+  "name": "Beersheba",
+  "he": "בְּאֵר שֶׁבַע",
+  "latin": "Beer Sheva",
+  "tribes": [
+   "simeon",
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 823
+   },
+   {
+    "site": "Bir es Seba",
+    "xy": [
+     34.793078,
+     31.237225
+    ],
+    "score": 16
+   }
+  ],
+  "refs": [
+   "Josh 15:28",
+   "Josh 19:2",
+   "Judg 20:1"
+  ],
+  "source": "ancient/ad2f6c2/beersheba-1"
+ },
+ {
+  "name": "Jericho",
+  "he": "יְרִיחוֹ",
+  "latin": "Yeriho",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell es Sultan",
+    "xy": [
+     35.444564,
+     31.871719
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 2:1",
+   "Josh 2:2",
+   "Josh 2:3"
+  ],
+  "source": "ancient/a231f80/jericho-1"
+ },
+ {
+  "name": "Hazor",
+  "he": "חָצוֹר",
+  "latin": "Hatsor",
+  "tribes": [
+   "naphtali"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Hazor",
+    "xy": [
+     35.569167,
+     33.018333
+    ],
+    "score": 928
+   }
+  ],
+  "refs": [
+   "Josh 11:1",
+   "Josh 11:10",
+   "Josh 11:11"
+  ],
+  "source": "ancient/a6f33c5/hazor-1"
+ },
+ {
+  "name": "Megiddo",
+  "he": "מְגִדּוֹ",
+  "latin": "Megiddo",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Megiddo",
+    "xy": [
+     35.184444,
+     32.585278
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 12:21",
+   "Josh 17:11",
+   "Judg 1:27"
+  ],
+  "source": "ancient/a8554e3/megiddo"
+ },
+ {
+  "name": "Gaza",
+  "he": "עַזָּה",
+  "latin": "Azzah",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Harube",
+    "xy": [
+     34.4644,
+     31.504
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:19",
+   "Deut 2:23",
+   "Josh 10:41"
+  ],
+  "source": "ancient/aa8edd2/gaza"
+ },
+ {
+  "name": "Heshbon",
+  "he": "חֶשְׁבּוֹן",
+  "latin": "Heshbon",
+  "tribes": [
+   "reuben",
+   "gad"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Hesban",
+    "xy": [
+     35.809062,
+     31.800811
+    ],
+    "score": 433
+   },
+   {
+    "site": "Tall Jalul",
+    "xy": [
+     35.856843,
+     31.71663
+    ],
+    "score": 134
+   },
+   {
+    "site": "Tall al Umayri",
+    "xy": [
+     35.8881,
+     31.8686
+    ],
+    "score": 41
+   }
+  ],
+  "refs": [
+   "Josh 21:39",
+   "Num 21:25",
+   "Num 21:26"
+  ],
+  "source": "ancient/abf2fc1/heshbon"
+ },
+ {
+  "name": "Tyre",
+  "he": "צֹר",
+  "latin": "Tsor",
+  "tribes": [
+   "asher"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tyre",
+    "xy": [
+     35.196111,
+     33.270833
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 19:29",
+   "2 Sam 5:11",
+   "2 Sam 24:7"
+  ],
+  "source": "ancient/a160272/tyre"
+ },
+ {
+  "name": "Joppa",
+  "he": "יָפוֹ",
+  "latin": "Yafo",
+  "tribes": [
+   "dan"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jaffa",
+    "xy": [
+     34.753039,
+     32.054481
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 19:46",
+   "2 Chr 2:16",
+   "Ezra 3:7"
+  ],
+  "source": "ancient/ae023a9/joppa"
+ },
+ {
+  "name": "Dan",
+  "he": "דָּן",
+  "latin": "Dan",
+  "tribes": [
+   "dan"
+  ],
+  "alias": "Laish",
+  "sites": [
+   {
+    "site": "Tel Dan",
+    "xy": [
+     35.652,
+     33.249
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Judg 18:7",
+   "Judg 18:14",
+   "Judg 18:27"
+  ],
+  "source": "ancient/a513646/dan"
+ },
+ {
+  "name": "Sidon",
+  "he": "צִידוֹן",
+  "latin": "Tsidon",
+  "tribes": [
+   "asher"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Sandikli archaeological site in Sidon",
+    "xy": [
+     35.371944,
+     33.560985
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Judg 18:7",
+   "Judg 18:28",
+   "Gen 10:19"
+  ],
+  "source": "ancient/a98e4d7/sidon"
+ },
+ {
+  "name": "Rabbah",
+  "he": "רַבָּה",
+  "latin": "Rabbah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Amman",
+    "xy": [
+     35.9343,
+     31.9547
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Deut 3:11",
+   "Josh 13:25",
+   "2 Sam 11:1"
+  ],
+  "source": "ancient/ae067b5/rabbah-1"
+ },
+ {
+  "name": "Shiloh",
+  "he": "שִׁלֹה",
+  "latin": "Shiloh",
+  "tribes": [
+   "ephraim"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Seilun",
+    "xy": [
+     35.289536,
+     32.055703
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 21:2",
+   "Josh 22:9",
+   "Josh 22:12"
+  ],
+  "source": "ancient/aa4680a/shiloh"
+ },
+ {
+  "name": "Beth-shean",
+  "he": "בֵּית שְׁאָן",
+  "latin": "Bet Shean",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "Beth-shan",
+  "sites": [
+   {
+    "site": "Tel Bet Shean",
+    "xy": [
+     35.503056,
+     32.503611
+    ],
+    "score": 889
+   }
+  ],
+  "refs": [
+   "Josh 17:11",
+   "Josh 17:16",
+   "Judg 1:27"
+  ],
+  "source": "ancient/a2a8df0/beth-shan"
+ },
+ {
+  "name": "Bethlehem",
+  "he": "בֵּית לֶחֶם",
+  "latin": "Bet Lehem",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "Ephrath",
+  "sites": [
+   {
+    "site": "Bethlehem",
+    "xy": [
+     35.207639,
+     31.704306
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 35:19",
+   "Gen 48:7",
+   "Judg 17:7"
+  ],
+  "source": "ancient/a112427/bethlehem-1"
+ },
+ {
+  "name": "Bethel",
+  "he": "בֵּית אֵל",
+  "latin": "Bet El",
+  "tribes": [
+   "benjamin",
+   "ephraim"
+  ],
+  "alias": "Luz",
+  "sites": [
+   {
+    "site": "Beitin",
+    "xy": [
+     35.241389,
+     31.922778
+    ],
+    "score": 716
+   },
+   {
+    "site": "Al Bira",
+    "xy": [
+     35.214958,
+     31.905142
+    ],
+    "score": 99
+   },
+   {
+    "site": "Burj Beitin",
+    "xy": [
+     35.245478,
+     31.921866
+    ],
+    "score": 5
+   }
+  ],
+  "refs": [
+   "Gen 12:8",
+   "Gen 13:3",
+   "Gen 28:19"
+  ],
+  "source": "ancient/a64f355/bethel-1"
+ },
+ {
+  "name": "Ai",
+  "he": "הָעַי",
+  "latin": "HaAy",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Et Tell",
+    "xy": [
+     35.261111,
+     31.916944
+    ],
+    "score": 522
+   },
+   {
+    "site": "Khirbet el Maqatir",
+    "xy": [
+     35.2496,
+     31.91476
+    ],
+    "score": 75
+   },
+   {
+    "site": "Khirbet Nisieh",
+    "xy": [
+     35.228619,
+     31.897515
+    ],
+    "score": 28
+   }
+  ],
+  "refs": [
+   "Gen 12:8",
+   "Gen 13:3",
+   "Josh 7:2"
+  ],
+  "source": "ancient/a7e13e1/ai-1"
+ },
+ {
+  "name": "Gilgal",
+  "he": "גִּלְגָּל",
+  "latin": "Gilgal",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet el Mefjir",
+    "xy": [
+     35.459969,
+     31.881883
+    ],
+    "score": 556
+   },
+   {
+    "site": "Bedhat esh Sha’ab",
+    "xy": [
+     35.515486,
+     32.159929
+    ],
+    "score": 20
+   },
+   {
+    "site": "Tell el Jurn",
+    "xy": [
+     35.45883,
+     31.87394
+    ],
+    "score": 14
+   }
+  ],
+  "refs": [
+   "Josh 4:19",
+   "Josh 4:20",
+   "Josh 5:9"
+  ],
+  "source": "ancient/ab94aea/gilgal-1"
+ },
+ {
+  "name": "Gibeon",
+  "he": "גִּבְעוֹן",
+  "latin": "Givon",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "El Jib",
+    "xy": [
+     35.183351,
+     31.847451
+    ],
+    "score": 912
+   }
+  ],
+  "refs": [
+   "Josh 21:17",
+   "Josh 9:3",
+   "Josh 9:17"
+  ],
+  "source": "ancient/aede336/gibeon"
+ },
+ {
+  "name": "Ramah",
+  "he": "רָמָה",
+  "latin": "Ramah",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Al Ram",
+    "xy": [
+     35.23161,
+     31.85434
+    ],
+    "score": 723
+   },
+   {
+    "site": "Ramallah",
+    "xy": [
+     35.201667,
+     31.896944
+    ],
+    "score": 65
+   },
+   {
+    "site": "Ramat Rahel",
+    "xy": [
+     35.216896,
+     31.739901
+    ],
+    "score": 26
+   }
+  ],
+  "refs": [
+   "Josh 18:25",
+   "Judg 4:5",
+   "Judg 19:13"
+  ],
+  "source": "ancient/a6d57ed/ramah-1"
+ },
+ {
+  "name": "Mizpah",
+  "he": "מִצְפָּה",
+  "latin": "Mitspah",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell en Nasbeh",
+    "xy": [
+     35.216417,
+     31.885136
+    ],
+    "score": 781
+   },
+   {
+    "site": "Nabi Samwil",
+    "xy": [
+     35.18015,
+     31.832733
+    ],
+    "score": 51
+   }
+  ],
+  "refs": [
+   "Judg 20:1",
+   "Judg 20:3",
+   "Judg 21:1"
+  ],
+  "source": "ancient/a736f6c/mizpah-3"
+ },
+ {
+  "name": "Gezer",
+  "he": "גֶּזֶר",
+  "latin": "Gezer",
+  "tribes": [
+   "ephraim"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Gezer",
+    "xy": [
+     34.919167,
+     31.859167
+    ],
+    "score": 942
+   }
+  ],
+  "refs": [
+   "Josh 21:21",
+   "Josh 10:33",
+   "Josh 12:12"
+  ],
+  "source": "ancient/aed6538/gezer"
+ },
+ {
+  "name": "Lachish",
+  "he": "לָכִישׁ",
+  "latin": "Lakhish",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell ed Duweir",
+    "xy": [
+     34.849167,
+     31.565278
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 10:3",
+   "Josh 10:5",
+   "Josh 10:23"
+  ],
+  "source": "ancient/a3cc590/lachish"
+ },
+ {
+  "name": "Debir",
+  "he": "דְּבִיר",
+  "latin": "Devir",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "Kiriath-sepher",
+  "sites": [
+   {
+    "site": "Khirbet Rabud",
+    "xy": [
+     35.01485,
+     31.43209
+    ],
+    "score": 775
+   },
+   {
+    "site": "Khirbet Tarrama",
+    "xy": [
+     35.03264,
+     31.47857
+    ],
+    "score": 15
+   },
+   {
+    "site": "Tell Beit Mirsim",
+    "xy": [
+     34.9098,
+     31.4558
+    ],
+    "score": -138
+   }
+  ],
+  "refs": [
+   "Josh 21:15",
+   "Josh 10:38",
+   "Josh 10:39"
+  ],
+  "source": "ancient/ad2048e/debir-1"
+ },
+ {
+  "name": "Libnah",
+  "he": "לִבְנָה",
+  "latin": "Livnah",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Bornat",
+    "xy": [
+     34.873472,
+     31.629897
+    ],
+    "score": 381
+   },
+   {
+    "site": "Tel Goded",
+    "xy": [
+     34.916611,
+     31.633361
+    ],
+    "score": 94
+   },
+   {
+    "site": "Tel el Beida",
+    "xy": [
+     34.953019,
+     31.642074
+    ],
+    "score": 92
+   }
+  ],
+  "refs": [
+   "Josh 21:13",
+   "Josh 10:29",
+   "Josh 10:30"
+  ],
+  "source": "ancient/a97b595/libnah-1"
+ },
+ {
+  "name": "Kiriath-jearim",
+  "he": "קִרְיַת יְעָרִים",
+  "latin": "Kiryat Yearim",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Deir el Azar",
+    "xy": [
+     35.10378,
+     31.808957
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Judg 18:12",
+   "Josh 9:17",
+   "Josh 15:9"
+  ],
+  "source": "ancient/a9bba61/kiriath-jearim"
+ },
+ {
+  "name": "Beth-shemesh",
+  "he": "בֵּית שֶׁמֶשׁ",
+  "latin": "Bet Shemesh",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Bet Shemesh",
+    "xy": [
+     34.974744,
+     31.750621
+    ],
+    "score": 864
+   }
+  ],
+  "refs": [
+   "Josh 21:16",
+   "Josh 15:10",
+   "1 Sam 6:9"
+  ],
+  "source": "ancient/a3b5b53/beth-shemesh-1"
+ },
+ {
+  "name": "Ashkelon",
+  "he": "אַשְׁקְלוֹן",
+  "latin": "Ashkelon",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Ashkelon",
+    "xy": [
+     34.545833,
+     31.663889
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 13:3",
+   "Judg 1:18",
+   "Judg 14:19"
+  ],
+  "source": "ancient/ac87d4c/ashkelon"
+ },
+ {
+  "name": "Ashdod",
+  "he": "אַשְׁדּוֹד",
+  "latin": "Ashdod",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Ashdod",
+    "xy": [
+     34.6578,
+     31.7572
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 11:22",
+   "Josh 13:3",
+   "Josh 15:46"
+  ],
+  "source": "ancient/a30c937/ashdod"
+ },
+ {
+  "name": "Ekron",
+  "he": "עֶקְרוֹן",
+  "latin": "Ekron",
+  "tribes": [
+   "dan",
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Miqne",
+    "xy": [
+     34.851944,
+     31.7775
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 13:3",
+   "Josh 15:11",
+   "Josh 15:45"
+  ],
+  "source": "ancient/a3fc47a/ekron"
+ },
+ {
+  "name": "Gath",
+  "he": "גַּת",
+  "latin": "Gat",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell es Safi",
+    "xy": [
+     34.84694,
+     31.69972
+    ],
+    "score": 850
+   },
+   {
+    "site": "Tell esh Sharia",
+    "xy": [
+     34.6816,
+     31.3912
+    ],
+    "score": 35
+   },
+   {
+    "site": "Tel Nagila",
+    "xy": [
+     34.7583,
+     31.50259
+    ],
+    "score": 35
+   }
+  ],
+  "refs": [
+   "Josh 11:22",
+   "Josh 13:3",
+   "1 Sam 5:8"
+  ],
+  "source": "ancient/a18873f/gath-1"
+ },
+ {
+  "name": "Dor",
+  "he": "דֹּאר",
+  "latin": "Dor",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Dor",
+    "xy": [
+     34.916364,
+     32.617428
+    ],
+    "score": 864
+   }
+  ],
+  "refs": [
+   "Josh 12:23",
+   "Josh 17:11",
+   "Judg 1:27"
+  ],
+  "source": "ancient/a70c56b/dor"
+ },
+ {
+  "name": "Taanach",
+  "he": "תַּעְנַךְ",
+  "latin": "Taanakh",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Ta’anakh",
+    "xy": [
+     35.219122,
+     32.521526
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 21:25",
+   "Josh 12:21",
+   "Josh 17:11"
+  ],
+  "source": "ancient/a6f05f6/taanach"
+ },
+ {
+  "name": "Jezreel",
+  "he": "יִזְרְעֶאל",
+  "latin": "Yizreel",
+  "tribes": [
+   "issachar"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Yizre’el",
+    "xy": [
+     35.327953,
+     32.557853
+    ],
+    "score": 806
+   }
+  ],
+  "refs": [
+   "Josh 19:18",
+   "1 Sam 29:1",
+   "1 Sam 29:11"
+  ],
+  "source": "ancient/ae0bf4a/jezreel-2"
+ },
+ {
+  "name": "Kedesh",
+  "he": "קֶדֶשׁ",
+  "latin": "Kedesh",
+  "tribes": [
+   "naphtali"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Kedesh",
+    "xy": [
+     35.529517,
+     33.111638
+    ],
+    "score": 599
+   },
+   {
+    "site": "Khirbet Qedish",
+    "xy": [
+     35.55555,
+     32.735
+    ],
+    "score": 58
+   },
+   {
+    "site": "Tell Abu Qedeis",
+    "xy": [
+     35.216031,
+     32.55949
+    ],
+    "score": 14
+   }
+  ],
+  "refs": [
+   "Josh 21:32",
+   "Josh 12:22",
+   "2 Kgs 15:29"
+  ],
+  "source": "ancient/a321cb8/kedesh-1"
+ },
+ {
+  "name": "Mahanaim",
+  "he": "מַחֲנַיִם",
+  "latin": "Mahanayim",
+  "tribes": [
+   "gad"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell edh Dhahab el Gharbi",
+    "xy": [
+     35.68667,
+     32.18575
+    ],
+    "score": 654
+   },
+   {
+    "site": "Tell Hejaj",
+    "xy": [
+     35.69241,
+     32.149521
+    ],
+    "score": 63
+   },
+   {
+    "site": "Tell edh Dhahab esh Sherqiyeh",
+    "xy": [
+     35.69211,
+     32.187016
+    ],
+    "score": 29
+   }
+  ],
+  "refs": [
+   "Josh 21:38",
+   "Gen 32:2",
+   "Josh 13:26"
+  ],
+  "source": "ancient/ae5bfe9/mahanaim"
+ },
+ {
+  "name": "Penuel",
+  "he": "פְּנוּאֵל",
+  "latin": "Penuel",
+  "tribes": [
+   "gad"
+  ],
+  "alias": "Peniel",
+  "sites": [
+   {
+    "site": "Tell edh Dhahab esh Sherqiyeh",
+    "xy": [
+     35.69211,
+     32.187016
+    ],
+    "score": 694
+   },
+   {
+    "site": "Tell edh Dhahab el Gharbi",
+    "xy": [
+     35.68667,
+     32.18575
+    ],
+    "score": 61
+   }
+  ],
+  "refs": [
+   "Gen 32:30",
+   "Gen 32:31",
+   "Judg 8:8"
+  ],
+  "source": "ancient/a8a9ff9/penuel"
+ },
+ {
+  "name": "Ramoth-gilead",
+  "he": "רָמֹת גִּלְעָד",
+  "latin": "Ramot Gilad",
+  "tribes": [
+   "gad"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tall er Rumeith",
+    "xy": [
+     36.014988,
+     32.499852
+    ],
+    "score": 808
+   },
+   {
+    "site": "Ar Ramtha",
+    "xy": [
+     36.006944,
+     32.559167
+    ],
+    "score": 13
+   },
+   {
+    "site": "As Salt",
+    "xy": [
+     35.733333,
+     32.033333
+    ],
+    "score": 0
+   }
+  ],
+  "refs": [
+   "1 Kgs 4:13",
+   "1 Kgs 22:3",
+   "1 Kgs 22:4"
+  ],
+  "source": "ancient/a2fe63c/ramoth-gilead"
+ },
+ {
+  "name": "Dibon",
+  "he": "דִּיבוֹן",
+  "latin": "Divon",
+  "tribes": [
+   "reuben"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tall Dhiban",
+    "xy": [
+     35.776574,
+     31.502236
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 21:30",
+   "Num 32:3",
+   "Num 32:34"
+  ],
+  "source": "ancient/a0d784a/dibon-1"
+ },
+ {
+  "name": "Aroer",
+  "he": "עֲרוֹעֵר",
+  "latin": "Aroer",
+  "tribes": [
+   "reuben"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Arair",
+    "xy": [
+     35.819389,
+     31.4708
+    ],
+    "score": 872
+   }
+  ],
+  "refs": [
+   "Num 32:34",
+   "Deut 2:36",
+   "Deut 3:12"
+  ],
+  "source": "ancient/ae46f2e/aroer-1"
+ },
+ {
+  "name": "Bezer",
+  "he": "בֶּצֶר",
+  "latin": "Betser",
+  "tribes": [
+   "reuben"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Umm el Amad",
+    "xy": [
+     35.90168,
+     31.78603
+    ],
+    "score": 442
+   },
+   {
+    "site": "Tall Jalul",
+    "xy": [
+     35.856843,
+     31.71663
+    ],
+    "score": 62
+   }
+  ],
+  "refs": [
+   "Josh 20:8",
+   "Josh 21:36",
+   "Deut 4:43"
+  ],
+  "source": "ancient/a0cd098/bezer"
+ },
+ {
+  "name": "Golan",
+  "he": "גּוֹלָן",
+  "latin": "Golan",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Saham al Jawlan",
+    "xy": [
+     35.934722,
+     32.781111
+    ],
+    "score": 680
+   }
+  ],
+  "refs": [
+   "Josh 20:8",
+   "Josh 21:27",
+   "Deut 4:43"
+  ],
+  "source": "ancient/abb5c1e/golan"
+ },
+ {
+  "name": "Mount Hermon",
+  "he": "הַר חֶרְמוֹן",
+  "latin": "Har Hermon",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Hermon",
+    "xy": [
+     35.85,
+     33.4
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Deut 3:8",
+   "Deut 3:9",
+   "Deut 4:48"
+  ],
+  "source": "ancient/a341fe8/mount-hermon"
+ },
+ {
+  "name": "Mount Carmel",
+  "he": "הַר הַכַּרְמֶל",
+  "latin": "Har HaKarmel",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Carmel",
+    "xy": [
+     35.023333,
+     32.6725
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 12:22",
+   "Josh 19:26",
+   "1 Kgs 18:19"
+  ],
+  "source": "ancient/a3e21c6/mount-carmel"
+ },
+ {
+  "name": "Mount Ebal",
+  "he": "הַר עֵיבָל",
+  "latin": "Har Eval",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Ebal",
+    "xy": [
+     35.2733,
+     32.234
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Deut 11:29",
+   "Deut 27:4",
+   "Deut 27:13"
+  ],
+  "source": "ancient/aa5cc66/mount-ebal"
+ },
+ {
+  "name": "Mount Gerizim",
+  "he": "הַר גְּרִזִּים",
+  "latin": "Har Gerizzim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Gerizim",
+    "xy": [
+     35.272778,
+     32.199444
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Deut 11:29",
+   "Deut 27:12",
+   "Josh 8:33"
+  ],
+  "source": "ancient/a30e967/mount-gerizim"
+ },
+ {
+  "name": "Mount Tabor",
+  "he": "הַר תָּבוֹר",
+  "latin": "Har Tavor",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jebel et Tur",
+    "xy": [
+     35.392917,
+     32.68625
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 19:22",
+   "Judg 4:6",
+   "Judg 4:12"
+  ],
+  "source": "ancient/acd63ee/mount-tabor"
+ },
+ {
+  "name": "Mount Gilboa",
+  "he": "הַר הַגִּלְבֹּעַ",
+  "latin": "Har HaGilboa",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Gilboa",
+    "xy": [
+     35.414444,
+     32.433889
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "1 Sam 28:4",
+   "1 Sam 31:1",
+   "1 Sam 31:8"
+  ],
+  "source": "ancient/acf57c5/mount-gilboa"
+ },
+ {
+  "name": "Mount Nebo",
+  "he": "הַר נְבוֹ",
+  "latin": "Har Nevo",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jabal al Naba",
+    "xy": [
+     35.75,
+     31.766667
+    ],
+    "score": 413
+   },
+   {
+    "site": "Rujm Siyaghah",
+    "xy": [
+     35.725556,
+     31.767778
+    ],
+    "score": 365
+   },
+   {
+    "site": "Jebel Osha",
+    "xy": [
+     35.708552,
+     32.071536
+    ],
+    "score": 39
+   }
+  ],
+  "refs": [
+   "Deut 32:49",
+   "Deut 34:1"
+  ],
+  "source": "ancient/aefaa2d/mount-nebo"
+ },
+ {
+  "name": "Acco",
+  "he": "עַכּוֹ",
+  "latin": "Akko",
+  "tribes": [
+   "asher"
+  ],
+  "alias": "Acre",
+  "sites": [
+   {
+    "site": "Tel Akko",
+    "xy": [
+     35.088333,
+     32.921111
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Judg 1:31"
+  ],
+  "source": "ancient/a5f4dfc/acco"
+ },
+ {
+  "name": "Achzib",
+  "he": "אַכְזִיב",
+  "latin": "Akhziv",
+  "tribes": [
+   "asher"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Achziv",
+    "xy": [
+     35.102652,
+     33.048278
+    ],
+    "score": 794
+   }
+  ],
+  "refs": [
+   "Josh 19:29",
+   "Judg 1:31"
+  ],
+  "source": "ancient/ad0d82f/achzib-2"
+ },
+ {
+  "name": "Aphek",
+  "he": "אֲפֵק",
+  "latin": "Afek",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Ras el Ain",
+    "xy": [
+     34.930417,
+     32.105
+    ],
+    "score": 901
+   }
+  ],
+  "refs": [
+   "Josh 12:18",
+   "1 Sam 4:1",
+   "1 Sam 29:1"
+  ],
+  "source": "ancient/a7b2e63/aphek-2"
+ },
+ {
+  "name": "Arad",
+  "he": "עֲרָד",
+  "latin": "Arad",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Arad",
+    "xy": [
+     35.125,
+     31.280833
+    ],
+    "score": 370
+   },
+   {
+    "site": "Tel Malhata",
+    "xy": [
+     35.0258,
+     31.2172
+    ],
+    "score": 236
+   },
+   {
+    "site": "Tel Masos",
+    "xy": [
+     34.958277,
+     31.212285
+    ],
+    "score": 23
+   }
+  ],
+  "refs": [
+   "Num 21:1",
+   "Num 33:40",
+   "Josh 12:14"
+  ],
+  "source": "ancient/abc358b/arad-1"
+ },
+ {
+  "name": "Engedi",
+  "he": "עֵין גֶּדִי",
+  "latin": "En Gedi",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ein Gedi",
+    "xy": [
+     35.383333,
+     31.45
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 15:62",
+   "1 Sam 23:29",
+   "1 Sam 24:1"
+  ],
+  "source": "ancient/a51df0e/engedi"
+ },
+ {
+  "name": "Ziklag",
+  "he": "צִקְלַג",
+  "latin": "Tsiklag",
+  "tribes": [
+   "simeon",
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell esh Sharia",
+    "xy": [
+     34.6816,
+     31.3912
+    ],
+    "score": 531
+   },
+   {
+    "site": "Tel Halif",
+    "xy": [
+     34.86564,
+     31.38333
+    ],
+    "score": 107
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 53
+   }
+  ],
+  "refs": [
+   "Josh 15:31",
+   "Josh 19:5",
+   "1 Sam 27:6"
+  ],
+  "source": "ancient/a0ed7ff/ziklag"
+ },
+ {
+  "name": "Hormah",
+  "he": "חָרְמָה",
+  "latin": "Hormah",
+  "tribes": [
+   "simeon",
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Masos",
+    "xy": [
+     34.958277,
+     31.212285
+    ],
+    "score": 449
+   },
+   {
+    "site": "Tel Halif",
+    "xy": [
+     34.86564,
+     31.38333
+    ],
+    "score": 141
+   },
+   {
+    "site": "Tel Malhata",
+    "xy": [
+     35.0258,
+     31.2172
+    ],
+    "score": 96
+   }
+  ],
+  "refs": [
+   "Num 14:45",
+   "Num 21:3",
+   "Deut 1:44"
+  ],
+  "source": "ancient/ada25df/hormah"
+ },
+ {
+  "name": "Adullam",
+  "he": "עֲדֻלָּם",
+  "latin": "Adullam",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet esh Sheikh Madhkur",
+    "xy": [
+     35.001667,
+     31.651667
+    ],
+    "score": 737
+   },
+   {
+    "site": "Khirbet Id el Minya",
+    "xy": [
+     35.003889,
+     31.655
+    ],
+    "score": -8
+   }
+  ],
+  "refs": [
+   "Gen 38:1",
+   "Josh 12:15",
+   "Josh 15:35"
+  ],
+  "source": "ancient/af82614/adullam"
+ },
+ {
+  "name": "Azekah",
+  "he": "עֲזֵקָה",
+  "latin": "Azekah",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Azekah",
+    "xy": [
+     34.935696,
+     31.700226
+    ],
+    "score": 772
+   }
+  ],
+  "refs": [
+   "Josh 10:10",
+   "Josh 10:11",
+   "Josh 15:35"
+  ],
+  "source": "ancient/af2ca0c/azekah"
+ },
+ {
+  "name": "Mareshah",
+  "he": "מָרֵשָׁה",
+  "latin": "Mareshah",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Maresha",
+    "xy": [
+     34.898241,
+     31.592963
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 15:44",
+   "2 Chr 11:8",
+   "2 Chr 14:9"
+  ],
+  "source": "ancient/a5cda86/mareshah"
+ },
+ {
+  "name": "Socoh",
+  "he": "שׂוֹכֹה",
+  "latin": "Sokho",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Socho",
+    "xy": [
+     34.9749,
+     31.6822
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 15:35",
+   "1 Sam 17:1",
+   "2 Chr 11:7"
+  ],
+  "source": "ancient/a39a6b9/socoh-1"
+ },
+ {
+  "name": "Tekoa",
+  "he": "תְּקוֹעַ",
+  "latin": "Tekoa",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Teku’a",
+    "xy": [
+     35.21048,
+     31.63247
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "2 Sam 14:2",
+   "2 Sam 14:4",
+   "2 Sam 14:9"
+  ],
+  "source": "ancient/a2e3aa0/tekoa"
+ },
+ {
+  "name": "Ziph",
+  "he": "זִיף",
+  "latin": "Zif",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Zif",
+    "xy": [
+     35.13514,
+     31.47475
+    ],
+    "score": 760
+   }
+  ],
+  "refs": [
+   "Josh 15:55",
+   "1 Sam 23:19",
+   "1 Sam 23:24"
+  ],
+  "source": "ancient/a9b852f/ziph-1"
+ },
+ {
+  "name": "Carmel",
+  "he": "כַּרְמֶל",
+  "latin": "Karmel",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet el Kirmil",
+    "xy": [
+     35.132952,
+     31.422876
+    ],
+    "score": 842
+   }
+  ],
+  "refs": [
+   "Josh 15:55",
+   "1 Sam 15:12",
+   "1 Sam 25:2"
+  ],
+  "source": "ancient/a053f15/carmel-1"
+ },
+ {
+  "name": "Maon",
+  "he": "מָעוֹן",
+  "latin": "Maon",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Main",
+    "xy": [
+     35.133839,
+     31.409448
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 15:55",
+   "Judg 10:12",
+   "1 Sam 25:2"
+  ],
+  "source": "ancient/a6845b1/maon"
+ },
+ {
+  "name": "Juttah",
+  "he": "יֻטָּה",
+  "latin": "Yuttah",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Yatta",
+    "xy": [
+     35.09,
+     31.447778
+    ],
+    "score": 771
+   }
+  ],
+  "refs": [
+   "Josh 21:16",
+   "Josh 15:55",
+   "1 Chr 6:59"
+  ],
+  "source": "ancient/acc7184/juttah"
+ },
+ {
+  "name": "Eshtemoa",
+  "he": "אֶשְׁתְּמֹעַ",
+  "latin": "Eshtemoa",
+  "tribes": [
+   "judah"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "As Samu",
+    "xy": [
+     35.067075,
+     31.400792
+    ],
+    "score": 722
+   }
+  ],
+  "refs": [
+   "Josh 21:14",
+   "Josh 15:50",
+   "1 Sam 30:28"
+  ],
+  "source": "ancient/ad68510/eshtemoa"
+ },
+ {
+  "name": "Anathoth",
+  "he": "עֲנָתוֹת",
+  "latin": "Anatot",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ras el Kharruba",
+    "xy": [
+     35.25758,
+     31.80752
+    ],
+    "score": 420
+   },
+   {
+    "site": "Anata",
+    "xy": [
+     35.261872,
+     31.813185
+    ],
+    "score": 216
+   },
+   {
+    "site": "Khirbet Deir es Sidd",
+    "xy": [
+     35.2756,
+     31.81092
+    ],
+    "score": 105
+   }
+  ],
+  "refs": [
+   "Josh 21:18",
+   "2 Sam 23:27",
+   "1 Kgs 2:26"
+  ],
+  "source": "ancient/ab34789/anathoth"
+ },
+ {
+  "name": "Geba",
+  "he": "גֶּבַע",
+  "latin": "Geva",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jaba",
+    "xy": [
+     35.261111,
+     31.8575
+    ],
+    "score": 740
+   },
+   {
+    "site": "Tel el Ful",
+    "xy": [
+     35.230718,
+     31.823113
+    ],
+    "score": 48
+   }
+  ],
+  "refs": [
+   "Josh 21:17",
+   "1 Sam 13:3",
+   "1 Sam 13:4"
+  ],
+  "source": "ancient/a264254/geba-1"
+ },
+ {
+  "name": "Michmash",
+  "he": "מִכְמָשׂ",
+  "latin": "Mikhmas",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mukhmas",
+    "xy": [
+     35.276858,
+     31.872817
+    ],
+    "score": 601
+   },
+   {
+    "site": "Khirbet el Hara el Fawqa",
+    "xy": [
+     35.2751,
+     31.879712
+    ],
+    "score": 298
+   }
+  ],
+  "refs": [
+   "1 Sam 13:2",
+   "1 Sam 13:5",
+   "1 Sam 13:11"
+  ],
+  "source": "ancient/adea06c/michmash"
+ },
+ {
+  "name": "Gibeah",
+  "he": "גִּבְעָה",
+  "latin": "Givah",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel el Ful",
+    "xy": [
+     35.230718,
+     31.823113
+    ],
+    "score": 669
+   },
+   {
+    "site": "Jaba",
+    "xy": [
+     35.261111,
+     31.8575
+    ],
+    "score": 70
+   }
+  ],
+  "refs": [
+   "Judg 19:12",
+   "Judg 19:13",
+   "Judg 19:14"
+  ],
+  "source": "ancient/ac24f5f/gibeah-1"
+ },
+ {
+  "name": "Zorah",
+  "he": "צָרְעָה",
+  "latin": "Tsorah",
+  "tribes": [
+   "dan"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Tzora",
+    "xy": [
+     34.985289,
+     31.773992
+    ],
+    "score": 832
+   }
+  ],
+  "refs": [
+   "Judg 18:2",
+   "Judg 18:8",
+   "Judg 18:11"
+  ],
+  "source": "ancient/a08174b/zorah"
+ },
+ {
+  "name": "Eshtaol",
+  "he": "אֶשְׁתָּאוֹל",
+  "latin": "Eshtaol",
+  "tribes": [
+   "dan"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Deir Shubeib",
+    "xy": [
+     34.985967,
+     31.797726
+    ],
+    "score": 337
+   },
+   {
+    "site": "Eshtaol",
+    "xy": [
+     35.0101,
+     31.781097
+    ],
+    "score": 172
+   },
+   {
+    "site": "Artuf",
+    "xy": [
+     35.001436,
+     31.767328
+    ],
+    "score": 90
+   }
+  ],
+  "refs": [
+   "Judg 18:2",
+   "Judg 18:8",
+   "Judg 18:11"
+  ],
+  "source": "ancient/a355b6e/eshtaol"
+ },
+ {
+  "name": "Aijalon",
+  "he": "אַיָּלוֹן",
+  "latin": "Ayyalon",
+  "tribes": [
+   "dan"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Yalo",
+    "xy": [
+     35.023611,
+     31.841111
+    ],
+    "score": 665
+   },
+   {
+    "site": "Tell el Kokah",
+    "xy": [
+     35.0263,
+     31.8401
+    ],
+    "score": 170
+   },
+   {
+    "site": "Khirbet Haiyan",
+    "xy": [
+     35.270379,
+     31.905169
+    ],
+    "score": -14
+   }
+  ],
+  "refs": [
+   "Josh 21:24",
+   "Josh 19:42",
+   "Judg 1:35"
+  ],
+  "source": "ancient/a1c600b/aijalon-1"
+ },
+ {
+  "name": "Lod",
+  "he": "לֹד",
+  "latin": "Lod",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Lod",
+    "xy": [
+     34.9,
+     31.95
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "1 Chr 8:12",
+   "Ezra 2:33",
+   "Neh 7:37"
+  ],
+  "source": "ancient/a2c5cc7/lod"
+ },
+ {
+  "name": "Ono",
+  "he": "אוֹנוֹ",
+  "latin": "Ono",
+  "tribes": [
+   "benjamin"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Kafr Ana",
+    "xy": [
+     34.868056,
+     32.027222
+    ],
+    "score": 758
+   },
+   {
+    "site": "Kafr Juna",
+    "xy": [
+     34.871273,
+     32.031262
+    ],
+    "score": 48
+   }
+  ],
+  "refs": [
+   "1 Chr 8:12",
+   "Ezra 2:33",
+   "Neh 6:2"
+  ],
+  "source": "ancient/ae6bfe2/ono"
+ },
+ {
+  "name": "Timnah",
+  "he": "תִּמְנָה",
+  "latin": "Timnah",
+  "tribes": [
+   "dan"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Batash",
+    "xy": [
+     34.910297,
+     31.784831
+    ],
+    "score": 836
+   },
+   {
+    "site": "Horbat Timna",
+    "xy": [
+     34.935419,
+     31.743041
+    ],
+    "score": -98
+   }
+  ],
+  "refs": [
+   "Josh 15:10",
+   "Josh 19:43",
+   "Judg 14:1"
+  ],
+  "source": "ancient/a21f909/timnah-1"
+ },
+ {
+  "name": "Upper Beth-horon",
+  "he": "בֵּית חוֹרוֹן עֶלְיוֹן",
+  "latin": "Bet Horon Elyon",
+  "tribes": [
+   "ephraim"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Beit Ur al Fauqa",
+    "xy": [
+     35.114167,
+     31.885833
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 16:5",
+   "1 Chr 7:24",
+   "2 Chr 8:5"
+  ],
+  "source": "ancient/ab682e6/upper-beth-horon"
+ },
+ {
+  "name": "Lower Beth-horon",
+  "he": "בֵּית חוֹרוֹן תַּחְתּוֹן",
+  "latin": "Bet Horon Tahton",
+  "tribes": [
+   "ephraim"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Beit Ur al Tahta",
+    "xy": [
+     35.083611,
+     31.895
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 16:3",
+   "Josh 18:13",
+   "1 Kgs 9:17"
+  ],
+  "source": "ancient/a094036/lower-beth-horon"
+ },
+ {
+  "name": "Samaria",
+  "he": "שֹׁמְרוֹן",
+  "latin": "Shomron",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Samaria",
+    "xy": [
+     35.195,
+     32.276111
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "1 Kgs 13:32",
+   "1 Kgs 16:24",
+   "1 Kgs 16:28"
+  ],
+  "source": "ancient/a041bb3/samaria-1"
+ },
+ {
+  "name": "Tirzah",
+  "he": "תִּרְצָה",
+  "latin": "Tirtsah",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell el Farah",
+    "xy": [
+     35.3378,
+     32.2874
+    ],
+    "score": 834
+   }
+  ],
+  "refs": [
+   "Josh 12:24",
+   "1 Kgs 14:17",
+   "1 Kgs 15:21"
+  ],
+  "source": "ancient/a80d317/tirzah"
+ },
+ {
+  "name": "Dothan",
+  "he": "דֹּתָן",
+  "latin": "Dotan",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Dotan",
+    "xy": [
+     35.239861,
+     32.413528
+    ],
+    "score": 877
+   }
+  ],
+  "refs": [
+   "Gen 37:17",
+   "2 Kgs 6:13"
+  ],
+  "source": "ancient/ab635e4/dothan"
+ },
+ {
+  "name": "Ibleam",
+  "he": "יִבְלְעָם",
+  "latin": "Yivleam",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Belameh",
+    "xy": [
+     35.292,
+     32.4462
+    ],
+    "score": 860
+   }
+  ],
+  "refs": [
+   "Josh 17:11",
+   "Judg 1:27",
+   "2 Kgs 9:27"
+  ],
+  "source": "ancient/a878d66/ibleam"
+ },
+ {
+  "name": "En-gannim",
+  "he": "עֵין גַּנִּים",
+  "latin": "En Gannim",
+  "tribes": [
+   "issachar"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Beit Jann",
+    "xy": [
+     35.495439,
+     32.713549
+    ],
+    "score": 167
+   },
+   {
+    "site": "Khirbet ed Dir",
+    "xy": [
+     35.537236,
+     32.659741
+    ],
+    "score": 127
+   },
+   {
+    "site": "Tell Jenin",
+    "xy": [
+     35.29875,
+     32.46079
+    ],
+    "score": 61
+   }
+  ],
+  "refs": [
+   "Josh 21:29",
+   "Josh 19:21"
+  ],
+  "source": "ancient/a8eae19/en-gannim-2"
+ },
+ {
+  "name": "Shunem",
+  "he": "שׁוּנֵם",
+  "latin": "Shunem",
+  "tribes": [
+   "issachar"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Sulam",
+    "xy": [
+     35.334306,
+     32.605633
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 19:18",
+   "1 Sam 28:4",
+   "1 Kgs 1:3"
+  ],
+  "source": "ancient/ac86af5/shunem"
+ },
+ {
+  "name": "En-dor",
+  "he": "עֵין דֹּר",
+  "latin": "En Dor",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet es Safsafa",
+    "xy": [
+     35.390222,
+     32.643614
+    ],
+    "score": 757
+   },
+   {
+    "site": "Tell Abu Qedeis",
+    "xy": [
+     35.216031,
+     32.55949
+    ],
+    "score": 57
+   },
+   {
+    "site": "Tell el Ajjul",
+    "xy": [
+     35.371944,
+     32.631389
+    ],
+    "score": 4
+   }
+  ],
+  "refs": [
+   "Josh 17:11",
+   "1 Sam 28:7",
+   "Ps 83:10"
+  ],
+  "source": "ancient/aca444b/en-dor"
+ },
+ {
+  "name": "Daberath",
+  "he": "דָּבְרַת",
+  "latin": "Daverat",
+  "tribes": [
+   "issachar"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Horvat Devora",
+    "xy": [
+     35.377531,
+     32.697284
+    ],
+    "score": 673
+   },
+   {
+    "site": "Raba",
+    "xy": [
+     35.384722,
+     32.388889
+    ],
+    "score": 5
+   },
+   {
+    "site": "Arabbuna",
+    "xy": [
+     35.3633,
+     32.5125
+    ],
+    "score": 2
+   }
+  ],
+  "refs": [
+   "Josh 21:28",
+   "Josh 19:12",
+   "1 Chr 6:72"
+  ],
+  "source": "ancient/a6a5e97/daberath"
+ },
+ {
+  "name": "Kishion",
+  "he": "קִשְׁיוֹן",
+  "latin": "Kishyon",
+  "tribes": [
+   "issachar"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Qisyon",
+    "xy": [
+     35.393056,
+     32.661389
+    ],
+    "score": 447
+   },
+   {
+    "site": "Tell Rekhesh",
+    "xy": [
+     35.46614,
+     32.653446
+    ],
+    "score": 232
+   },
+   {
+    "site": "Tell el Ajjul",
+    "xy": [
+     35.371944,
+     32.631389
+    ],
+    "score": 80
+   }
+  ],
+  "refs": [
+   "Josh 21:28",
+   "Josh 19:20"
+  ],
+  "source": "ancient/a20364a/kishion"
+ },
+ {
+  "name": "Jokneam",
+  "he": "יָקְנְעָם",
+  "latin": "Yokneam",
+  "tribes": [
+   "zebulun"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Yokneam",
+    "xy": [
+     35.108266,
+     32.664099
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Josh 21:34",
+   "Josh 12:22",
+   "Josh 19:11"
+  ],
+  "source": "ancient/a5c92e1/jokneam"
+ },
+ {
+  "name": "Gath-hepher",
+  "he": "גַּת הַחֵפֶר",
+  "latin": "Gat HaHefer",
+  "tribes": [
+   "zebulun"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Gat Hefer",
+    "xy": [
+     35.319722,
+     32.738056
+    ],
+    "score": 789
+   },
+   {
+    "site": "Mashhad",
+    "xy": [
+     35.324444,
+     32.738333
+    ],
+    "score": 8
+   }
+  ],
+  "refs": [
+   "Josh 19:13",
+   "2 Kgs 14:25"
+  ],
+  "source": "ancient/ac51cec/gath-hepher"
+ },
+ {
+  "name": "Hannathon",
+  "he": "חַנָּתֹן",
+  "latin": "Hannaton",
+  "tribes": [
+   "zebulun"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Hanaton",
+    "xy": [
+     35.256944,
+     32.785556
+    ],
+    "score": 847
+   },
+   {
+    "site": "Kefr Anau",
+    "xy": [
+     35.310556,
+     32.788056
+    ],
+    "score": 27
+   },
+   {
+    "site": "Tel Regev",
+    "xy": [
+     35.09027,
+     32.75885
+    ],
+    "score": -2
+   }
+  ],
+  "refs": [
+   "Josh 19:14"
+  ],
+  "source": "ancient/a412c43/hannathon"
+ },
+ {
+  "name": "Shimron",
+  "he": "שִׁמְרוֹן",
+  "latin": "Shimron",
+  "tribes": [
+   "zebulun"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Shimron",
+    "xy": [
+     35.213333,
+     32.703889
+    ],
+    "score": 829
+   },
+   {
+    "site": "Maroun al Ras",
+    "xy": [
+     35.443889,
+     33.101111
+    ],
+    "score": 17
+   }
+  ],
+  "refs": [
+   "Josh 11:1",
+   "Josh 19:15"
+  ],
+  "source": "ancient/a072bae/shimron"
+ },
+ {
+  "name": "Chinnereth",
+  "he": "כִּנֶּרֶת",
+  "latin": "Kinneret",
+  "tribes": [
+   "naphtali"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Kinrot",
+    "xy": [
+     35.538333,
+     32.869444
+    ],
+    "score": 756
+   },
+   {
+    "site": "Sea of Galilee",
+    "xy": [
+     35.590033,
+     32.818906
+    ],
+    "score": 57
+   }
+  ],
+  "refs": [
+   "Deut 3:17",
+   "Josh 11:2",
+   "Josh 19:35"
+  ],
+  "source": "ancient/a2bb265/chinnereth"
+ },
+ {
+  "name": "Abel-beth-maacah",
+  "he": "אָבֵל בֵּית מַעֲכָה",
+  "latin": "Avel Bet Maakhah",
+  "tribes": [
+   "naphtali"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tel Abel Beth Maacah",
+    "xy": [
+     35.581007,
+     33.258051
+    ],
+    "score": 756
+   }
+  ],
+  "refs": [
+   "2 Sam 20:14",
+   "2 Sam 20:15",
+   "2 Sam 20:18"
+  ],
+  "source": "ancient/abffcaa/abel-beth-maacah"
+ },
+ {
+  "name": "Rehob",
+  "he": "רְחֹב",
+  "latin": "Rehov",
+  "tribes": [
+   "asher"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Bir el Gharbi",
+    "xy": [
+     35.169444,
+     32.901389
+    ],
+    "score": 428
+   },
+   {
+    "site": "Khirbet Da‘uk",
+    "xy": [
+     35.122,
+     32.8718
+    ],
+    "score": 56
+   },
+   {
+    "site": "Tell el Balat",
+    "xy": [
+     35.290833,
+     33.114444
+    ],
+    "score": 8
+   }
+  ],
+  "refs": [
+   "Josh 21:31",
+   "Josh 19:30",
+   "Judg 1:31"
+  ],
+  "source": "ancient/ab71288/rehob-3"
+ },
+ {
+  "name": "Medeba",
+  "he": "מֵידְבָא",
+  "latin": "Medeva",
+  "tribes": [
+   "reuben"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Madaba",
+    "xy": [
+     35.79548,
+     31.716107
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 21:30",
+   "Josh 13:9",
+   "Josh 13:16"
+  ],
+  "source": "ancient/af4f21c/medeba"
+ },
+ {
+  "name": "Baal-meon",
+  "he": "בַּעַל מְעוֹן",
+  "latin": "Baal Meon",
+  "tribes": [
+   "reuben"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ma‘in",
+    "xy": [
+     35.735321,
+     31.679501
+    ],
+    "score": 797
+   }
+  ],
+  "refs": [
+   "Num 32:38",
+   "Josh 13:17",
+   "1 Chr 5:8"
+  ],
+  "source": "ancient/a76f7b7/baal-meon"
+ },
+ {
+  "name": "Jahaz",
+  "he": "יַהַץ",
+  "latin": "Yahats",
+  "tribes": [
+   "reuben"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet el Medeiyineh",
+    "xy": [
+     35.907928,
+     31.588347
+    ],
+    "score": 444
+   },
+   {
+    "site": "Khirbet Libb",
+    "xy": [
+     35.761261,
+     31.60634
+    ],
+    "score": 99
+   },
+   {
+    "site": "Er Remeil",
+    "xy": [
+     35.874434,
+     31.575694
+    ],
+    "score": 60
+   }
+  ],
+  "refs": [
+   "Josh 21:36",
+   "Num 21:23",
+   "Deut 2:32"
+  ],
+  "source": "ancient/ad9b1cd/jahaz"
+ },
+ {
+  "name": "Jazer",
+  "he": "יַעְזֵר",
+  "latin": "Yazer",
+  "tribes": [
+   "gad"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Sara",
+    "xy": [
+     35.830077,
+     31.944471
+    ],
+    "score": 281
+   },
+   {
+    "site": "Khirbet Jazzir",
+    "xy": [
+     35.734976,
+     32.006398
+    ],
+    "score": 248
+   },
+   {
+    "site": "Khirbet es Sireh",
+    "xy": [
+     35.814722,
+     31.956944
+    ],
+    "score": 16
+   }
+  ],
+  "refs": [
+   "Josh 21:39",
+   "Num 21:24",
+   "Num 21:32"
+  ],
+  "source": "ancient/a095b6e/jazer"
+ },
+ {
+  "name": "Succoth",
+  "he": "סֻכּוֹת",
+  "latin": "Sukkot",
+  "tribes": [
+   "gad"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Deir Alla",
+    "xy": [
+     35.62118,
+     32.1966
+    ],
+    "score": 600
+   },
+   {
+    "site": "Tell el Ekhsas",
+    "xy": [
+     35.59396,
+     32.19321
+    ],
+    "score": 129
+   }
+  ],
+  "refs": [
+   "Gen 33:17",
+   "Josh 13:27",
+   "Judg 8:5"
+  ],
+  "source": "ancient/a0905b5/succoth-1"
+ },
+ {
+  "name": "Jabesh-gilead",
+  "he": "יָבֵשׁ גִּלְעָד",
+  "latin": "Yavesh Gilad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell el Maqlub",
+    "xy": [
+     35.6823,
+     32.40237
+    ],
+    "score": 698
+   },
+   {
+    "site": "Tell Abu el Kharaz",
+    "xy": [
+     35.595106,
+     32.398983
+    ],
+    "score": 158
+   },
+   {
+    "site": "Tall al Meqbarah",
+    "xy": [
+     35.5905,
+     32.4002
+    ],
+    "score": 5
+   }
+  ],
+  "refs": [
+   "Judg 21:8",
+   "Judg 21:9",
+   "Judg 21:10"
+  ],
+  "source": "ancient/af92088/jabesh-gilead"
+ },
+ {
+  "name": "Edrei",
+  "he": "אֶדְרֶעִי",
+  "latin": "Edrei",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Daraa",
+    "xy": [
+     36.106111,
+     32.625278
+    ],
+    "score": 821
+   }
+  ],
+  "refs": [
+   "Num 21:33",
+   "Deut 1:4",
+   "Deut 3:1"
+  ],
+  "source": "ancient/aaa6f7a/edrei-1"
+ },
+ {
+  "name": "Ashtaroth",
+  "he": "עַשְׁתָּרוֹת",
+  "latin": "Ashtarot",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Ashtara",
+    "xy": [
+     36.015833,
+     32.804167
+    ],
+    "score": 797
+   }
+  ],
+  "refs": [
+   "Deut 1:4",
+   "Josh 9:10",
+   "Josh 12:4"
+  ],
+  "source": "ancient/a6fea11/ashtaroth"
+ },
+ {
+  "name": "Salecah",
+  "he": "סַלְכָה",
+  "latin": "Salkhah",
+  "tribes": [
+   "manasseh"
+  ],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Salkhad",
+    "xy": [
+     36.7105,
+     32.4939
+    ],
+    "score": 716
+   }
+  ],
+  "refs": [
+   "Deut 3:10",
+   "Josh 12:5",
+   "Josh 13:11"
+  ],
+  "source": "ancient/ac3bc41/salecah"
+ },
+ {
+  "name": "Damascus",
+  "he": "דַּמֶּשֶׂק",
+  "latin": "Dammesek",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Damascus",
+    "xy": [
+     36.30639,
+     33.511112
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 14:15",
+   "Gen 15:2",
+   "2 Sam 8:5"
+  ],
+  "source": "ancient/a69c1d4/damascus"
+ },
+ {
+  "name": "Haran",
+  "he": "חָרָן",
+  "latin": "Haran",
+  "tribes": [],
+  "alias": "Harran",
+  "sites": [
+   {
+    "site": "Harran",
+    "xy": [
+     39.032778,
+     36.864444
+    ],
+    "score": 922
+   }
+  ],
+  "refs": [
+   "Gen 11:31",
+   "Gen 11:32",
+   "Gen 12:4"
+  ],
+  "source": "ancient/a6d9af3/haran"
+ },
+ {
+  "name": "Nineveh",
+  "he": "נִינְוֵה",
+  "latin": "Nineveh",
+  "tribes": [],
+  "alias": "Nineve",
+  "sites": [
+   {
+    "site": "Nineveh",
+    "xy": [
+     43.1528,
+     36.3594
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:11",
+   "Gen 10:12",
+   "2 Kgs 19:36"
+  ],
+  "source": "ancient/a70fd5d/nineveh"
+ },
+ {
+  "name": "Memphis",
+  "he": "נֹף",
+  "latin": "Nof",
+  "tribes": [],
+  "alias": "Moph",
+  "sites": [
+   {
+    "site": "Memphis",
+    "xy": [
+     31.253,
+     29.8488
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Isa 19:13",
+   "Jer 2:16",
+   "Jer 44:1"
+  ],
+  "source": "ancient/a8ec269/memphis"
+ },
+ {
+  "name": "Babylon",
+  "he": "בָּבֶל",
+  "latin": "Bavel",
+  "tribes": [],
+  "alias": "Babel",
+  "sites": [
+   {
+    "site": "Babylon",
+    "xy": [
+     44.422222,
+     32.543333
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:24",
+   "2 Kgs 17:30",
+   "2 Kgs 20:12"
+  ],
+  "source": "ancient/a217d18/babylon-1"
+ },
+ {
+  "name": "Ur",
+  "he": "אוּר כַּשְׂדִּים",
+  "latin": "Ur Kasdim",
+  "tribes": [],
+  "alias": "Ur of the Chaldeans",
+  "sites": [
+   {
+    "site": "Tell el Muqayyar",
+    "xy": [
+     46.104444,
+     30.962222
+    ],
+    "score": 703
+   },
+   {
+    "site": "Urfa",
+    "xy": [
+     38.784444,
+     37.147778
+    ],
+    "score": 53
+   },
+   {
+    "site": "Bayburt",
+    "xy": [
+     40.226,
+     40.254639
+    ],
+    "score": 22
+   }
+  ],
+  "refs": [
+   "Gen 11:28",
+   "Gen 11:31",
+   "Gen 15:7"
+  ],
+  "source": "ancient/a6cf75c/ur-1",
+  "kind": "City",
+  "note": "Terah set out from Ur toward Canaan. The southern Mesopotamian identification is traditional but disputed."
+ },
+ {
+  "name": "Heliopolis",
+  "he": "אֹן",
+  "latin": "On",
+  "tribes": [],
+  "alias": "On of Egypt",
+  "sites": [
+   {
+    "site": "Ain Shams",
+    "xy": [
+     31.3075,
+     30.129444
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 41:45",
+   "Gen 41:50",
+   "Gen 46:20"
+  ],
+  "source": "ancient/acd9137/heliopolis",
+  "kind": "City",
+  "note": "Joseph married Asenath, daughter of a priest of On, a center of solar worship near the head of the Nile delta."
+ },
+ {
+  "name": "Rameses",
+  "he": "רַעְמְסֵס",
+  "latin": "Raamses",
+  "tribes": [],
+  "alias": "Raamses · Ramses · Pi-Ramesses",
+  "sites": [
+   {
+    "site": "Qantir",
+    "xy": [
+     31.834217,
+     30.79937
+    ],
+    "score": 509
+   },
+   {
+    "site": "Tell el Daba",
+    "xy": [
+     31.82253,
+     30.786228
+    ],
+    "score": 270
+   },
+   {
+    "site": "Tell el Farama",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 13
+   }
+  ],
+  "refs": [
+   "Gen 47:11",
+   "Ex 1:11",
+   "Ex 12:37"
+  ],
+  "source": "ancient/a079b21/rameses",
+  "kind": "City",
+  "note": "Exodus 1:11 names this store city alongside Pithom. Exodus 12:37 also names it as the departure point. The label does not date the Exodus."
+ },
+ {
+  "name": "Pithom",
+  "he": "פִּתֹם",
+  "latin": "Pitom",
+  "tribes": [],
+  "alias": "Pithom",
+  "sites": [
+   {
+    "site": "Tell er Retaba",
+    "xy": [
+     31.963611,
+     30.5475
+    ],
+    "score": 419
+   },
+   {
+    "site": "Tell el Maskhuta",
+    "xy": [
+     32.099,
+     30.5527
+    ],
+    "score": 171
+   },
+   {
+    "site": "Ain Shams",
+    "xy": [
+     31.3075,
+     30.129444
+    ],
+    "score": 16
+   }
+  ],
+  "refs": [
+   "Ex 1:11"
+  ],
+  "source": "ancient/a3870fe/pithom",
+  "kind": "City",
+  "note": "One of the two store cities built under forced labor in Exodus 1:11. Several sites in the eastern delta have been proposed."
+ },
+ {
+  "name": "Zoan",
+  "he": "צֹעַן",
+  "latin": "Tsoan",
+  "tribes": [],
+  "alias": "Tanis",
+  "sites": [
+   {
+    "site": "Tanis",
+    "xy": [
+     31.88,
+     30.976944
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 13:22",
+   "Ps 78:12",
+   "Ps 78:43"
+  ],
+  "source": "ancient/ac31fee/zoan",
+  "kind": "City",
+  "note": "Psalm 78:12 places the signs in Egypt in the fields of Zoan."
+ },
+ {
+  "name": "Succoth (Egypt)",
+  "he": "סֻכֹּת",
+  "latin": "Sukkot",
+  "tribes": [],
+  "alias": "Succoth of Egypt",
+  "sites": [
+   {
+    "site": "Tell el Maskhuta",
+    "xy": [
+     32.099,
+     30.5527
+    ],
+    "score": 206
+   },
+   {
+    "site": "Jabal Maryam",
+    "xy": [
+     32.3042,
+     30.5467
+    ],
+    "score": 39
+   },
+   {
+    "site": "Tell er Retaba",
+    "xy": [
+     31.963611,
+     30.5475
+    ],
+    "score": 18
+   }
+  ],
+  "refs": [
+   "Ex 12:37",
+   "Ex 13:20",
+   "Num 33:5"
+  ],
+  "source": "ancient/aa28709/succoth-2",
+  "kind": "Camp",
+  "note": "The first encampment after leaving Rameses. This is distinct from Succoth east of the Jordan."
+ },
+ {
+  "name": "Etham",
+  "he": "אֵתָם",
+  "latin": "Etam",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Abu Sefeh",
+    "xy": [
+     32.352252,
+     30.861009
+    ],
+    "score": 135
+   },
+   {
+    "site": "Tell er Retaba",
+    "xy": [
+     31.963611,
+     30.5475
+    ],
+    "score": 72
+   },
+   {
+    "site": "Al Qantarah",
+    "xy": [
+     32.316667,
+     30.85
+    ],
+    "score": 52
+   }
+  ],
+  "refs": [
+   "Ex 13:20",
+   "Num 33:6",
+   "Num 33:7"
+  ],
+  "source": "ancient/a27d0e0/etham",
+  "kind": "Camp",
+  "note": "Exodus places this stop at the edge of the wilderness. Its site remains uncertain."
+ },
+ {
+  "name": "Migdol",
+  "he": "מִגְדֹּל",
+  "latin": "Migdol",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell el Herr",
+    "xy": [
+     32.49286,
+     30.96478
+    ],
+    "score": 236
+   },
+   {
+    "site": "Tell el Maskhuta",
+    "xy": [
+     32.099,
+     30.5527
+    ],
+    "score": 67
+   },
+   {
+    "site": "T-211",
+    "xy": [
+     32.45,
+     30.907
+    ],
+    "score": 57
+   }
+  ],
+  "refs": [
+   "Ex 14:2",
+   "Num 33:7"
+  ],
+  "source": "ancient/a411283/migdol-1",
+  "kind": "City",
+  "note": "A landmark in the description of the camp by the sea. More than one Egyptian fortress bore this name."
+ },
+ {
+  "name": "Pi-hahiroth",
+  "he": "פִּי הַחִירֹת",
+  "latin": "Pi HaHirot",
+  "tribes": [],
+  "alias": "Pi Hahiroth",
+  "sites": [
+   {
+    "site": "plain near Jabal Jinayfah",
+    "xy": [
+     32.46951,
+     30.22518
+    ],
+    "score": 103
+   },
+   {
+    "site": "Tell Defenneh",
+    "xy": [
+     32.171389,
+     30.860556
+    ],
+    "score": 75
+   },
+   {
+    "site": "Tell el Farama",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 45
+   }
+  ],
+  "refs": [
+   "Ex 14:2",
+   "Ex 14:9",
+   "Num 33:7"
+  ],
+  "source": "ancient/ababfd2/pi-hahiroth",
+  "kind": "Camp",
+  "note": "Exodus describes a camp facing the sea. The proposed position is highly uncertain and cannot establish a crossing route."
+ },
+ {
+  "name": "Baal-zephon",
+  "he": "בַּעַל צְפֹן",
+  "latin": "Baal Tsefon",
+  "tribes": [],
+  "alias": "Baal Zephon",
+  "sites": [
+   {
+    "site": "Tell Defenneh",
+    "xy": [
+     32.171389,
+     30.860556
+    ],
+    "score": 339
+   },
+   {
+    "site": "Zahr al Qais",
+    "xy": [
+     33.067,
+     31.21373
+    ],
+    "score": 100
+   },
+   {
+    "site": "Al Mahamdiyah",
+    "xy": [
+     32.66,
+     31.044722
+    ],
+    "score": 43
+   }
+  ],
+  "refs": [
+   "Ex 14:2",
+   "Ex 14:9",
+   "Num 33:7"
+  ],
+  "source": "ancient/a22663b/baal-zephon",
+  "kind": "Landmark",
+  "note": "A landmark opposite the encampment in Exodus 14. Its location is disputed."
+ },
+ {
+  "name": "Marah",
+  "he": "מָרָה",
+  "latin": "Marah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ain Hawarah",
+    "xy": [
+     32.94284,
+     29.34604
+    ],
+    "score": 384
+   },
+   {
+    "site": "Bir Mara",
+    "xy": [
+     32.7,
+     29.96667
+    ],
+    "score": 125
+   },
+   {
+    "site": "Uyun Musa",
+    "xy": [
+     32.658333,
+     29.876944
+    ],
+    "score": 106
+   }
+  ],
+  "refs": [
+   "Ex 15:23",
+   "Ex 15:25",
+   "Ex 15:27"
+  ],
+  "source": "ancient/ad3970d/marah",
+  "kind": "Spring",
+  "note": "The travelers found bitter water here after crossing the sea. The identification is conjectural."
+ },
+ {
+  "name": "Elim",
+  "he": "אֵילִם",
+  "latin": "Elim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Gharandal",
+    "xy": [
+     32.915833,
+     29.254722
+    ],
+    "score": 533
+   },
+   {
+    "site": "Uyun Musa",
+    "xy": [
+     32.658333,
+     29.876944
+    ],
+    "score": 88
+   },
+   {
+    "site": "Wadi ar Raynah",
+    "xy": [
+     32.748056,
+     29.866111
+    ],
+    "score": 14
+   }
+  ],
+  "refs": [
+   "Ex 15:27",
+   "Ex 16:1",
+   "Num 33:9"
+  ],
+  "source": "ancient/a2410c1/elim",
+  "kind": "Spring",
+  "note": "Exodus describes twelve springs and seventy palms at this oasis."
+ },
+ {
+  "name": "Rephidim",
+  "he": "רְפִידִם",
+  "latin": "Refidim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Rufaiyil",
+    "xy": [
+     33.880278,
+     28.623056
+    ],
+    "score": 379
+   },
+   {
+    "site": "Wadi Feiran",
+    "xy": [
+     33.611944,
+     28.7125
+    ],
+    "score": 194
+   },
+   {
+    "site": "Wadi el Sheikh",
+    "xy": [
+     33.681667,
+     28.699444
+    ],
+    "score": 62
+   }
+  ],
+  "refs": [
+   "Ex 17:1",
+   "Ex 17:8",
+   "Ex 19:2"
+  ],
+  "source": "ancient/a05ebb7/rephidim",
+  "kind": "Camp",
+  "note": "A wilderness stop associated with a water shortage and the battle with Amalek."
+ },
+ {
+  "name": "Mount Sinai",
+  "he": "הַר סִינַי",
+  "latin": "Har Sinai",
+  "tribes": [],
+  "alias": "Horeb · Mount Horeb · חֹרֵב · Jebel Musa",
+  "sites": [
+   {
+    "site": "Jebel Musa",
+    "xy": [
+     33.973333,
+     28.539722
+    ],
+    "score": 465
+   },
+   {
+    "site": "Har Karkom",
+    "xy": [
+     34.75,
+     30.283333
+    ],
+    "score": 103
+   },
+   {
+    "site": "Jebel Sin Bishar",
+    "xy": [
+     32.961,
+     29.671
+    ],
+    "score": 89
+   }
+  ],
+  "refs": [
+   "Ex 16:1",
+   "Ex 19:2",
+   "Ex 19:11"
+  ],
+  "source": "ancient/abfba2a/mount-sinai",
+  "kind": "Mountain",
+  "note": "The mountain of the covenant in Exodus 19. Jebel Musa is a traditional proposal. The location and its relationship to Horeb are debated."
+ },
+ {
+  "name": "Mount Hor",
+  "he": "הֹר הָהָר",
+  "latin": "Hor HaHar",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Har Zin",
+    "xy": [
+     35.056872,
+     30.832057
+    ],
+    "score": 336
+   },
+   {
+    "site": "Imaret el Khureisheh",
+    "xy": [
+     34.52912,
+     30.76517
+    ],
+    "score": 114
+   },
+   {
+    "site": "Jebel es Sabha",
+    "xy": [
+     34.43891,
+     30.74704
+    ],
+    "score": 15
+   }
+  ],
+  "refs": [
+   "Num 20:22",
+   "Num 20:23",
+   "Num 20:25"
+  ],
+  "source": "ancient/ad8027f/mount-hor-1",
+  "kind": "Mountain",
+  "note": "Numbers 20 associates this mountain near Edom with Aaron’s death. Its identification is disputed."
+ },
+ {
+  "name": "Mount Seir",
+  "he": "הַר שֵׂעִיר",
+  "latin": "Har Seir",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jebel esh Shera",
+    "xy": [
+     35.3166,
+     30.1843
+    ],
+    "score": 775
+   },
+   {
+    "site": "mountains southwest of the Dead Sea",
+    "xy": [
+     35.134722,
+     30.885
+    ],
+    "score": 73
+   }
+  ],
+  "refs": [
+   "Josh 24:4",
+   "Gen 14:6",
+   "Gen 32:3"
+  ],
+  "source": "ancient/ae981db/mount-seir-1",
+  "kind": "Mountain",
+  "note": "The hill country associated with Esau and Edom. The point represents a range."
+ },
+ {
+  "name": "Mount Lebanon",
+  "he": "הַר הַלְּבָנוֹן",
+  "latin": "Har HaLevanon",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Mount Lebanon",
+    "xy": [
+     36.116389,
+     34.299722
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Judg 3:3"
+  ],
+  "source": "ancient/ac54760/mount-lebanon",
+  "kind": "Mountain",
+  "note": "The Lebanon range forms part of the northern landscape described in Judges 3. The marker represents the range."
+ },
+ {
+  "name": "Kadesh-barnea",
+  "he": "קָדֵשׁ בַּרְנֵעַ",
+  "latin": "Kadesh Barnea",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ain el Qudeirat",
+    "xy": [
+     34.422222,
+     30.648333
+    ],
+    "score": 864
+   },
+   {
+    "site": "Ein Qedeis",
+    "xy": [
+     34.484081,
+     30.583378
+    ],
+    "score": -92
+   }
+  ],
+  "refs": [
+   "Gen 14:7",
+   "Gen 16:14",
+   "Gen 20:1"
+  ],
+  "source": "ancient/ac2cef0/kadesh-barnea",
+  "kind": "Camp",
+  "note": "Israel sent scouts toward Canaan from the wilderness near Kadesh (Numbers 13:26)."
+ },
+ {
+  "name": "Ezion-geber",
+  "he": "עֶצְיֹן גֶּבֶר",
+  "latin": "Etsyon Gever",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jezirat Faraun",
+    "xy": [
+     34.86005,
+     29.462839
+    ],
+    "score": 360
+   },
+   {
+    "site": "Tell el Kheleifeh",
+    "xy": [
+     34.980258,
+     29.547181
+    ],
+    "score": 239
+   },
+   {
+    "site": "Aqaba",
+    "xy": [
+     34.999999,
+     29.530676
+    ],
+    "score": 14
+   }
+  ],
+  "refs": [
+   "Num 33:35",
+   "Num 33:36",
+   "Deut 2:8"
+  ],
+  "source": "ancient/a8e53d5/ezion-geber",
+  "kind": "City",
+  "note": "A wilderness stop and a port associated with Solomon’s fleet (1 Kings 9:26)."
+ },
+ {
+  "name": "Elath",
+  "he": "אֵילַת",
+  "latin": "Elat",
+  "tribes": [],
+  "alias": "Eloth",
+  "sites": [
+   {
+    "site": "Aqaba",
+    "xy": [
+     34.999999,
+     29.530676
+    ],
+    "score": 527
+   },
+   {
+    "site": "Tell el Kheleifeh",
+    "xy": [
+     34.980258,
+     29.547181
+    ],
+    "score": 103
+   },
+   {
+    "site": "Jezirat Faraun",
+    "xy": [
+     34.86005,
+     29.462839
+    ],
+    "score": 28
+   }
+  ],
+  "refs": [
+   "Deut 2:8",
+   "1 Kgs 9:26",
+   "2 Kgs 14:22"
+  ],
+  "source": "ancient/af0ac29/elath",
+  "kind": "City",
+  "note": "A port near the head of the Gulf of Aqaba."
+ },
+ {
+  "name": "Tahpanhes",
+  "he": "תַּחְפַּנְחֵס",
+  "latin": "Tahpanhes",
+  "tribes": [],
+  "alias": "Daphnae",
+  "sites": [
+   {
+    "site": "Tell Defenneh",
+    "xy": [
+     32.171389,
+     30.860556
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Jer 2:16",
+   "Jer 43:7",
+   "Jer 43:8"
+  ],
+  "source": "ancient/adb008c/tahpanhes",
+  "kind": "City",
+  "note": "Jeremiah 43 describes Judean refugees reaching this city after Jerusalem fell."
+ },
+ {
+  "name": "Pelusium",
+  "he": "סִין",
+  "latin": "Sin",
+  "tribes": [],
+  "alias": "Sin of Egypt",
+  "sites": [
+   {
+    "site": "Tell el Farama",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Ezek 30:15",
+   "Ezek 30:16"
+  ],
+  "source": "ancient/aa32a17/pelusium",
+  "kind": "City",
+  "note": "Ezekiel calls Sin a stronghold of Egypt. It is commonly identified with Pelusium."
+ },
+ {
+  "name": "Thebes",
+  "he": "נֹא אָמוֹן",
+  "latin": "No Amon",
+  "tribes": [],
+  "alias": "No-amon",
+  "sites": [
+   {
+    "site": "Thebes",
+    "xy": [
+     32.610278,
+     25.720556
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Jer 46:25",
+   "Ezek 30:14",
+   "Ezek 30:15"
+  ],
+  "source": "ancient/a9674fc/thebes",
+  "kind": "City",
+  "note": "Nahum 3:8 compares Nineveh to this city of Upper Egypt, surrounded by waters."
+ },
+ {
+  "name": "Syene",
+  "he": "סְוֵנֵה",
+  "latin": "Seveneh",
+  "tribes": [],
+  "alias": "Aswan",
+  "sites": [
+   {
+    "site": "Aswan",
+    "xy": [
+     32.899731,
+     24.088919
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Isa 49:12",
+   "Ezek 29:10",
+   "Ezek 30:6"
+  ],
+  "source": "ancient/a8a6a5b/syene",
+  "kind": "City",
+  "note": "Ezekiel 29:10 names Syene near the southern edge of Egypt."
+ },
+ {
+  "name": "Gebal",
+  "he": "גְּבַל",
+  "latin": "Geval",
+  "tribes": [],
+  "alias": "Byblos",
+  "sites": [
+   {
+    "site": "Byblos",
+    "xy": [
+     35.645833,
+     34.119167
+    ],
+    "score": 939
+   }
+  ],
+  "refs": [
+   "Josh 13:5",
+   "1 Kgs 5:18",
+   "Ezek 27:9"
+  ],
+  "source": "ancient/a9a2541/gebal-1",
+  "kind": "City",
+  "note": "A coastal city whose skilled workers appear in Ezekiel’s account of Tyre."
+ },
+ {
+  "name": "Zarephath",
+  "he": "צָרְפַת",
+  "latin": "Tsarfat",
+  "tribes": [],
+  "alias": "Sarepta",
+  "sites": [
+   {
+    "site": "Sarepta",
+    "xy": [
+     35.295136,
+     33.464227
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "1 Kgs 17:9",
+   "1 Kgs 17:10",
+   "Obad 1:20"
+  ],
+  "source": "ancient/a6fa2d3/zarephath",
+  "kind": "City",
+  "note": "Elijah stayed with a widow in this town near Sidon."
+ },
+ {
+  "name": "Arvad",
+  "he": "אַרְוָד",
+  "latin": "Arvad",
+  "tribes": [],
+  "alias": "Arwad",
+  "sites": [
+   {
+    "site": "Arwad",
+    "xy": [
+     35.858333,
+     34.856111
+    ],
+    "score": 895
+   }
+  ],
+  "refs": [
+   "Ezek 27:8",
+   "Ezek 27:11"
+  ],
+  "source": "ancient/afbf1b5/arvad",
+  "kind": "City",
+  "note": "Island port whose sailors appear in Ezekiel 27."
+ },
+ {
+  "name": "Bozrah",
+  "he": "בָּצְרָה",
+  "latin": "Botsrah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Buseira",
+    "xy": [
+     35.603919,
+     30.745843
+    ],
+    "score": 880
+   }
+  ],
+  "refs": [
+   "Gen 36:33",
+   "1 Chr 1:44",
+   "Isa 34:6"
+  ],
+  "source": "ancient/a871210/bozrah-1",
+  "kind": "City",
+  "note": "An Edomite city in the highlands southeast of the Dead Sea."
+ },
+ {
+  "name": "Kir-hareseth",
+  "he": "קִיר חֲרֶשֶׂת",
+  "latin": "Kir Hareset",
+  "tribes": [],
+  "alias": "Kerak",
+  "sites": [
+   {
+    "site": "Kerak",
+    "xy": [
+     35.701389,
+     31.180556
+    ],
+    "score": 805
+   }
+  ],
+  "refs": [
+   "2 Kgs 3:25",
+   "Isa 16:7",
+   "Isa 16:11"
+  ],
+  "source": "ancient/ab55371/kir-hareseth",
+  "kind": "City",
+  "note": "A fortified Moabite city in the campaign described in 2 Kings 3."
+ },
+ {
+  "name": "Abana",
+  "he": "אֲבָנָה",
+  "latin": "Avanah",
+  "tribes": [],
+  "alias": "Barada",
+  "sites": [
+   {
+    "site": "Barada River",
+    "xy": [
+     36.305,
+     33.513542
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "2 Kgs 5:12"
+  ],
+  "source": "ancient/aea17b7/abana",
+  "kind": "River",
+  "note": "One of the rivers of Damascus named by Naaman. The marker gives a representative point."
+ },
+ {
+  "name": "Pharpar",
+  "he": "פַּרְפַּר",
+  "latin": "Parpar",
+  "tribes": [],
+  "alias": "Awaj",
+  "sites": [
+   {
+    "site": "Awaj River",
+    "xy": [
+     36.055535,
+     33.31362
+    ],
+    "score": 600
+   },
+   {
+    "site": "Barbar River",
+    "xy": [
+     36.133333,
+     33.416667
+    ],
+    "score": 39
+   },
+   {
+    "site": "Tora River",
+    "xy": [
+     36.353056,
+     33.540556
+    ],
+    "score": 28
+   }
+  ],
+  "refs": [
+   "2 Kgs 5:12"
+  ],
+  "source": "ancient/a8d054a/pharpar",
+  "kind": "River",
+  "note": "Naaman’s second river of Damascus. The marker represents one proposed identification."
+ },
+ {
+  "name": "Zered",
+  "he": "נַחַל זֶרֶד",
+  "latin": "Nahal Zered",
+  "tribes": [],
+  "alias": "Wadi al Hasa",
+  "sites": [
+   {
+    "site": "Wadi al Hasa",
+    "xy": [
+     35.48533,
+     31.02701
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Deut 2:13",
+   "Deut 2:14"
+  ],
+  "source": "ancient/ab5161f/zered",
+  "kind": "River",
+  "note": "A wadi marking a crossing in Deuteronomy 2. The point is approximate."
+ },
+ {
+  "name": "Brook of Egypt",
+  "he": "נַחַל מִצְרַיִם",
+  "latin": "Nahal Mitsrayim",
+  "tribes": [],
+  "alias": "Wadi el Arish",
+  "sites": [
+   {
+    "site": "Wadi al Arish",
+    "xy": [
+     33.80649,
+     31.145708
+    ],
+    "score": 610
+   },
+   {
+    "site": "Nahal HaBesor",
+    "xy": [
+     34.37568,
+     31.46423
+    ],
+    "score": 115
+   },
+   {
+    "site": "Pelusiac branch of the Nile",
+    "xy": [
+     32.546139,
+     31.042512
+    ],
+    "score": 4
+   }
+  ],
+  "refs": [
+   "Num 34:5",
+   "Josh 15:4",
+   "Josh 15:47"
+  ],
+  "source": "ancient/a7a59b4/brook-of-egypt",
+  "kind": "River",
+  "note": "A southern boundary watercourse in Numbers 34, often identified with Wadi el Arish. This is distinct from the Nile."
+ },
+ {
+  "name": "Hamath",
+  "he": "חֲמָת",
+  "latin": "Hamat",
+  "tribes": [],
+  "alias": "Hama",
+  "sites": [
+   {
+    "site": "Hama",
+    "xy": [
+     36.75,
+     35.1365
+    ],
+    "score": 957
+   }
+  ],
+  "refs": [
+   "2 Sam 8:9",
+   "2 Kgs 14:28",
+   "2 Kgs 18:34"
+  ],
+  "source": "ancient/ac62cbc/hamath-1",
+  "kind": "City",
+  "note": "A city on the Orontes. Riblah lay in the land of Hamath."
+ },
+ {
+  "name": "Arpad",
+  "he": "אַרְפָּד",
+  "latin": "Arpad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tell Rifat",
+    "xy": [
+     37.094722,
+     36.4725
+    ],
+    "score": 765
+   }
+  ],
+  "refs": [
+   "2 Kgs 18:34",
+   "2 Kgs 19:13",
+   "Isa 10:9"
+  ],
+  "source": "ancient/a173c40/arpad",
+  "kind": "City",
+  "note": "The Assyrian envoy names Arpad and Hamath in his challenge to Jerusalem."
+ },
+ {
+  "name": "Riblah",
+  "he": "רִבְלָה",
+  "latin": "Rivlah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Rableh",
+    "xy": [
+     36.572623,
+     34.459547
+    ],
+    "score": 948
+   }
+  ],
+  "refs": [
+   "2 Kgs 23:33",
+   "2 Kgs 25:6",
+   "2 Kgs 25:20"
+  ],
+  "source": "ancient/ab2bde8/riblah-1",
+  "kind": "City",
+  "note": "Nebuchadnezzar held court here when Zedekiah was brought before him (2 Kings 25:6)."
+ },
+ {
+  "name": "Carchemish",
+  "he": "כַּרְכְּמִישׁ",
+  "latin": "Karkemish",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jerabis",
+    "xy": [
+     38.015,
+     36.829722
+    ],
+    "score": 880
+   }
+  ],
+  "refs": [
+   "2 Chr 35:20",
+   "Isa 10:9",
+   "Jer 46:2"
+  ],
+  "source": "ancient/af6c730/carchemish",
+  "kind": "City",
+  "note": "A strategic crossing of the Euphrates where Babylon defeated Egypt in 605 BC (Jeremiah 46:2)."
+ },
+ {
+  "name": "Gozan",
+  "he": "גּוֹזָן",
+  "latin": "Gozan",
+  "tribes": [],
+  "alias": "Tell Halaf",
+  "sites": [
+   {
+    "site": "Tell Halaf",
+    "xy": [
+     40.03967,
+     36.826785
+    ],
+    "score": 829
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:6",
+   "2 Kgs 18:11",
+   "2 Kgs 19:12"
+  ],
+  "source": "ancient/a924b16/gozan",
+  "kind": "City",
+  "note": "A place named in the account of the Assyrian deportations. The name can also refer to its district."
+ },
+ {
+  "name": "Halah",
+  "he": "חֲלַח",
+  "latin": "Halah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Al Abbasiyah",
+    "xy": [
+     43.19459,
+     36.43173
+    ],
+    "score": 396
+   },
+   {
+    "site": "Tell Halaf",
+    "xy": [
+     40.03967,
+     36.826785
+    ],
+    "score": 76
+   },
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": 52
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:6",
+   "2 Kgs 18:11",
+   "1 Chr 5:26"
+  ],
+  "source": "ancient/abf176f/halah",
+  "kind": "Landmark",
+  "note": "A destination of deportees from Israel. Its identification in northern Mesopotamia is uncertain."
+ },
+ {
+  "name": "Habor",
+  "he": "חָבוֹר",
+  "latin": "Havor",
+  "tribes": [],
+  "alias": "Khabur",
+  "sites": [
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": 879
+   }
+  ],
+  "refs": [
+   "2 Kgs 17:6",
+   "2 Kgs 18:11",
+   "1 Chr 5:26"
+  ],
+  "source": "ancient/af19252/habor",
+  "kind": "River",
+  "note": "A representative point on the Khabur, associated with Gozan in the account of Israel’s exile."
+ },
+ {
+  "name": "Asshur",
+  "he": "אַשּׁוּר",
+  "latin": "Ashshur",
+  "tribes": [],
+  "alias": "Assur · Ashur city",
+  "sites": [
+   {
+    "site": "Assur",
+    "xy": [
+     43.2625,
+     35.456667
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 24:22",
+   "Num 24:24",
+   "Ps 83:8"
+  ],
+  "source": "ancient/a874951/asshur",
+  "kind": "City",
+  "note": "An early Assyrian capital on the Tigris. The same Hebrew name also denotes the wider land and people."
+ },
+ {
+  "name": "Calah",
+  "he": "כֶּלַח",
+  "latin": "Kelah",
+  "tribes": [],
+  "alias": "Nimrud",
+  "sites": [
+   {
+    "site": "Nimrud",
+    "xy": [
+     43.328889,
+     36.098056
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:11",
+   "Gen 10:12"
+  ],
+  "source": "ancient/ae1f807/calah",
+  "kind": "City",
+  "note": "A royal city of Assyria south of Nineveh."
+ },
+ {
+  "name": "Erech",
+  "he": "אֶרֶךְ",
+  "latin": "Erekh",
+  "tribes": [],
+  "alias": "Uruk",
+  "sites": [
+   {
+    "site": "Uruk",
+    "xy": [
+     45.636111,
+     31.322222
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Gen 10:10",
+   "Ezra 4:9"
+  ],
+  "source": "ancient/a5db1a6/erech",
+  "kind": "City",
+  "note": "Genesis names Erech among the cities of Shinar."
+ },
+ {
+  "name": "Chebar",
+  "he": "נְהַר כְּבָר",
+  "latin": "Nehar Kevar",
+  "tribes": [],
+  "alias": "Kebar · River Chebar",
+  "sites": [
+   {
+    "site": "Shatt en Nil",
+    "xy": [
+     45.230833,
+     32.126944
+    ],
+    "score": 696
+   },
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": -10
+   }
+  ],
+  "refs": [
+   "Ezek 1:1",
+   "Ezek 1:3",
+   "Ezek 3:15"
+  ],
+  "source": "ancient/a3d2f0a/chebar",
+  "kind": "River",
+  "note": "Ezekiel describes visions among the exiles by the Chebar. The point marks a proposed canal near Nippur. Its course is uncertain."
+ },
+ {
+  "name": "Tel-abib",
+  "he": "תֵּל אָבִיב",
+  "latin": "Tel Aviv",
+  "tribes": [],
+  "alias": "Tel Abib",
+  "sites": [
+   {
+    "site": "Nippur",
+    "xy": [
+     45.230833,
+     32.126111
+    ],
+    "score": 585
+   },
+   {
+    "site": "Shatt en Nil",
+    "xy": [
+     45.230833,
+     32.126944
+    ],
+    "score": 177
+   },
+   {
+    "site": "Khabur River",
+    "xy": [
+     40.427284,
+     35.130298
+    ],
+    "score": -2
+   }
+  ],
+  "refs": [
+   "Ezek 3:15"
+  ],
+  "source": "ancient/a10147d/tel-abib",
+  "kind": "Landmark",
+  "note": "Ezekiel visited a community of exiles here by the Chebar. Its exact site is unknown."
+ },
+ {
+  "name": "Susa",
+  "he": "שׁוּשַׁן",
+  "latin": "Shushan",
+  "tribes": [],
+  "alias": "Shushan · Shush",
+  "sites": [
+   {
+    "site": "Shush",
+    "xy": [
+     48.25778,
+     32.18922
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Ezra 4:9",
+   "Neh 1:1",
+   "Est 1:2"
+  ],
+  "source": "ancient/a033b84/susa",
+  "kind": "City",
+  "note": "The Persian court at Susa is the setting of Esther. Nehemiah received news of Jerusalem here."
+ },
+ {
+  "name": "Ecbatana",
+  "he": "אַחְמְתָא",
+  "latin": "Ahmeta",
+  "tribes": [],
+  "alias": "Achmetha · Hamadan",
+  "sites": [
+   {
+    "site": "Tell Hagmatana",
+    "xy": [
+     48.516247,
+     34.8065
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Ezra 6:2"
+  ],
+  "source": "ancient/a212ef7/ecbatana",
+  "kind": "City",
+  "note": "Ezra 6 names the fortress in Media where the record of Cyrus’s decree was found. The name here is biblical Aramaic."
+ },
+ {
+  "name": "Ulai",
+  "he": "אוּלַי",
+  "latin": "Ulai",
+  "tribes": [],
+  "alias": "Ulai Canal",
+  "sites": [
+   {
+    "site": "Ulai canal",
+    "xy": [
+     48.147827,
+     32.409975
+    ],
+    "score": 743
+   },
+   {
+    "site": "Karkheh River",
+    "xy": [
+     47.869402,
+     31.782302
+    ],
+    "score": 87
+   },
+   {
+    "site": "Karun River",
+    "xy": [
+     48.1654,
+     30.4275
+    ],
+    "score": 17
+   }
+  ],
+  "refs": [
+   "Dan 8:2",
+   "Dan 8:16"
+  ],
+  "source": "ancient/a7a7549/ulai",
+  "kind": "River",
+  "note": "Daniel’s vision takes place beside this watercourse near Susa. The point represents one proposed channel."
+ },
+ {
+  "name": "Yam Suf",
+  "he": "יַם סוּף",
+  "latin": "Yam Suf",
+  "tribes": [],
+  "alias": "Red Sea · Sea of Reeds",
+  "sites": [
+   {
+    "site": "Gulf of Suez",
+    "xy": [
+     33.0,
+     28.75
+    ],
+    "score": 776
+   },
+   {
+    "site": "Bitter Lakes",
+    "xy": [
+     32.377778,
+     30.338333
+    ],
+    "score": 23
+   },
+   {
+    "site": "Gulf of Aqaba",
+    "xy": [
+     34.75,
+     28.75
+    ],
+    "score": 19
+   }
+  ],
+  "refs": [
+   "Ex 10:19",
+   "Num 33:10",
+   "Num 33:11"
+  ],
+  "source": "ancient/a3ba698/red-sea-3",
+  "kind": "Camp",
+  "note": "The coastal camp after Elim. The source point represents the sea, and the location on its shore is uncertain."
+ },
+ {
+  "name": "Wilderness of Sin",
+  "he": "מִדְבַּר סִין",
+  "latin": "Midbar Sin",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Debbet er Ramleh",
+    "xy": [
+     33.536667,
+     29.147778
+    ],
+    "score": 311
+   },
+   {
+    "site": "El Marka",
+    "xy": [
+     33.183333,
+     28.883333
+    ],
+    "score": 271
+   },
+   {
+    "site": "El Qaa",
+    "xy": [
+     33.6222,
+     28.24168
+    ],
+    "score": 15
+   }
+  ],
+  "refs": [
+   "Ex 16:1",
+   "Ex 17:1",
+   "Num 33:11"
+  ],
+  "source": "ancient/a0f54e4/sin",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Dophkah",
+  "he": "דָּפְקָה",
+  "latin": "Dofkah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Serabit el Khadim",
+    "xy": [
+     33.459407,
+     29.036733
+    ],
+    "score": 441
+   }
+  ],
+  "refs": [
+   "Num 33:12",
+   "Num 33:13"
+  ],
+  "source": "ancient/a070c7b/dophkah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Alush",
+  "he": "אָלוּשׁ",
+  "latin": "Alush",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi el Esh",
+    "xy": [
+     33.767493,
+     28.770311
+    ],
+    "score": 302
+   }
+  ],
+  "refs": [
+   "Num 33:13",
+   "Num 33:14"
+  ],
+  "source": "ancient/a32397f/alush",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Wilderness of Sinai",
+  "he": "מִדְבַּר סִינַי",
+  "latin": "Midbar Sinai",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Jebel Musa",
+    "xy": [
+     33.973333,
+     28.539722
+    ],
+    "score": 465
+   },
+   {
+    "site": "Ras es Safsafeh",
+    "xy": [
+     33.967222,
+     28.555556
+    ],
+    "score": 103
+   },
+   {
+    "site": "Jebel Sin Bishar",
+    "xy": [
+     32.961,
+     29.671
+    ],
+    "score": 89
+   }
+  ],
+  "refs": [
+   "Ex 19:1",
+   "Ex 19:2",
+   "Lev 7:38"
+  ],
+  "source": "ancient/ae50cf1/wilderness-of-sinai",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Kibroth-hattaavah",
+  "he": "קִבְרֹת הַתַּאֲוָה",
+  "latin": "Kivrot HaTaavah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Erweis el Ebeirig",
+    "xy": [
+     34.275439,
+     28.788667
+    ],
+    "score": 405
+   },
+   {
+    "site": "Wadi Sa’l",
+    "xy": [
+     34.04194,
+     28.70667
+    ],
+    "score": 58
+   },
+   {
+    "site": "Wadi al Aghaydira",
+    "xy": [
+     33.38012,
+     30.09176
+    ],
+    "score": 34
+   }
+  ],
+  "refs": [
+   "Num 11:34",
+   "Num 11:35",
+   "Num 33:16"
+  ],
+  "source": "ancient/ae7836a/kibroth-hattaavah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Hazeroth",
+  "he": "חֲצֵרֹת",
+  "latin": "Chatzerot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ain el Khadra",
+    "xy": [
+     34.421667,
+     28.896944
+    ],
+    "score": 481
+   },
+   {
+    "site": "Wadi al Aghaydira",
+    "xy": [
+     33.38012,
+     30.09176
+    ],
+    "score": 18
+   }
+  ],
+  "refs": [
+   "Num 11:35",
+   "Num 12:1",
+   "Num 12:16"
+  ],
+  "source": "ancient/a1b6474/hazeroth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Rithmah",
+  "he": "רִתְמָה",
+  "latin": "Ritmah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Ratamah",
+    "xy": [
+     34.1255,
+     29.03369
+    ],
+    "score": 235
+   },
+   {
+    "site": "Wadi Abu Retemat",
+    "xy": [
+     34.36029,
+     30.59941
+    ],
+    "score": 60
+   },
+   {
+    "site": "Wadi er Retame",
+    "xy": [
+     36.228333,
+     27.861944
+    ],
+    "score": 56
+   }
+  ],
+  "refs": [
+   "Num 33:18",
+   "Num 33:19"
+  ],
+  "source": "ancient/a2e73ba/rithmah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Rimmon-perez",
+  "he": "רִמֹּן פָּרֶץ",
+  "latin": "Rimon Peretz",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Naqb al Biyar",
+    "xy": [
+     34.65429,
+     29.54022
+    ],
+    "score": 144
+   },
+   {
+    "site": "Wadi er Rummun",
+    "xy": [
+     34.817778,
+     30.578611
+    ],
+    "score": 126
+   },
+   {
+    "site": "Khirbet Umm er Rammamin",
+    "xy": [
+     34.86489,
+     31.37124
+    ],
+    "score": 32
+   }
+  ],
+  "refs": [
+   "Num 33:19",
+   "Num 33:20"
+  ],
+  "source": "ancient/ac79b33/rimmon-perez",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Libnah (wilderness)",
+  "he": "לִבְנָה",
+  "latin": "Livnah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi el Beidha",
+    "xy": [
+     34.704,
+     29.99321
+    ],
+    "score": 129
+   },
+   {
+    "site": "Tel Abu Seleimeh",
+    "xy": [
+     34.10667,
+     31.23194
+    ],
+    "score": 18
+   },
+   {
+    "site": "Sheikh ez Zuweid",
+    "xy": [
+     34.110556,
+     31.211944
+    ],
+    "score": 6
+   }
+  ],
+  "refs": [
+   "Num 33:20",
+   "Num 33:21"
+  ],
+  "source": "ancient/a3e94bd/libnah-2",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Rissah",
+  "he": "רִסָּה",
+  "latin": "Risah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Sharma",
+    "xy": [
+     35.248,
+     28.026
+    ],
+    "score": 469
+   },
+   {
+    "site": "Kuntilet el Jerafi",
+    "xy": [
+     34.68193,
+     30.00296
+    ],
+    "score": 197
+   }
+  ],
+  "refs": [
+   "Num 33:21",
+   "Num 33:22"
+  ],
+  "source": "ancient/af04ad9/rissah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Kehelathah",
+  "he": "קְהֵלָתָה",
+  "latin": "Kehelatah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Kuntillet Ajrud",
+    "xy": [
+     34.421111,
+     30.193056
+    ],
+    "score": 80
+   }
+  ],
+  "refs": [
+   "Num 33:22",
+   "Num 33:23"
+  ],
+  "source": "ancient/a32d25a/kehelathah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Mount Shepher",
+  "he": "הַר שָׁפֶר",
+  "latin": "Har Shafer",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Lussan",
+    "xy": [
+     34.30356,
+     30.50662
+    ],
+    "score": 172
+   },
+   {
+    "site": "Jebel Aradeh",
+    "xy": [
+     34.473237,
+     28.986419
+    ],
+    "score": 77
+   },
+   {
+    "site": "Jebel Araif en Nakah",
+    "xy": [
+     34.4425,
+     30.359167
+    ],
+    "score": 30
+   }
+  ],
+  "refs": [
+   "Num 33:23",
+   "Num 33:24"
+  ],
+  "source": "ancient/a39fe14/mount-shepher",
+  "kind": "Mountain",
+  "note": ""
+ },
+ {
+  "name": "Haradah",
+  "he": "חֲרָדָה",
+  "latin": "Charadah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Lussan",
+    "xy": [
+     34.30356,
+     30.50662
+    ],
+    "score": 176
+   },
+   {
+    "site": "Jebel Aradeh",
+    "xy": [
+     34.473237,
+     28.986419
+    ],
+    "score": 79
+   },
+   {
+    "site": "Jebel Araif en Nakah",
+    "xy": [
+     34.4425,
+     30.359167
+    ],
+    "score": 31
+   }
+  ],
+  "refs": [
+   "Num 33:24",
+   "Num 33:25"
+  ],
+  "source": "ancient/a73af5f/haradah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Makheloth",
+  "he": "מַקְהֵלֹת",
+  "latin": "Makhelot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Kuntillet Ajrud",
+    "xy": [
+     34.421111,
+     30.193056
+    ],
+    "score": 145
+   }
+  ],
+  "refs": [
+   "Num 33:25",
+   "Num 33:26"
+  ],
+  "source": "ancient/ac1fbba/makheloth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Tahath",
+  "he": "תָּחַת",
+  "latin": "Tachat",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Umm Hashim",
+    "xy": [
+     34.411111,
+     30.640556
+    ],
+    "score": 91
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 83
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 42
+   }
+  ],
+  "refs": [
+   "Num 33:26",
+   "Num 33:27"
+  ],
+  "source": "ancient/abe40d1/tahath",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Terah",
+  "he": "תָּרַח",
+  "latin": "Tarach",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Umm Hashim",
+    "xy": [
+     34.411111,
+     30.640556
+    ],
+    "score": 126
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 115
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 58
+   }
+  ],
+  "refs": [
+   "Num 33:27",
+   "Num 33:28"
+  ],
+  "source": "ancient/a944b90/terah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Mithkah",
+  "he": "מִתְקָה",
+  "latin": "Mitkah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Umm Hashim",
+    "xy": [
+     34.411111,
+     30.640556
+    ],
+    "score": 126
+   },
+   {
+    "site": "Tel Beer Sheva",
+    "xy": [
+     34.840833,
+     31.244722
+    ],
+    "score": 115
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 58
+   }
+  ],
+  "refs": [
+   "Num 33:28",
+   "Num 33:29"
+  ],
+  "source": "ancient/aa5f658/mithkah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Hashmonah",
+  "he": "חַשְׁמֹנָה",
+  "latin": "Chashmonah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Qoseimeh",
+    "xy": [
+     34.366667,
+     30.668889
+    ],
+    "score": 121
+   },
+   {
+    "site": "Ain Muweileh",
+    "xy": [
+     34.333333,
+     30.6875
+    ],
+    "score": 78
+   },
+   {
+    "site": "Tell es Saqati",
+    "xy": [
+     34.9078,
+     31.30992
+    ],
+    "score": 71
+   }
+  ],
+  "refs": [
+   "Num 33:29",
+   "Num 33:30"
+  ],
+  "source": "ancient/aaa8a88/hashmonah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Moseroth",
+  "he": "מֹסֵרוֹת",
+  "latin": "Moserot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Har Zin",
+    "xy": [
+     35.056872,
+     30.832057
+    ],
+    "score": 192
+   },
+   {
+    "site": "Imaret el Khureisheh",
+    "xy": [
+     34.52912,
+     30.76517
+    ],
+    "score": 65
+   },
+   {
+    "site": "Birein",
+    "xy": [
+     34.472522,
+     30.791764
+    ],
+    "score": 39
+   }
+  ],
+  "refs": [
+   "Num 33:30",
+   "Num 33:31",
+   "Deut 10:6"
+  ],
+  "source": "ancient/a88331e/moseroth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Bene-jaakan",
+  "he": "בְּנֵי יַעֲקָן",
+  "latin": "Bnei Yaakan",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Birein",
+    "xy": [
+     34.472522,
+     30.791764
+    ],
+    "score": 385
+   }
+  ],
+  "refs": [
+   "Num 33:31",
+   "Num 33:32"
+  ],
+  "source": "ancient/a0fe2be/bene-jaakan",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Hor-haggidgad",
+  "he": "חֹר הַגִּדְגָּד",
+  "latin": "Chor HaGidgad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi Khadakhid",
+    "xy": [
+     34.71154,
+     30.11424
+    ],
+    "score": 317
+   },
+   {
+    "site": "Et Taba",
+    "xy": [
+     35.0965,
+     29.85878
+    ],
+    "score": 31
+   },
+   {
+    "site": "En Orahot",
+    "xy": [
+     35.0075,
+     30.756667
+    ],
+    "score": 31
+   }
+  ],
+  "refs": [
+   "Num 33:32",
+   "Num 33:33",
+   "Deut 10:7"
+  ],
+  "source": "ancient/a5e36e6/hor-haggidgad",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Jotbathah",
+  "he": "יָטְבָתָה",
+  "latin": "Yotvatah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Taba",
+    "xy": [
+     34.896882,
+     29.492468
+    ],
+    "score": 352
+   },
+   {
+    "site": "Ein Yotvata",
+    "xy": [
+     35.043611,
+     29.879167
+    ],
+    "score": 114
+   },
+   {
+    "site": "Et Taba",
+    "xy": [
+     35.0965,
+     29.85878
+    ],
+    "score": 71
+   }
+  ],
+  "refs": [
+   "Num 33:33",
+   "Num 33:34",
+   "Deut 10:7"
+  ],
+  "source": "ancient/a7384d7/jotbathah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Abronah",
+  "he": "עַבְרֹנָה",
+  "latin": "Avronah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ein Evrona",
+    "xy": [
+     35.013917,
+     29.672913
+    ],
+    "score": 210
+   },
+   {
+    "site": "Aqaba",
+    "xy": [
+     34.999999,
+     29.530676
+    ],
+    "score": 141
+   },
+   {
+    "site": "Eilat",
+    "xy": [
+     34.96352,
+     29.57148
+    ],
+    "score": 60
+   }
+  ],
+  "refs": [
+   "Num 33:34",
+   "Num 33:35"
+  ],
+  "source": "ancient/a7560c2/abronah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Zalmonah",
+  "he": "צַלְמֹנָה",
+  "latin": "Tzalmonah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Wadi es Salmaneh",
+    "xy": [
+     35.37339,
+     30.81217
+    ],
+    "score": 329
+   },
+   {
+    "site": "Rujm Talat az Zalma",
+    "xy": [
+     35.5677,
+     30.4136
+    ],
+    "score": 152
+   },
+   {
+    "site": "Wadi Umran",
+    "xy": [
+     35.13178,
+     29.54265
+    ],
+    "score": 10
+   }
+  ],
+  "refs": [
+   "Num 33:41",
+   "Num 33:42"
+  ],
+  "source": "ancient/a1c6a50/zalmonah",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Punon",
+  "he": "פּוּנֹן",
+  "latin": "Punon",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Khirbet Faynan",
+    "xy": [
+     35.493647,
+     30.62775
+    ],
+    "score": 755
+   }
+  ],
+  "refs": [
+   "Num 33:42",
+   "Num 33:43"
+  ],
+  "source": "ancient/a9ecc26/punon",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Oboth",
+  "he": "אֹבֹת",
+  "latin": "Ovot",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Ein Weibeh",
+    "xy": [
+     35.19,
+     30.616667
+    ],
+    "score": 361
+   },
+   {
+    "site": "Gharandal",
+    "xy": [
+     35.655084,
+     30.715067
+    ],
+    "score": 16
+   },
+   {
+    "site": "Telah",
+    "xy": [
+     35.41082,
+     30.82991
+    ],
+    "score": -5
+   }
+  ],
+  "refs": [
+   "Num 21:10",
+   "Num 21:11",
+   "Num 33:43"
+  ],
+  "source": "ancient/a0ef1e1/oboth",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Iye-abarim",
+  "he": "עִיֵּי הָעֲבָרִים",
+  "latin": "Iyei HaAvarim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Medeineh",
+    "xy": [
+     35.77948,
+     30.955999
+    ],
+    "score": 403
+   },
+   {
+    "site": "Muhayy",
+    "xy": [
+     35.8613,
+     30.9899
+    ],
+    "score": 60
+   },
+   {
+    "site": "Abarim",
+    "xy": [
+     35.7152,
+     31.7539
+    ],
+    "score": 27
+   }
+  ],
+  "refs": [
+   "Num 21:11",
+   "Num 33:44",
+   "Num 33:45"
+  ],
+  "source": "ancient/a0574da/iye-abarim",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Dibon-gad",
+  "he": "דִּיבֹן גָּד",
+  "latin": "Divon Gad",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tall Dhiban",
+    "xy": [
+     35.776574,
+     31.502236
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 21:30",
+   "Num 32:3",
+   "Num 32:34"
+  ],
+  "source": "ancient/a0d784a/dibon-1",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Almon-diblathaim",
+  "he": "עַלְמֹן דִּבְלָתָיְמָה",
+  "latin": "Almon Divlataymah",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Duleilat esh Sharqiyeh",
+    "xy": [
+     35.826578,
+     31.638727
+    ],
+    "score": 182
+   },
+   {
+    "site": "Khirbet el Qureiye",
+    "xy": [
+     35.694296,
+     31.708935
+    ],
+    "score": 69
+   },
+   {
+    "site": "Khirbet Libb",
+    "xy": [
+     35.761261,
+     31.60634
+    ],
+    "score": 57
+   }
+  ],
+  "refs": [
+   "Num 33:46",
+   "Num 33:47"
+  ],
+  "source": "ancient/aeb052c/almon-diblathaim",
+  "kind": "Camp",
+  "note": ""
+ },
+ {
+  "name": "Mountains of Abarim",
+  "he": "הָרֵי הָעֲבָרִים",
+  "latin": "Harei HaAvarim",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Abarim",
+    "xy": [
+     35.7152,
+     31.7539
+    ],
+    "score": 1000
+   }
+  ],
+  "refs": [
+   "Num 27:12",
+   "Num 33:47",
+   "Num 33:48"
+  ],
+  "source": "ancient/aa8275b/abarim",
+  "kind": "Mountain",
+  "note": ""
+ },
+ {
+  "name": "Plains of Moab",
+  "he": "עַרְבֹת מוֹאָב",
+  "latin": "Arvot Moav",
+  "tribes": [],
+  "alias": "",
+  "sites": [
+   {
+    "site": "Tall el Hammam",
+    "xy": [
+     35.67368,
+     31.84018
+    ],
+    "score": 671
+   }
+  ],
+  "refs": [
+   "Num 22:1",
+   "Num 26:3",
+   "Num 26:63"
+  ],
+  "source": "ancient/aca767b/moab-2",
+  "kind": "Camp",
+  "note": ""
+ }
+]
