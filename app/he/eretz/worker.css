@@ -1,0 +1,111 @@
+.eretz svg.worker-art,
+svg.worker-art {
+	width: 100%;
+	height: 100%;
+	overflow: visible;
+	pointer-events: none;
+}
+.worker-art .worker-step {
+	transform-origin: 46px 94px;
+}
+.worker-art .worker-chest {
+	transform-origin: 46px 72px;
+}
+.worker-art .worker-head {
+	transform-origin: 45px 31px;
+}
+.worker-art .worker-carry {
+	transform-origin: 35px 46px;
+}
+.worker-art .worker-staff {
+	transform-origin: 84px 75px;
+}
+.on-foot .worker-step {
+	animation: village-stride 0.92s ease-in-out var(--phase) infinite;
+}
+.on-foot .worker-step.far {
+	animation-delay: calc(var(--phase) - 0.46s);
+}
+.on-foot .worker-chest {
+	animation: village-rise 0.46s ease-in-out var(--phase) infinite;
+}
+.at-work .worker-head {
+	animation: village-look 2.1s ease-in-out var(--phase) infinite;
+}
+.at-work.job-farmer .worker-chest {
+	animation: village-bend 2s ease-in-out infinite;
+}
+.at-work.job-farmer .worker-carry {
+	animation: village-cut 2s ease-in-out infinite;
+}
+.at-work.job-baker .worker-carry {
+	animation: village-loaves 2.7s ease-in-out infinite;
+}
+.at-work.job-potter .worker-carry {
+	animation: village-pour 3s ease-in-out infinite;
+}
+.at-work.job-shepherd .worker-staff {
+	animation: village-staff 2.6s ease-in-out infinite;
+}
+@keyframes village-stride {
+	0%,
+	100% {
+		transform: rotate(18deg);
+	}
+	25% {
+		transform: translateY(-5px);
+	}
+	50% {
+		transform: rotate(-18deg);
+	}
+	75% {
+		transform: rotate(0);
+	}
+}
+@keyframes village-rise {
+	50% {
+		transform: translateY(2px);
+	}
+}
+@keyframes village-look {
+	50% {
+		transform: rotate(11deg);
+	}
+}
+@keyframes village-bend {
+	48%,
+	65% {
+		transform: rotate(29deg);
+	}
+}
+@keyframes village-cut {
+	42% {
+		transform: rotate(-25deg);
+	}
+	60% {
+		transform: rotate(23deg);
+	}
+}
+@keyframes village-loaves {
+	50% {
+		transform: translate(5px, -5px) rotate(-5deg);
+	}
+}
+@keyframes village-pour {
+	48%,
+	70% {
+		transform: translate(14px, -7px) rotate(28deg);
+	}
+}
+@keyframes village-staff {
+	45%,
+	70% {
+		transform: rotate(10deg) translateY(-5px);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.eretz .worker-art g,
+	.worker-art.worker-art.worker-art g {
+		animation: none;
+	}
+}

@@ -1,0 +1,55 @@
+.eretz svg.eretz-landscape,
+.eretz-landscape {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+.eretz-landscape .vista-birds {
+	animation: eretz-flight 16s ease-in-out infinite alternate;
+}
+.eretz-landscape .vista-clouds {
+	animation: eretz-drift 32s ease-in-out infinite alternate;
+}
+.eretz-landscape .vista-boat {
+	animation: eretz-bob 4s ease-in-out infinite alternate;
+}
+.eretz-landscape .vista-glitter {
+	animation: eretz-glow 2s ease-in-out infinite alternate;
+}
+.eretz-landscape .vista-fire {
+	transform-origin: 245px 245px;
+	animation: eretz-flame 0.45s ease-in-out infinite alternate;
+}
+@keyframes eretz-flight {
+	to {
+		transform: translate(63px, 12px);
+	}
+}
+@keyframes eretz-drift {
+	to {
+		transform: translate(65px);
+	}
+}
+@keyframes eretz-bob {
+	to {
+		transform: translate(266px, 161px) rotate(-1deg);
+	}
+}
+@keyframes eretz-glow {
+	from {
+		opacity: 0.25;
+	}
+	to {
+		opacity: 0.86;
+	}
+}
+@keyframes eretz-flame {
+	to {
+		transform: scale(0.9, 0.8) rotate(8deg);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.eretz-landscape * {
+		animation: none !important;
+	}
+}

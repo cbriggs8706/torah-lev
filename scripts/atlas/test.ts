@@ -172,6 +172,13 @@ test('ordinary loads reset world links, previous views and bilingual preferences
 	assert.equal(initial('?share=1&lang=both').lang, 'hebrew')
 })
 
+test('atlas defaults to east up with pointed Hebrew available at every site', () => {
+	const view = initial('')
+	assert.equal(view.east, true)
+	assert.equal(view.lang, 'hebrew')
+	for (const site of sites) assert.match(site.he, /[א-ת]/u, site.id)
+})
+
 test('timeline locations resolve and later periods hide inheritances', () => {
 	assert.equal(initial('').i, defaultStage)
 	assert.equal(stages[defaultStage][0], 'tribal-allotments')

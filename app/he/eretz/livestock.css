@@ -1,0 +1,90 @@
+.eretz svg.livestock,
+svg.livestock {
+	width: 100%;
+	height: 100%;
+	overflow: visible;
+	pointer-events: none;
+}
+.livestock .stride {
+	transform-origin: var(--joint) 68px;
+}
+.walking .livestock .stride {
+	animation: pasture-step 0.94s ease-in-out infinite;
+	animation-delay: var(--phase);
+}
+.walking .livestock .stride.opposite {
+	animation-delay: calc(var(--phase) - 0.47s);
+}
+.livestock .graze {
+	transform-origin: 96px 61px;
+	animation: pasture-lower 7s ease-in-out infinite;
+	animation-delay: var(--phase);
+}
+.walking .livestock .graze {
+	animation: pasture-nod 0.94s ease-in-out infinite;
+	animation-delay: var(--phase);
+}
+.livestock .switch-tail {
+	transform-origin: 34px 49px;
+	animation: pasture-tail 5.5s ease-in-out infinite;
+	animation-delay: var(--phase);
+}
+@keyframes pasture-step {
+	0%,
+	100% {
+		transform: rotate(-18deg);
+	}
+	25% {
+		transform: translateY(-4px);
+	}
+	50% {
+		transform: rotate(18deg);
+	}
+	75% {
+		transform: rotate(0);
+	}
+}
+@keyframes pasture-tail {
+	0%,
+	40%,
+	55%,
+	100% {
+		transform: rotate(0);
+	}
+	45%,
+	51% {
+		transform: rotate(14deg);
+	}
+}
+@keyframes pasture-lower {
+	0%,
+	24%,
+	90%,
+	100% {
+		transform: rotate(0);
+	}
+	46%,
+	60%,
+	71% {
+		transform: rotate(var(--lower));
+	}
+	54%,
+	66% {
+		transform: rotate(calc(var(--lower) - 4deg));
+	}
+}
+@keyframes pasture-nod {
+	0%,
+	100% {
+		transform: rotate(0);
+	}
+	50% {
+		transform: rotate(5deg);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.livestock :is(.stride, .switch-tail, .graze),
+	.walking .livestock :is(.stride, .graze) {
+		animation: none;
+	}
+}

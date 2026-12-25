@@ -89,6 +89,15 @@ const reeniebeanie = Reenie_Beanie({
 export const metadata: Metadata = {
 	title: 'Torah Lev',
 	description: 'Free Language Learning Made Fun With Comprehensible Input',
+	icons: {
+		icon: [
+			{ url: '/favicon.ico?v=tav', type: 'image/x-icon' },
+			{ url: '/favicon-16x16.png?v=tav', type: 'image/png', sizes: '16x16' },
+			{ url: '/favicon-32x32.png?v=tav', type: 'image/png', sizes: '32x32' },
+			{ url: '/favicon.svg?v=tav', type: 'image/svg+xml', sizes: 'any' },
+		],
+		apple: { url: '/apple-touch-icon.png?v=tav', sizes: '180x180' },
+	},
 }
 
 export default async function RootLayout({
@@ -106,33 +115,9 @@ export default async function RootLayout({
 						strategy="afterInteractive"
 					/>
 					<Analytics />
-					<link rel="icon" href="/favicon.ico" />
-					<link
-						rel="android-chrome"
-						sizes="192x192"
-						href="/android-chrome-192x192.png"
-					/>
-					<link
-						rel="android-chrome"
-						sizes="512x512"
-						href="/android-chrome-512x512.png"
-					/>
-					<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-					<link
-						rel="icon"
-						type="image/png"
-						sizes="16x16"
-						href="/favicon-16x16.png"
-					/>
-					<link
-						rel="icon"
-						type="image/png"
-						sizes="32x32"
-						href="/favicon-32x32.png"
-					/>
 				</head>
 				<body
-					className={`${font.className} ${frank.variable}  ${tinos.variable} ${cardo.variable} ${rashi.variable} ${suez.variable} ${garamond.variable} ${eczar.variable} ${manslava.variable} ${alegreya.variable} ${montecarlo.variable} ${maguntia.variable} ${reeniebeanie.variable}`}
+					className={`${font.variable} font-nunito ${frank.variable}  ${tinos.variable} ${cardo.variable} ${rashi.variable} ${suez.variable} ${garamond.variable} ${eczar.variable} ${manslava.variable} ${alegreya.variable} ${montecarlo.variable} ${maguntia.variable} ${reeniebeanie.variable}`}
 				>
 					<Toaster />
 					<ExitModal />

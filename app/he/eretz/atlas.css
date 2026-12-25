@@ -1,0 +1,84 @@
+.atlas .waypoint bdi {
+	background: #fffae9;
+	border: 1px solid #774410;
+	border-radius: 7px;
+	padding: 2px 5px;
+	font-family: 'Eretz Tinos', 'Times New Roman', serif;
+	font-weight: bold;
+	color: #173c3e;
+	text-shadow: none;
+}
+.atlas .waypoint i {
+	color: #723c11;
+	text-shadow: 0 0 3px white;
+}
+.atlas .waypoint.origin bdi {
+	background: #143638;
+	color: white;
+}
+.atlas .waypoint.end bdi {
+	background: #ffdc8c;
+}
+.atlas .waypoint.end i {
+	color: #ab3218;
+}
+.atlas .tripLine {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	max-width: 760px;
+	margin: auto;
+}
+.atlas .tripLine select {
+	flex: 1;
+	min-width: 0;
+	font-weight: 700;
+	background: #fff9ea;
+	color: #173c3e;
+	padding: 6px;
+}
+.atlas .tripLine :is(select, button),
+.atlas button.depart {
+	min-height: 44px;
+}
+.atlas button.depart {
+	background: #ffdc8c;
+	color: #143638;
+	padding: 6px 12px;
+	font-weight: bold;
+}
+.atlas .infoLine {
+	font-size: 14px;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 0;
+}
+.atlas .infoLine > span {
+	padding: 5px 8px;
+}
+.atlas .infoLine button {
+	color: #ffdc8c;
+	min-height: 34px;
+}
+@media (max-width: 480px) {
+	.atlas .tripLine button {
+		padding-inline: 6px;
+	}
+	.atlas .infoLine {
+		justify-content: center;
+	}
+	.atlas .infoLine > span {
+		padding: 4px 0;
+		font-size: 13px;
+	}
+}
+
+.atlas .eretzAtlas bdi,
+.atlas .depart bdi,
+.atlas .tripLine select[dir='rtl'] {
+	font:
+		700 20px/1.4 'Eretz Tinos',
+		'Times New Roman',
+		serif;
+	margin: 0;
+}

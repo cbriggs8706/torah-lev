@@ -170,6 +170,13 @@ export default function SidebarClient({
 								className="font-cardo text-xl"
 							/>
 							<SidebarItem
+							    label="Eretz · ארץ"
+							    href="/he/eretz"
+							    iconSrc="/eretz/village.webp"
+							    onClick={onItemClick}
+							    className="text-xl"
+							/>
+							<SidebarItem
 								label="חידון"
 								href="/he/quiz"
 								iconSrc="/gameIcons/quiz.png"

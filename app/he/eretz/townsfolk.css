@@ -1,0 +1,133 @@
+.eretz .townsfolk {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+.eretz .townsfolk button.local-person {
+	position: absolute;
+	pointer-events: auto;
+	touch-action: manipulation;
+	left: var(--x);
+	top: var(--y);
+	translate: -50% -95%;
+	width: 15%;
+	height: 39%;
+	padding: 0;
+	animation: town-walk var(--time) ease-in-out var(--offset) infinite;
+}
+.eretz .local-person .folk-talk {
+	position: absolute;
+	top: -7%;
+	right: -8%;
+	height: auto;
+	width: 43%;
+	fill: #fff7dc;
+	stroke: #093c35;
+	stroke-width: 1.8;
+	filter: drop-shadow(0 1px 2px #271e1260);
+}
+.folk-face,
+.folk-walk,
+.folk-work,
+.eretz .folk-face svg.folk-goods {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+.folk-face {
+	filter: drop-shadow(0 2px 1px #4b311e40);
+	animation: town-turn var(--time) steps(1, end) var(--offset) infinite;
+}
+.folk-walk {
+	animation: town-stride var(--time) steps(1, end) var(--offset) infinite;
+}
+.folk-work {
+	animation: town-task var(--time) steps(1, end) var(--offset) infinite;
+}
+.folk-face .job-baker .worker-carry > g,
+.folk-face .job-shepherd .worker-carry > path:first-child,
+.local-person:not(.goods-wool, .goods-staff) .worker-staff {
+	display: none;
+}
+.folk-goods > g,
+.folk-face .worker-art:not(.job-potter) .worker-carry {
+	transform-origin: 35px 46px;
+	animation: town-lift 2.7s ease-in-out var(--offset) infinite;
+}
+.folk-flame {
+	transform-origin: 87px 58px;
+	animation: town-flame 0.66s ease-in-out infinite alternate;
+}
+.eretz .local-person:is(:focus-visible, :hover) .folk-face {
+	filter: drop-shadow(0 0 4px #ffe08c);
+}
+.eretz .townsfolk.paused *,
+.eretz .panorama:has(.townsfolk.paused) .eretz-landscape *,
+.eretz .local-person:is(:active, :focus-visible),
+.eretz .local-person:is(:active, :focus-visible) * {
+	animation-play-state: paused !important;
+}
+@keyframes town-walk {
+	0%,
+	20%,
+	100% {
+		left: var(--x);
+		top: var(--y);
+	}
+	50%,
+	70% {
+		left: var(--end-x);
+		top: var(--end-y);
+	}
+}
+@keyframes town-turn {
+	0%,
+	100% {
+		scale: 1 1;
+	}
+	50% {
+		scale: -1 1;
+	}
+}
+@keyframes town-stride {
+	0%,
+	50%,
+	100% {
+		visibility: hidden;
+	}
+	20%,
+	70% {
+		visibility: visible;
+	}
+}
+@keyframes town-task {
+	0%,
+	50%,
+	100% {
+		visibility: visible;
+	}
+	20%,
+	70% {
+		visibility: hidden;
+	}
+}
+@keyframes town-lift {
+	50% {
+		transform: translate(2px, -4px) rotate(-5deg);
+	}
+}
+@keyframes town-flame {
+	to {
+		transform: scale(0.8, 1.12) rotate(8deg);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.eretz .townsfolk * {
+		animation: none !important;
+	}
+	.eretz .folk-walk {
+		display: none;
+	}
+}

@@ -1,0 +1,143 @@
+.eretz .journal {
+	background: #043430;
+	border: 1px solid var(--gold);
+	border-radius: 15px;
+	padding: 8px 12px 4px;
+	min-width: 0;
+}
+.eretz .journal select {
+	width: 100%;
+	background: #ffedca;
+	color: var(--ink);
+	font: bold 17px Georgia;
+	min-height: 44px;
+	padding: 5px;
+	border-radius: 10px;
+}
+.eretz .journal p {
+	font-size: 14px;
+	line-height: 1.3;
+	margin: 7px 0 3px;
+}
+.eretz .journeyActions,
+.eretz .lessonTools,
+.eretz .tiles,
+.eretz .letterSet {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+.eretz .journeyActions button {
+	color: #ffdf96;
+}
+.eretz .journeyActions small {
+	margin-right: auto;
+}
+.eretz dialog .mission {
+	padding: 12px;
+	gap: 8px;
+}
+.eretz .mission .close {
+	top: 15px;
+	right: 15px;
+}
+.eretz .missionView {
+	height: clamp(65px, 15dvh, 122px);
+	display: flex;
+	justify-content: center;
+	border-radius: 12px;
+	background: url(/eretz/village.webp) center/155% auto;
+}
+.eretz .sceneHome {
+	background-position: right 18%;
+}
+.eretz .sceneField {
+	background-position: left 13%;
+}
+.eretz .sceneOven {
+	background-position: right 60%;
+}
+.eretz .sceneMarket {
+	background-position: left 60%;
+}
+.eretz .sceneFlock {
+	background: url(/eretz/pasture.webp) center 25% / cover;
+}
+.eretz .missionView svg {
+	width: auto;
+	height: 100%;
+	max-width: 35%;
+}
+.eretz .mission h2 {
+	font-size: 22px;
+}
+.eretz .mission .letterSet button {
+	--he-size: 40px;
+	flex: 1;
+}
+.eretz .mission .phraseSet {
+	display: grid;
+	gap: 6px;
+}
+.eretz .mission .assembly,
+.eretz .phraseResult {
+	min-height: 50px;
+	padding: 8px;
+	border-radius: 10px;
+	background: #efce96;
+}
+.eretz .tiles button {
+	padding: 6px 10px;
+}
+.eretz .tiles button:disabled {
+	opacity: 0.35;
+}
+.eretz .mission [role='status']:empty {
+	display: none;
+}
+.eretz .studyMark::after {
+	content: '✦';
+	color: #f2a837;
+	position: absolute;
+	right: -7px;
+	top: -9px;
+	background: var(--ink);
+	border: 1px solid var(--gold);
+	border-radius: 50%;
+	width: 21px;
+	line-height: 20px;
+}
+.eretz .pastureActions {
+	display: flex;
+	gap: 6px;
+	justify-content: center;
+	padding: 5px 0 10px;
+	flex-wrap: wrap;
+}
+.eretz .pastureActions button {
+	flex: auto;
+}
+.eretz .farm .clueArt {
+	display: block;
+	width: 80px;
+	margin: auto;
+}
+.eretz .missionView svg.worker-art,
+.eretz .missionView svg.livestock {
+	width: auto;
+}
+.eretz .companion:not(:empty) {
+	border-top: 1px solid #ffdf9655;
+	text-align: center;
+}
+.eretz .companion button {
+	margin: auto;
+	color: #ffdf96;
+	width: 100%;
+}
+.eretz .companion .primary {
+	margin-top: 5px;
+	color: var(--paper);
+}

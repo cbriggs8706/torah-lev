@@ -224,3 +224,66 @@ Generated from tracked App Router page and handler entry points. Route groups ar
 - `/api/vocab-entries/[id]`
 - `/api/vocab-media-upload`
 - `/api/vocab-relations`
+
+### Eretz farm · feat/eretz after d91b2571
+
+Guest /he/eretz, Aleph with Beth Lesson 1, 390×844 touch Chromium. Previously the guest Listen control used speech synthesis. The farm now plays the six bundled recordings (IDs 15–20). Browser playback events matched all six MP3s on the compiled preview. Replay, wrong choice, hint, six care actions, return, reload with 2 wool and 1 wheat, and muted text mode passed. No database writes. The sheep recording replaces a prompt for wool, which lacked a matching recording.
+
+Passed node_modules/.bin/tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with local font substitutes. Existing project type errors remain outside Eretz. Next verify perceived volume on iPhone and signed-in lesson recordings with staged course data.
+
+### Eretz pasture · feat/eretz after 13fc2c51
+
+Guest /he/eretz, Lesson 1. Replaced the static photo grid with six illustrated animals. Chromium at 390×844 verified changing positions, a moving cow touch, pause, disabled early milking, all 15 tasks and recorded playback events for the six names plus food, milk and water. Returned to the village and refreshed with 2 milk and 2 wool (1 starting wool). The completion screen waited for input. Reviewed the 1100×750 layout. Shearing repeats the sheep recording because no wool recording was found. Verify volume and tap comfort on a physical iPhone next.
+
+Passed scripts/test-eretz.ts via tsx, scoped ESLint, and Next webpack build with local fallback fonts. Existing repository type errors remain outside Eretz. Private preview only.
+
+### Eretz villagers · feat/eretz after 4df8eb8a
+
+Guest /he/eretz, compiled private preview. Replaced static inhabitants with four interactive workers. Chromium touch at 390×844 verified moving baker selection, pausing, all four Hebrew conversations, English toggle, incorrect and correct replies, follow-ups and linked activities. Nine distinct recording paths played. Walking resumed after opening all six landmarks. Reduced motion held positions fixed. Reviewed the 1200×800 village and repeated farm care through save and restore. Physical iPhone tap comfort and volume remain for owner feedback.
+
+Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with local font substitutes. Project type checks still report unrelated errors. No production changes.
+
+### Eretz match rotation · feat/eretz after 30feffb3
+
+Guest, /he/eretz, Chromium touch 390×844. Previously each village destination displayed a text question. Verified audio, illustrated and text matches on three successive visits to each of the six landmarks and Build. Verified seven playback events, Well rotation across reload and three water awards, muted picture/text rotation, and no bread for practice with insufficient ingredients. Reviewed all three Well layouts. Passed tsx scripts/test-eretz.ts, scoped ESLint and Next webpack build with fallback fonts. Existing project type errors outside Eretz remain. Next check signed-in lesson recordings with staged course data.
+
+### Eretz village lessons 1–20
+
+- Next webpack build with local fallback fonts, scoped ESLint and scripts/test-eretz.ts passed. The repository type check still reports unrelated errors outside Eretz.
+- Chromium mobile 390×844 initially reproduced a missing task moving from Lesson 9 to the shorter Lesson 10. Closed the previous task before switching lessons. Replayed all 98 tasks successfully with no page errors, including Hebrew ordering, hints, retries, saved progress, reward protection and the 14 herd rounds. Inspected mobile and desktop (1240×810) layouts.
+- At 375×720 an older guest save retained wool and chores. Flock, Market, villager and Well links, Lesson 14 undo, water award and reload passed.
+- Next verify signed-in lesson selection using a local test account and check audio on a physical iPhone. Six herd size phrases remain reading practice pending recordings.
+
+### Eretz Hebrew print
+
+Replaced inconsistent system fallbacks with locally served Tinos Hebrew including vowel marks. Webpack build, Eretz lint and 98-task data checks passed. Chromium verified font loading and no horizontal overflow in sampled Lessons 7, 14 and 20 at widths 320, 390 and 1200. Visually inspected Lesson 20 at 320. Next check vowel readability with beginning students on iPhone.
+
+### Eretz • road campaign through 55
+
+Feature branch feat/eretz, from f01814e7, guest /he/eretz. Webpack build with local font substitutes, scoped ESLint and both scripts/test-eretz.ts and scripts/test-eretz-roads.ts passed. Repository-wide TypeScript still reports unrelated failures, no Eretz diagnostic. All 254 numbered tasks (116 phrase builders) completed in 390×800 Chromium with retries and hints. The final task stayed on screen until dismissed. No page errors or failed audio requests. Lessons 43 and 44 have ten reading-only targets. Independent route tests caught and verified the fix for skipped Jericho on the way north from the Salt Sea. All 121 ordered stop pairs pass, including free return. Recorded audio paths for greeting and crossing were corrected locally.
+
+Next verify signed-in starting lessons and the 31 reconstructed captions against spoken audio with a Hebrew reviewer. Test a physical phone with an interrupted trade, verify map landmarks against a historical atlas, and review 12b counting against its video before publishing. No production progress writes.
+
+Final build guest checks passed on port 3000. At 320×800 an older save retained 17 water, a cancelled trade kept its wool, a journey resumed at Jericho and curing produced two shared meals. At 390×800 all 16 companion challenges supported retry and explicit dismissal without main progress, and trading produced the third slot, tent, lamp and cakes. Inspected the improved village at 390 and 1240. The old Well, Market, Flock and villager shortcuts passed at 375×720. Seed browser test saves before app initialization to avoid racing the running village timer.
+
+### Shared atlas, navigation and site icons
+
+On feat/eretz after integrating main 5793f2a3, guest Chromium at 320×720, 390×844, 1024×768 and 1366×820 verified the sidebar toggle, zoom, Hebrew labels, search, Hebron gazetteer entry and travel, Salt Sea route via Jericho, return and standalone /atlas timeline. /he/eretz retained its URL and /atlas showed no game markers. A 375px playthrough verified cancellation, the earlier guest save, reload at Jericho, cargo and curing. Verified served SVG, ICO and all PNG sizes against the new assets. Webpack with local fallback fonts, 13 atlas tests and Eretz task and route checks passed.
+
+Before merge check a signed-in learner on iOS Safari with the sidebar in both locales, the add-to-home-screen icon and pinch zoom. Game-only points are illustrative. Keep the gazetteer authoritative for shared names and coordinates.
+
+### Eretz • east-up Hebrew map
+
+Replaced the game’s explicit north-up English override with the atlas defaults. The game compass is fixed east-up. Guest Chromium at 320×720, 390×844 and 1366×820 verified Kinneret to the left of Beersheba (north is screen left), Hebrew serif markers and route names, the destination list, language switching, reopening, Hebron search and departure. The standalone atlas retained rotation. Webpack build, scoped lint, 14 atlas tests, 121 route pairs and 254 lesson task checks passed. Next verify the native Hebrew destination picker on iOS.
+
+### Eretz • regional conversations
+
+Chromium at 390px visited all ten destinations with local guest fixtures. Tapped all 30 moving residents, replayed prompts, retried incorrect replies, completed both turns and confirmed each offer. Verified the inventory change at each stop. Also passed Jericho at 320px and Hebron at desktop width, plus a beginner handoff, lesson switch and missing-wool block. The build, scoped lint, 121 routes and 254 lesson tasks passed. Repository type checking still reports unrelated errors outside Eretz. Next verify recorded speech and moving targets on physical iOS.
+
+### TorahLev typography • Eretz preview
+
+Guest /he/eretz at da80dd33 rendered mixed English and pointed Hebrew in Liberation Serif because the preview substituted a shared font. Rebuilt with actual font files from Fontsource after clearing the preview webpack cache. Chromium at 390×800 and 1366×800 reported Nunito for default Latin and Tinos for Hebrew in default, Nunito, sans and Arial mixed labels. Inspected the desktop sidebar and mobile header. Build, layout/config lint, 14 atlas tests and 121 travel route pairs passed. Next verify pointed Hebrew on physical iOS. Keep local previews on real font files.
+
+### Eretz sidebar access
+
+At f94a44ca the shared Hebrew sidebar skipped Eretz and displayed English Introduction. Added אֶרֶץ below מָבוֹא for Hebrew courses 6, 11 and 14. Passed node_modules/.bin/tsx scripts/test-sidebar-data.ts (24 contexts), scoped ESLint and next build --webpack. Guest Chromium at 390×820 and 1366×820 confirmed both labels and opened /he/eretz from /atlas. Next check a signed-in learner with a saved locale preference.

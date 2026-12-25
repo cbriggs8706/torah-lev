@@ -1,0 +1,428 @@
+.eretz {
+	--ink: #083f3c;
+	--gold: #ebbe72;
+	--paper: #ffefd1;
+	background: radial-gradient(ellipse at top, #216c60, #052d30 80%);
+	color: var(--paper);
+	min-height: 100dvh;
+	padding: 0 12px 12px;
+	font-weight: 700;
+}
+.eretz :is(button, a, small, header, .tools, .answers, .stores) {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+.eretz button,
+.eretz a {
+	min-height: 44px;
+	min-width: 44px;
+	transition: filter 0.15s;
+}
+.eretz button:hover {
+	filter: brightness(1.15);
+}
+.eretz header {
+	max-width: 1140px;
+	margin: auto;
+	height: 62px;
+}
+.eretz h1,
+.eretz h2 {
+	font:
+		bold 30px/1.1 Georgia,
+		serif;
+}
+.eretz h1 {
+	margin-right: auto;
+	color: #ffdc92;
+}
+.eretz h1 span {
+	--he-size: 28px;
+	color: var(--paper);
+}
+.eretz svg {
+	width: 20px;
+}
+.eretz .valley {
+	display: grid;
+	grid-template-columns: minmax(0, min(100dvh - 90px, 760px)) minmax(
+			320px,
+			400px
+		);
+	justify-content: center;
+	gap: 20px;
+	align-items: center;
+}
+.eretz .terrain {
+	position: relative;
+	background: url(/eretz/village.webp) center/cover;
+	aspect-ratio: 1;
+	border: 2px solid var(--gold);
+	border-radius: 22px;
+	box-shadow: 0 12px 35px #001a2070;
+}
+.eretz .night {
+	box-shadow: inset 0 0 0 100vw #07134277;
+}
+.eretz .terrain > :is(.landmark, span) {
+	position: absolute;
+	transform: translate(-50%, -50%);
+	font: bold 16px Georgia;
+	background: #053938ef;
+	border: 1px solid var(--gold);
+	border-radius: 24px;
+	padding: 0 16px;
+	box-shadow: 0 2px 6px #27150388;
+}
+.eretz .terrain > span {
+	font-size: 12px;
+	padding: 4px 7px;
+	background: #733c17;
+}
+.eretz .terrain .suggested {
+	background: var(--paper);
+	color: var(--ink);
+	box-shadow:
+		0 0 0 3px #da8a23,
+		0 2px 12px #351e03;
+}
+.eretz aside {
+	display: grid;
+	gap: 16px;
+	text-align: center;
+}
+.eretz .stores {
+	justify-content: space-around;
+	color: #ffe0a6;
+}
+.eretz .stores div {
+	display: grid;
+	grid-template-columns: auto auto;
+	gap: 0 6px;
+}
+.eretz .stores small {
+	grid-column: span 2;
+}
+.eretz article {
+	border-radius: 20px;
+	background: linear-gradient(120deg, #fffae9, #f8dba8);
+	border: 3px double #c4934f;
+	padding: 22px;
+	color: var(--ink);
+	text-align: center;
+	display: grid;
+	gap: 14px;
+}
+.eretz h2 {
+	font-size: clamp(22px, 3vw, 29px);
+}
+.eretz .primary,
+.eretz .answers button,
+.eretz .build,
+.eretz .close {
+	background: var(--ink);
+	color: var(--paper);
+	border: 1px solid var(--gold);
+	border-radius: 14px;
+	padding: 8px;
+	font-weight: bold;
+}
+.eretz .build {
+	background: #002e32;
+}
+.eretz dialog {
+	margin: auto;
+	border-radius: 20px;
+	width: min(94vw, 480px);
+	background: transparent;
+	max-height: 94dvh;
+}
+.eretz dialog::backdrop {
+	background: #001c21ab;
+	backdrop-filter: blur(5px);
+}
+.eretz dialog article {
+	padding-top: 48px;
+}
+.eretz dialog.merchant {
+	width: 100vw;
+	max-width: none;
+	height: 100dvh;
+	max-height: none;
+	border-radius: 0;
+	background:
+		linear-gradient(90deg, transparent 28%, #062e30 68%),
+		url(/eretz/merchant.webp) left 23%/60% auto no-repeat,
+		#062e30;
+}
+.eretz dialog.merchant[open] {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	padding: 4vw;
+}
+.eretz dialog.merchant article {
+	width: min(46vw, 550px);
+	padding-top: 22px;
+}
+.eretz .close {
+	position: absolute;
+	right: 8px;
+	top: 8px;
+}
+.eretz .answers {
+	flex-wrap: wrap;
+}
+.eretz .answers button {
+	--he-size: 30px;
+	flex: 1;
+	overflow-wrap: anywhere;
+}
+.eretz .tools {
+	justify-content: space-around;
+	text-decoration: underline;
+}
+@media (max-aspect-ratio: 1/1), (max-width: 700px) {
+	.eretz .valley {
+		grid-template-columns: min(100%, 580px);
+		gap: 12px;
+	}
+	.eretz aside,
+	.eretz article {
+		gap: 8px;
+	}
+	.eretz article {
+		padding: 12px;
+	}
+	.eretz .terrain .landmark {
+		font-size: 14px;
+		padding: 0 10px;
+	}
+	.eretz dialog.merchant[open] {
+		align-items: flex-end;
+		padding: 10px;
+		background:
+			linear-gradient(transparent 35%, #062e30 82%),
+			url(/eretz/merchant.webp) center top/100% auto no-repeat,
+			#062e30;
+	}
+	.eretz dialog.merchant article {
+		width: 100%;
+		max-height: 80dvh;
+		overflow: auto;
+	}
+	.eretz header {
+		height: 54px;
+	}
+}
+@media (max-height: 560px) {
+	.eretz dialog.merchant article {
+		max-height: 86dvh;
+		overflow: auto;
+	}
+	.eretz .valley {
+		grid-template-columns: minmax(330px, 1fr) minmax(290px, 1fr);
+	}
+	.eretz aside,
+	.eretz article {
+		gap: 6px;
+	}
+}
+.eretz .farm {
+	width: min(100%, 570px, 64dvh);
+	margin: auto;
+}
+.eretz .farm nav,
+.eretz .animalTitle,
+.eretz .chores {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+}
+.eretz .farm article {
+	padding: 8px 12px;
+	gap: 6px;
+}
+.eretz .farm .chores button {
+	background: var(--ink);
+	color: var(--paper);
+	border-radius: 12px;
+	flex: 1;
+	flex-direction: column;
+	padding: 5px;
+	gap: 2px;
+}
+.eretz .farm .chores button:disabled {
+	background: #ddd0a8;
+	color: #40554a;
+}
+.eretz .meadow {
+	container-type: inline-size;
+	background: url(/eretz/pasture.webp) center/cover;
+	aspect-ratio: 1;
+	position: relative;
+	border: 2px solid var(--gold);
+	border-radius: 20px;
+	margin-bottom: 8px;
+	overflow: hidden;
+}
+.eretz .critter {
+	position: absolute;
+	translate: -50% -50%;
+	width: 29%;
+	aspect-ratio: 160/122;
+	animation: stroll linear infinite;
+	touch-action: manipulation;
+}
+.eretz .sheep,
+.eretz .goat {
+	width: 22%;
+}
+.eretz .donkey {
+	width: 26%;
+}
+.eretz .body {
+	width: 100%;
+	height: 100%;
+	animation: turn linear infinite;
+	animation-duration: inherit;
+	animation-delay: inherit;
+	pointer-events: none;
+}
+.eretz .critter[aria-pressed='true'] .body {
+	filter: drop-shadow(0 0 3px white) drop-shadow(0 0 5px gold);
+}
+.eretz .badge {
+	position: absolute;
+	top: 0;
+	right: 6%;
+	background: var(--ink);
+	border-radius: 50%;
+	padding: 2px;
+}
+@keyframes stroll {
+	0%,
+	100% {
+		transform: translate(0, 0);
+	}
+	42%,
+	54% {
+		transform: translate(var(--dx), var(--dy));
+	}
+	96% {
+		transform: translate(0, 0);
+	}
+}
+@keyframes turn {
+	0%,
+	48%,
+	98%,
+	100% {
+		scale: 1 1;
+	}
+	49%,
+	97% {
+		scale: -1 1;
+	}
+}
+.eretz
+	:is(
+		.still,
+		.critter[aria-pressed='true'],
+		.critter:active,
+		.critter:focus-visible
+	),
+.eretz .still .critter,
+.eretz .still .body,
+.eretz .critter:is([aria-pressed='true'], :active, :focus-visible) .body {
+	animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+	.eretz .meadow * {
+		animation: none !important;
+	}
+}
+@media (min-aspect-ratio: 6/5) and (min-width: 620px) {
+	.eretz .farm {
+		width: min(100%, 1000px);
+		display: grid;
+		grid-template-columns: 1.4fr 1fr;
+		align-items: center;
+		gap: 8px;
+	}
+	.eretz .farm nav {
+		grid-column: span 2;
+	}
+}
+.eretz .matchPrompt {
+	display: grid;
+	gap: 12px;
+	justify-items: center;
+}
+.eretz .matchPrompt button {
+	padding-inline: 22px;
+}
+.eretz .pictures button {
+	min-width: 0;
+	background: #fff6df;
+	border: 2px solid #b47d36;
+	aspect-ratio: 1;
+	padding: 4px;
+}
+.eretz .pictures button svg {
+	width: 100%;
+	height: 100%;
+}
+.eretz .pictures button:focus-visible {
+	outline: 3px solid var(--ink);
+}
+
+.eretz [lang='he'] {
+	font:
+		700 var(--he-size, 28px)/1.45 'Eretz Tinos',
+		'Times New Roman',
+		serif;
+	letter-spacing: normal;
+}
+.eretz bdi[lang='he'] {
+	--he-size: max(24px, 1.15em);
+}
+.eretz h2[lang='he'] {
+	--he-size: 34px;
+}
+.eretz .matchPrompt b[lang='he'] {
+	--he-size: 42px;
+}
+.eretz .herd article > b[lang='he'] {
+	--he-size: 38px;
+}
+.eretzScroll {
+	height: 100%;
+	overflow: auto;
+	container-type: inline-size;
+}
+.eretzScroll .eretz {
+	min-height: 100%;
+}
+@container (max-width: 730px) {
+	.eretz .valley {
+		grid-template-columns: min(100%, 580px);
+		gap: 12px;
+	}
+	.eretz .terrain .landmark {
+		padding: 0 10px;
+		font-size: 14px;
+	}
+}
+@media (max-width: 1023px) {
+	.eretz button.villageMenu {
+		display: none;
+	}
+}
+.eretz button.villageMenu {
+	color: var(--paper);
+	margin: 0;
+}
